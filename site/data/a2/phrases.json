@@ -1,0 +1,22 @@
+[
+ {
+  "t": "Contar una experiencia",
+  "tip": "Sitúa, cuenta en passé composé, describe en imparfait y termina con tu opinión. 60 palabras como mínimo.",
+  "p": [["Je vais te raconter [mon week-end].","Voy a contarte mi fin de semana."],["[Samedi dernier], je suis allé(e) à [Bordeaux] avec [des amis].","El sábado pasado fui a Burdeos con unos amigos."],["Il faisait [beau] et il y avait [beaucoup de monde].","Hacía bueno y había mucha gente."],["D’abord, nous avons [visité le musée].","Primero visitamos el museo."],["Ensuite, … Après, … Enfin, …","Después… Luego… Por último…"],["C’était [génial] ! J’ai adoré [l’ambiance].","¡Fue genial! Me encantó el ambiente."],["Le seul problème, c’était [le bruit].","El único problema fue el ruido."]]
+ },
+ {
+  "t": "Aceptar, rechazar, proponer",
+  "tip": "Responde a todo lo que te preguntan y da siempre una razón.",
+  "p": [["Merci beaucoup pour ton invitation !","¡Muchas gracias por tu invitación!"],["C’est avec plaisir que j’accepte.","Acepto con mucho gusto."],["Je suis désolé(e), mais je ne peux pas venir.","Lo siento, pero no puedo ir."],["Je dois [travailler] ce jour-là.","Ese día tengo que trabajar."],["On pourrait [se voir] [la semaine prochaine] ?","¿Podríamos vernos la semana que viene?"],["Est-ce que je peux apporter [un dessert] ?","¿Puedo llevar un postre?"],["Félicitations pour [votre mariage] !","¡Enhorabuena por vuestra boda!"]]
+ },
+ {
+  "t": "Monólogo de dos minutos",
+  "tip": "Sigue el orden de las preguntas de la tarjeta y añade un ejemplo a cada una.",
+  "p": [["Je vais vous parler de [mon quartier].","Voy a hablarle de mi barrio."],["Ce que j’aime, c’est [le calme].","Lo que me gusta es la tranquilidad."],["En général, je [fais du sport] [deux fois par semaine].","En general hago deporte dos veces por semana."],["Par exemple, [l’été dernier], …","Por ejemplo, el verano pasado…"],["Je préfère [la mer] parce que …","Prefiero el mar porque…"],["Voilà, c’est tout. Merci.","Eso es todo. Gracias."]]
+ },
+ {
+  "t": "Resolver una situación",
+  "tip": "Saluda, explica qué necesitas, pregunta tres cosas y cierra.",
+  "p": [["Bonjour, je vous appelle au sujet de [l’annonce].","Buenos días, llamo por el anuncio."],["Je cherche [un appartement] pour [deux personnes].","Busco un piso para dos personas."],["Est-ce qu’il y a [un parking] ?","¿Hay aparcamiento?"],["Quels sont [les horaires] ?","¿Cuáles son los horarios?"],["Ça ne me convient pas. Vous auriez autre chose ?","No me va bien. ¿Tendría otra cosa?"],["D’accord, je le prends.","De acuerdo, me lo quedo."],["On fait comme ça ?","¿Lo hacemos así?"]]
+ }
+]
