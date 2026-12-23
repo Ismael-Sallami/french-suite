@@ -1,0 +1,133 @@
+{
+ "level": "a1",
+ "units": [
+  {
+   "id": 1,
+   "t": "Bonjour !",
+   "es": "Saludar, despedirte y elegir entre tú y usted",
+   "vocab": "saluer",
+   "grammar": ["tu-vous"],
+   "videos": [{"id":"ymPWksz-UUc","t":"Les salutations","q":[["À partir de quelle heure dit-on « bonsoir » ?",["Vers 12 heures","Vers 18 heures","Vers 21 heures"],1,"« Le soir à partir de 18 h environ, on utilise bonsoir. »"],["Vous partez d’un magasin. Que dites-vous ?",["Enchanté !","Coucou !","Bonne journée !"],2,"«Bonne journée» y «bonne soirée» son para despedirse."],["« Salut », c’est pour…",["dire bonjour et au revoir","dire seulement bonjour","dire merci"],0,"En contexto informal sirve para las dos cosas."],["Vous rencontrez une personne pour la première fois. Vous dites :",["À demain !","Enchanté !","Rebonjour !"],1,"«Enchanté» o «ravi de vous rencontrer»."]]}],
+   "task": "Saluda a tu jefa por la mañana, a un amigo por la noche y despídete de los dos. En voz alta y con la fórmula correcta."
+  },
+  {
+   "id": 2,
+   "t": "Je me présente",
+   "es": "Decir quién eres, de dónde vienes y dónde vives",
+   "vocab": "presenter",
+   "grammar": ["etre-avoir","nationalites"],
+   "videos": [{"id":"tCd_4uCD5eo","t":"Se présenter","q":[["Quel âge a Hélène ?",["25 ans","30 ans","40 ans"],1,"« Je m’appelle Hélène, j’ai 30 ans. »"],["Quelle est la profession d’Hélène ?",["Infirmière","Vendeuse","Professeure de français"],2,"« Je suis professeur de français. »"],["Quelle phrase est correcte ?",["J’ai artiste.","Je suis artiste.","Je suis un artiste français de profession."],1,"Para la profesión se usa «je suis» sin artículo."],["On dit « j’habite… Paris ».",["au","à","en"],1,"À con ciudades, en con países femeninos, au con masculinos."]]}],
+   "task": "Preséntate en seis frases: nombre, edad, nacionalidad, ciudad, idiomas y trabajo o estudios."
+  },
+  {
+   "id": 3,
+   "t": "Compter de 1 à 99",
+   "es": "Números, teléfono, edad y fechas",
+   "vocab": "nombres",
+   "grammar": ["nombres"],
+   "videos": [{"id":"MGihIbHXCQ8","t":"Compter en français de 1 à 99","q":[["70 en France, c’est…",["septante-dix","soixante et dix-dix","soixante-dix"],2,"Literalmente, 60 + 10."],["80, c’est littéralement…",["quatre fois vingt","cent moins vingt","huit fois dix"],0,"Quatre-vingts."],["Où dit-on « septante » ?",["En Belgique et en Suisse","À Paris","Au Canada"],0,"En Bélgica y Suiza: septante, nonante."],["Quelle forme est correcte ?",["quatre-vingts-et-un","quatre-vingt et un","quatre-vingt-un"],2,"81 no lleva «et»; 21, 31, 41, 51, 61 y 71, sí."]]}],
+   "task": "Di tu número de teléfono inventado de dos en dos, como en Francia: 06 12 78 91 73."
+  },
+  {
+   "id": 4,
+   "t": "Ma famille",
+   "es": "Presentar a tu familia",
+   "vocab": "famille",
+   "grammar": ["possessifs"],
+   "videos": [{"id":"KhlaEA4W5CY","t":"La famille","q":[["Où habitent les parents de la deuxième femme ?",["À Paris","À Toulouse","À Lyon"],1,"« Mes parents habitent à Toulouse. »"],["Elle voit ses parents…",["une fois par an","une fois par mois","toutes les semaines"],1,"« Je les vois une fois par mois. »"],["La sœur de ma mère, c’est ma…",["tante","belle-mère","cousine"],0,"La hermana de la madre es la tía."],["Le père de votre mari ou de votre femme, c’est votre…",["beau-père","grand-père","beau-frère"],0,"«Beau-» y «belle-» se usan para la familia política."]]}],
+   "task": "Describe a tres personas de tu familia: nombre, edad, dónde viven y qué les gusta."
+  },
+  {
+   "id": 5,
+   "t": "Au café",
+   "es": "Pedir, preguntar el precio y pagar",
+   "vocab": "cafe",
+   "grammar": ["articles"],
+   "videos": [{"id":"MBK7K1Xw3Lc","t":"Commander un café","q":[["Quel est le prix du café viennois ?",["3,50 €","5,50 €","8,50 €"],1,"« Il est à 5,50 € » y entonces pide un capuchino."],["Si vous demandez « un café » en France, on vous sert…",["un café au lait","un grand café","un espresso"],2,"Es la bebida más barata de la carta."],["Un café crème, c’est un café avec…",["du lait chaud","de l’eau chaude","de la glace"],0,"Con agua caliente es un «allongé»."],["Pour payer, vous dites :",["La terrasse, s’il vous plaît.","L’addition, s’il vous plaît.","Le comptoir, s’il vous plaît."],1,"También: «Je pourrais avoir l’addition ?»."]]}],
+   "task": "Haz los dos papeles: saluda, pide algo de beber y de comer, pregunta el precio, paga y despídete."
+  },
+  {
+   "id": 6,
+   "t": "Mes loisirs",
+   "es": "Hablar de lo que te gusta y con qué frecuencia",
+   "vocab": "loisirs",
+   "grammar": ["verbes-er","faire-jouer"],
+   "videos": [{"id":"2l7akQYoxZE","t":"Les hobbies","q":[["Quel est le passe-temps préféré de la première femme ?",["Faire du vélo","Cuisiner","Lire des romans"],2,"« J’aime bien lire des romans contemporains. C’est mon passe-temps préféré. »"],["Qu’est-ce qu’elle boit le soir quand elle lit ?",["Un thé","Un café","Un jus"],0,"« Je me fais un thé et je lis pendant une heure. »"],["Où est-ce que son amie a rencontré le garçon ?",["Au travail","Au cours de yoga","Au cinéma"],1,"« Je l’ai rencontré à mon cours de yoga. »"],["« De temps en temps », c’est…",["parfois","jamais","toujours"],0,"Significa «de vez en cuando»."]]}],
+   "task": "Di tres cosas que haces a menudo, una que haces a veces y una que no haces nunca."
+  },
+  {
+   "id": 7,
+   "t": "Ma journée",
+   "es": "La hora y la rutina",
+   "vocab": "routine",
+   "grammar": ["pronominaux"],
+   "videos": [{"id":"tcF32PewZqY","t":"La routine du matin","q":[["À quelle heure se réveille la première femme en semaine ?",["Vers 6 h ou 6 h 30","Vers 8 h 30 ou 9 h","Vers 10 h ou 10 h 30"],1,"A las 10 o 10:30 se despierta el fin de semana."],["Que mange-t-elle en semaine ?",["Des croissants","Des flocons d’avoine","Des œufs"],1,"Copos de avena con yogur y un plátano."],["Que prépare-t-elle souvent le week-end ?",["Des crêpes","Un gâteau","Une salade"],0,"« Le weekend, je prépare souvent des crêpes. »"],["Quand la deuxième femme se maquille-t-elle ?",["Le dimanche","Tous les jours","Les jours de tournage"],2,"Solo los días en que graban un vídeo."]]}],
+   "task": "Cuenta tu mañana desde que te despiertas hasta que sales de casa, con las horas."
+  },
+  {
+   "id": 8,
+   "t": "À la boulangerie",
+   "es": "Comprar comida y hablar de cantidades",
+   "vocab": "courses",
+   "grammar": ["partitif"],
+   "videos": [{"id":"oXIWKV2VpbA","t":"Commander dans une boulangerie","q":[["Combien coûte le sandwich jambon-beurre ?",["6 €","9 €","12 €"],0,"« Il coûte 6 euros. »"],["Quelle baguette est meilleure, en général ?",["La baguette classique","La baguette pas cuite","La baguette tradition"],2,"Es más crujiente y tiene más sabor."],["À quelle heure ouvrent souvent les boulangeries ?",["Vers 7 h","Vers 9 h","Vers 10 h"],0,"« Généralement vers 7 h. »"],["Que dit-on toujours en entrant ?",["Bon appétit","Bonjour","Au revoir"],1,"No saludar se considera de mala educación."]]}],
+   "task": "Compra en voz alta para un desayuno de cuatro personas: pan, bollería, bebida y fruta, con cantidades."
+  },
+  {
+   "id": 9,
+   "t": "Quel temps fait-il ?",
+   "es": "El tiempo, las estaciones y decir que no",
+   "vocab": "meteo",
+   "grammar": ["negation"],
+   "videos": [{"id":"UsW1bR2oWj4","t":"La météo","q":[["Dans le premier dialogue, il y a…",["de la pluie","beaucoup de nuages","un grand soleil"],2,"« Il y a un grand soleil et pas de nuages. »"],["Pourquoi fait-il un peu froid ?",["Parce qu’il y a du vent","Parce qu’il pleut","Parce qu’il neige"],0,"« Il fait un peu froid parce qu’il y a du vent. »"],["Quel temps va-t-il faire demain ?",["Il va pleuvoir","Il va neiger","Il va faire très chaud"],0,"« Demain, il pleut. » Lo de la nieve es una broma."],["« Parler de la pluie et du beau temps », c’est…",["regarder la météo","être triste","parler de choses simples"],2,"Es charlar de cosas sin importancia."]]}],
+   "task": "Describe el tiempo de hoy en tu ciudad y el de tu estación favorita. Di también qué tiempo no hace."
+  },
+  {
+   "id": 10,
+   "t": "Pour aller à la gare ?",
+   "es": "Preguntar y entender indicaciones",
+   "vocab": "ville",
+   "grammar": ["lieux"],
+   "videos": [{"id":"ZKnn-l4mLLQ","t":"Demander son chemin","q":[["La pharmacie est à…",["2 minutes à pied","5 minutes en bus","20 minutes à pied"],0,"« À deux minutes à pied, prenez la prochaine à droite. »"],["Où est la pharmacie ?",["Derrière la poste","À côté de la station de métro","En face de la mairie"],1,"« Juste à côté de la station de métro. »"],["Comment est la mairie ?",["C’est une petite maison rouge","C’est un grand bâtiment blanc","C’est un bâtiment gris"],1,"« Le grand bâtiment blanc avec le drapeau. »"],["« Faire demi-tour », c’est…",["traverser la rue","repartir dans l’autre sens","tourner à droite"],1,"Dar media vuelta."]]}],
+   "task": "Explica a un turista cómo ir de tu casa a la parada o estación más cercana. Usa «vous»."
+  },
+  {
+   "id": 11,
+   "t": "Chez moi",
+   "es": "Describir tu casa",
+   "vocab": "maison",
+   "grammar": ["adjectifs"],
+   "videos": [{"id":"UXMB6Ms_2Uw","t":"La maison","q":[["Dans quelle ville est l’appartement ?",["Paris","Rome","Addis-Abeba"],2,"Está en Etiopía, en casa de su novio Amanuel."],["Où sont les toilettes dans cet appartement ?",["Dans le couloir","Dans une pièce séparée","Dans la salle de bain"],2,"En Francia, a veces están separadas."],["Dans cet appartement, il n’y a pas de…",["salle à manger","cuisine","chambre"],0,"« Il n’y a pas de salle à manger ici. »"],["« Le séjour », c’est…",["la chambre","la cave","le salon"],2,"Salon, séjour y salle de séjour son lo mismo."]]}],
+   "task": "Describe tu casa: cuántas habitaciones, qué hay en cada una y cuál es tu favorita."
+  },
+  {
+   "id": 12,
+   "t": "Mon travail",
+   "es": "Profesiones y preguntas",
+   "vocab": "metiers",
+   "grammar": ["questions","futur-proche"],
+   "videos": [{"id":"IxHvEOgIkGg","t":"Parler de sa profession","q":[["« Qu’est-ce que vous faites dans la vie ? », c’est une question sur…",["le travail","la famille","les vacances"],0,"Es la forma habitual de preguntar por la profesión."],["Quelle phrase est correcte ?",["Elle est avocate.","Elle est une avocate.","Elle a avocate."],0,"Con la profesión no se pone artículo."],["Où travaille le vendeur ?",["À la mairie","Chez Monoprix","Dans une banque"],1,"« Il travaille chez Monoprix. »"],["L’hôtesse de l’air trouve son travail…",["fatigant","mal payé","ennuyeux"],0,"« Ça me plaît, mais c’est fatigant. »"]]}],
+   "task": "Prepara cinco preguntas para conocer el trabajo de alguien y contéstalas tú."
+  }
+ ],
+ "extra": [
+  {
+   "id": "c2SUQVjklVA",
+   "t": "Introduction",
+   "ch": "French Comprehensible Input",
+   "why": "Desde cero, con gestos y dibujos"
+  },
+  {
+   "id": "DcuVNAnsWZM",
+   "t": "Marie l’artiste",
+   "ch": "Alice Ayel",
+   "why": "Un cuento de dos minutos"
+  },
+  {
+   "id": "guJ7mokr4mE",
+   "t": "Production orale DELF A1",
+   "ch": "French School TV",
+   "why": "Un oral de A1 completo con subtítulos"
+  }
+ ]
+}

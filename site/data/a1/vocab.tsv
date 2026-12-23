@@ -1,0 +1,375 @@
+# saluer | Saludos y cortesía
+bonjour||buenos días, hola (de día)|Bonjour madame, vous allez bien ?
+bonsoir||buenas tardes, buenas noches (al llegar)|Bonsoir, j’ai une réservation.
+salut||hola, chao (informal)|Salut Paul, ça va ?
+au revoir||adiós|Au revoir et à bientôt !
+bonne journée||que tenga un buen día|Merci, bonne journée !
+bonne soirée||que tenga buena tarde|Bonne soirée, à demain.
+bonne nuit||buenas noches (al acostarse)|Bonne nuit, dors bien.
+à demain||hasta mañana|Je pars, à demain !
+à bientôt||hasta pronto|Merci pour tout, à bientôt.
+à tout à l’heure||hasta luego (el mismo día)|Je reviens, à tout à l’heure.
+merci||gracias|Merci beaucoup, monsieur.
+de rien||de nada|– Merci ! – De rien.
+s’il vous plaît||por favor (de usted)|Un café, s’il vous plaît.
+s’il te plaît||por favor (de tú)|Ferme la porte, s’il te plaît.
+excusez-moi||perdone|Excusez-moi, où est la gare ?
+pardon||perdón|Pardon, je suis en retard.
+enchanté|enchantée|encantado|Enchantée, je m’appelle Léa.
+oui||sí|Oui, bien sûr.
+non||no|Non, merci.
+d’accord||de acuerdo|D’accord, à lundi.
+madame||señora|Bonjour madame Petit.
+monsieur||señor|Merci monsieur.
+ça va||¿qué tal?; estoy bien|Ça va bien, et toi ?
+bienvenue||bienvenido|Bienvenue à Lyon !
+
+# presenter | Presentarse
+le nom|m|el apellido; el nombre|Quel est votre nom ?
+le prénom|m|el nombre de pila|Mon prénom est Hugo.
+l’âge|m|la edad|Quel âge avez-vous ?
+l’adresse|f|la dirección|Voici mon adresse à Nantes.
+la ville|f|la ciudad|Bruxelles est une grande ville.
+le pays|m|el país|La Suisse est un petit pays.
+la nationalité|f|la nacionalidad|Quelle est votre nationalité ?
+la langue|f|el idioma; la lengua|Je parle trois langues.
+français|française|francés|Elle est française.
+espagnol|espagnole|español|Je suis espagnol.
+belge||belga|Mon voisin est belge.
+suisse||suizo|Mia est suisse.
+canadien|canadienne|canadiense|Ma collègue est canadienne.
+marocain|marocaine|marroquí|Il est marocain.
+s’appeler||llamarse|Je m’appelle Nora.
+habiter||vivir, residir|J’habite à Lille.
+venir||venir|Je viens d’Espagne.
+parler||hablar|Vous parlez français ?
+apprendre||aprender|J’apprends le français.
+épeler||deletrear|Vous pouvez épeler votre nom ?
+né|née|nacido|Je suis née à Dakar.
+célibataire||soltero|Mon frère est célibataire.
+marié|mariée|casado|Ils sont mariés.
+l’étudiant|m|el estudiante|L’étudiant arrive de Rome.
+l’étudiante|f|la estudiante|L’étudiante habite ici.
+le passeport|m|el pasaporte|J’ai mon passeport dans le sac.
+la carte d’identité|f|el documento de identidad|Votre carte d’identité, s’il vous plaît.
+
+# nombres | Números, días y meses
+zéro||cero|Il fait zéro degré.
+dix||diez|J’ai dix euros.
+vingt||veinte|Elle a vingt ans.
+trente||treinta|Trente minutes, c’est long.
+quarante||cuarenta|Il a quarante ans.
+cinquante||cincuenta|Ça coûte cinquante euros.
+soixante||sesenta|Une heure, c’est soixante minutes.
+soixante-dix||setenta|Mon père a soixante-dix ans.
+quatre-vingts||ochenta|Quatre-vingts personnes travaillent ici.
+quatre-vingt-dix||noventa|Le bus quatre-vingt-dix arrive.
+cent||cien|Cent grammes de fromage.
+mille||mil|Mille mercis !
+premier|première|primero|C’est la première rue.
+le numéro|m|el número|Quel est ton numéro de téléphone ?
+lundi||lunes|Lundi, je travaille.
+mardi||martes|Le cours est mardi.
+mercredi||miércoles|Mercredi, les enfants jouent.
+jeudi||jueves|À jeudi !
+vendredi||viernes|Vendredi soir, on sort.
+samedi||sábado|Le marché est samedi.
+dimanche||domingo|Dimanche, je dors.
+la semaine|f|la semana|Une semaine à Paris.
+le mois|m|el mes|Le mois de mai est beau.
+l’année|f|el año|Bonne année !
+aujourd’hui||hoy|Aujourd’hui, c’est lundi.
+demain||mañana (el día siguiente)|Demain, il y a cours.
+hier||ayer|Hier, c’était dimanche.
+la date|f|la fecha|Quelle est la date ?
+janvier||enero|Je suis né en janvier.
+août||agosto|En août, il fait chaud.
+décembre||diciembre|Noël est en décembre.
+
+# famille | La familia
+la famille|f|la familia|Ma famille est grande.
+les parents|mpl|los padres|Mes parents habitent à Toulouse.
+le père|m|el padre|Mon père s’appelle Marc.
+la mère|f|la madre|Ma mère est médecin.
+le frère|m|el hermano|J’ai un frère.
+la sœur|f|la hermana|Ma sœur a vingt ans.
+le fils|m|el hijo|Leur fils a deux ans.
+la fille|f|la hija; la chica|Leur fille s’appelle Inès.
+l’enfant|m|el niño|L’enfant joue dans le parc.
+le bébé|m|el bebé|Le bébé dort.
+le mari|m|el marido|Mon mari cuisine bien.
+la femme|f|la mujer; la esposa|Sa femme est belge.
+le grand-père|m|el abuelo|Mon grand-père a un jardin.
+la grand-mère|f|la abuela|Ma grand-mère fait des gâteaux.
+l’oncle|m|el tío|Mon oncle habite au Canada.
+la tante|f|la tía|Ma tante a trois chats.
+le cousin|m|el primo|Mon cousin joue au foot.
+la cousine|f|la prima|Ma cousine est drôle.
+l’ami|m|el amigo|C’est un ami de Paul.
+l’amie|f|la amiga|Mon amie Zoé arrive demain.
+le copain|m|el novio; el colega|Elle vient avec son copain.
+la copine|f|la novia; la amiga|Ma copine est suisse.
+le voisin|m|el vecino|Le voisin est gentil.
+l’homme|m|el hombre|L’homme attend le bus.
+le garçon|m|el chico|Le garçon a dix ans.
+le chat|m|el gato|Le chat est noir.
+le chien|m|el perro|Le chien aime l’eau.
+grand|grande|grande, alto|Ma sœur est grande.
+petit|petite|pequeño, bajo|Ils ont une petite maison.
+gentil|gentille|amable|Ta mère est gentille.
+
+# cafe | En el café y el restaurante
+le café|m|el café|Un café, s’il vous plaît.
+le thé|m|el té|Je prends un thé vert.
+l’eau|f|el agua|Une bouteille d’eau, s’il vous plaît.
+le jus d’orange|m|el zumo de naranja|Le jus d’orange est frais.
+le lait|m|la leche|Un café avec du lait.
+le sucre|m|el azúcar|Sans sucre, merci.
+le vin|m|el vino|Un verre de vin rouge.
+la bière|f|la cerveza|Une bière et une eau.
+le verre|m|el vaso, la copa|Je peux avoir un verre d’eau ?
+la carte|f|la carta; la tarjeta|La carte, s’il vous plaît.
+l’addition|f|la cuenta|L’addition, s’il vous plaît.
+le serveur|m|el camarero|Le serveur apporte les cafés.
+la serveuse|f|la camarera|La serveuse est rapide.
+la terrasse|f|la terraza|On s’installe en terrasse ?
+la table|f|la mesa|Une table pour deux.
+l’entrée|f|el entrante; la entrada|En entrée, je prends la soupe.
+le plat|m|el plato|Le plat du jour est du poisson.
+le dessert|m|el postre|En dessert, une glace.
+la viande|f|la carne|Je ne mange pas de viande.
+le poisson|m|el pescado|Le poisson est très bon.
+le poulet|m|el pollo|Un poulet avec des frites.
+les frites|fpl|las patatas fritas|Des frites pour les enfants.
+la salade|f|la ensalada; la lechuga|Une salade et de l’eau.
+la soupe|f|la sopa|La soupe est chaude.
+boire||beber|Qu’est-ce que vous voulez boire ?
+manger||comer|On mange à midi.
+commander||pedir (en un bar)|Vous voulez commander ?
+payer||pagar|Je paye par carte.
+combien||cuánto|C’est combien ?
+pressé|pressée|con prisa|Je suis pressée ce matin.
+
+# loisirs | Tiempo libre
+le temps libre|m|el tiempo libre|Pendant mon temps libre, je lis.
+le livre|m|el libro|Ce livre est intéressant.
+la musique|f|la música|J’écoute de la musique.
+le film|m|la película|On regarde un film ?
+le cinéma|m|el cine|Le cinéma est fermé lundi.
+le sport|m|el deporte|Tu fais du sport ?
+le vélo|m|la bici|Je fais du vélo le dimanche.
+la natation|f|la natación|Elle fait de la natation.
+la danse|f|el baile, la danza|Le cours de danse est mardi.
+la guitare|f|la guitarra|Il joue de la guitare.
+le jeu|m|el juego|C’est un jeu pour enfants.
+la photo|f|la foto|Je prends des photos.
+le voyage|m|el viaje|Bon voyage !
+la fête|f|la fiesta|La fête commence à huit heures.
+aimer||gustar; querer|J’aime le chocolat.
+adorer||encantar|Nous adorons danser.
+détester||odiar|Je déteste le froid.
+préférer||preferir|Je préfère le thé.
+jouer||jugar; tocar|Les enfants jouent au ballon.
+lire||leer|Je lis tous les soirs.
+écouter||escuchar|Écoutez la question.
+regarder||mirar; ver|Je regarde une série.
+chanter||cantar|Elle chante bien.
+danser||bailar|On danse ?
+nager||nadar|Tu nages très vite.
+cuisiner||cocinar|Je cuisine le week-end.
+souvent||a menudo|Je vais souvent au parc.
+parfois||a veces|Parfois, je dessine.
+toujours||siempre|Il est toujours en retard.
+jamais||nunca|Je ne regarde jamais la télé.
+
+# routine | El día a día
+le matin|m|la mañana|Le matin, je bois un café.
+le midi|m|el mediodía|Le midi, je mange au bureau.
+l’après-midi|m|la tarde|L’après-midi, je travaille.
+le soir|m|la tarde-noche|Le soir, je lis.
+la nuit|f|la noche|La nuit, il fait froid.
+l’heure|f|la hora|Quelle heure est-il ?
+le réveil|m|el despertador|Le réveil sonne à sept heures.
+le petit-déjeuner|m|el desayuno|Le petit-déjeuner est prêt.
+le déjeuner|m|el almuerzo|Le déjeuner est à midi.
+le dîner|m|la cena|Le dîner est à vingt heures.
+la douche|f|la ducha|Je prends une douche.
+les dents|fpl|los dientes|Brosse-toi les dents.
+se réveiller||despertarse|Je me réveille à six heures.
+se lever||levantarse|Elle se lève tôt.
+se laver||lavarse|Il se lave les mains.
+s’habiller||vestirse|Je m’habille vite.
+se coucher||acostarse|On se couche à minuit.
+dormir||dormir|Je dors huit heures.
+travailler||trabajar|Je travaille lundi.
+étudier||estudiar|Elle étudie le soir.
+partir||irse, salir|Je pars à huit heures.
+arriver||llegar|Le bus arrive.
+rentrer||volver a casa|Je rentre à dix-huit heures.
+finir||terminar|Le cours finit à midi.
+commencer||empezar|Le film commence à neuf heures.
+tôt||temprano|Je me lève tôt.
+tard||tarde|Il est tard !
+midi||las doce del mediodía|On mange à midi.
+minuit||medianoche|Il rentre à minuit.
+fatigué|fatiguée|cansado|Je suis fatiguée ce soir.
+
+# courses | La compra
+la boulangerie|f|la panadería|La boulangerie ouvre à sept heures.
+le marché|m|el mercado|Le marché est sur la place.
+le supermarché|m|el supermercado|Le supermarché est fermé.
+le magasin|m|la tienda|Ce magasin vend des vélos.
+le pain|m|el pan|Je voudrais du pain.
+la baguette|f|la barra de pan|Deux baguettes, s’il vous plaît.
+le croissant|m|el cruasán|Un croissant et un café.
+le gâteau|m|la tarta, el pastel|Le gâteau est au chocolat.
+le beurre|m|la mantequilla|Du pain et du beurre.
+le fromage|m|el queso|J’aime le fromage.
+le jambon|m|el jamón|Un sandwich au jambon.
+l’œuf|m|el huevo|Un œuf ou deux ?
+le riz|m|el arroz|Du riz avec des légumes.
+les pâtes|fpl|la pasta|Ce soir, on mange des pâtes.
+le fruit|m|la fruta|Mange un fruit !
+la pomme|f|la manzana|Un kilo de pommes.
+la fraise|f|la fresa|Les fraises sont bonnes en mai.
+l’orange|f|la naranja|Une orange pour le goûter.
+le légume|m|la verdura|Je mange un légume par jour.
+la tomate|f|el tomate|Des tomates du marché.
+la pomme de terre|f|la patata|Un kilo de pommes de terre.
+le prix|m|el precio|Quel est le prix ?
+l’argent|m|el dinero|Je n’ai pas d’argent sur moi.
+acheter||comprar|J’achète du pain.
+vendre||vender|Vous vendez des timbres ?
+coûter||costar|Ça coûte trois euros.
+cher|chère|caro|C’est trop cher !
+frais|fraîche|fresco|Le poisson est frais.
+bon|bonne|bueno|Cette tarte est bonne.
+la bouteille|f|la botella|Une bouteille de lait.
+
+# meteo | El tiempo y la ropa básica
+le temps|m|el tiempo|Quel temps fait-il ?
+le soleil|m|el sol|Il y a du soleil.
+la pluie|f|la lluvia|Je n’aime pas la pluie.
+le vent|m|el viento|Il y a du vent.
+la neige|f|la nieve|La neige est blanche.
+le nuage|m|la nube|Un nuage cache le soleil.
+l’orage|m|la tormenta|Il y a un orage ce soir.
+le ciel|m|el cielo|Le ciel est bleu.
+chaud|chaude|caliente, calor|Il fait chaud.
+froid|froide|frío|L’eau est froide.
+beau|belle|bonito; bueno (tiempo)|Il fait beau.
+mauvais|mauvaise|malo|Il fait mauvais.
+il pleut||llueve|Il pleut depuis ce matin.
+il neige||nieva|Il neige en montagne.
+le printemps|m|la primavera|Au printemps, il fait doux.
+l’été|m|el verano|En été, je nage.
+l’automne|m|el otoño|En automne, il pleut.
+l’hiver|m|el invierno|En hiver, il fait froid.
+le manteau|m|el abrigo|Prends ton manteau.
+le parapluie|m|el paraguas|Où est mon parapluie ?
+le chapeau|m|el sombrero|Un chapeau pour le soleil.
+les lunettes de soleil|fpl|las gafas de sol|J’ai mes lunettes de soleil.
+les chaussures|fpl|los zapatos|Mes chaussures sont noires.
+la mer|f|el mar|La mer est calme.
+la plage|f|la playa|On va à la plage ?
+la montagne|f|la montaña|J’aime la montagne.
+blanc|blanche|blanco|Un nuage blanc.
+bleu|bleue|azul|Une mer bleue.
+gris|grise|gris|Le ciel est gris.
+vert|verte|verde|Une veste verte.
+
+# ville | La ciudad y el camino
+la rue|f|la calle|La rue est calme.
+la place|f|la plaza|La mairie est sur la place.
+la gare|f|la estación de tren|La gare est loin ?
+la station de métro|f|la estación de metro|La station de métro est à côté.
+l’arrêt de bus|m|la parada de autobús|L’arrêt de bus est ici.
+la banque|f|el banco|La banque ferme à dix-sept heures.
+la poste|f|correos|Je vais à la poste.
+la pharmacie|f|la farmacia|Je cherche une pharmacie.
+la mairie|f|el ayuntamiento|La mairie est un bâtiment blanc.
+l’hôpital|m|el hospital|L’hôpital est près du parc.
+l’école|f|la escuela|L’école commence à huit heures.
+l’église|f|la iglesia|Tournez après l’église.
+le musée|m|el museo|Le musée est gratuit dimanche.
+le parc|m|el parque|Les enfants sont au parc.
+le quartier|m|el barrio|J’aime ce quartier.
+le pont|m|el puente|Traversez le pont.
+le feu|m|el semáforo; el fuego|Au feu, tournez à droite.
+le plan|m|el plano|Vous avez un plan de la ville ?
+la voiture|f|el coche|La voiture est rouge.
+à droite||a la derecha|Prenez la première rue à droite.
+à gauche||a la izquierda|C’est à gauche.
+tout droit||todo recto|Continuez tout droit.
+loin||lejos|C’est loin d’ici ?
+près||cerca|C’est tout près.
+à côté de||al lado de|C’est à côté de la banque.
+en face de||enfrente de|Il habite en face de l’école.
+tourner||girar|Tournez à gauche.
+traverser||cruzar|Traversez la rue.
+marcher||caminar|On marche dix minutes.
+chercher||buscar|Je cherche la rue Pasteur.
+
+# maison | La casa
+la maison|f|la casa|Leur maison a un jardin.
+l’appartement|m|el piso|L’appartement est petit.
+la pièce|f|la habitación (estancia)|Un appartement de trois pièces.
+la cuisine|f|la cocina|Je mange dans la cuisine.
+le salon|m|el salón|Le salon est grand.
+la chambre|f|el dormitorio|Ma chambre est bleue.
+la salle de bain|f|el cuarto de baño|La salle de bain est au bout du couloir.
+les toilettes|fpl|el aseo|Où sont les toilettes ?
+le couloir|m|el pasillo|Le couloir est long.
+le jardin|m|el jardín|On mange dans le jardin.
+l’étage|m|la planta, el piso|J’habite au troisième étage.
+l’escalier|m|la escalera|L’escalier est à gauche.
+l’ascenseur|m|el ascensor|L’ascenseur ne marche pas.
+la porte|f|la puerta|Ferme la porte.
+la fenêtre|f|la ventana|Ouvre la fenêtre.
+la clé|f|la llave|Je cherche ma clé.
+le lit|m|la cama|Le lit est confortable.
+la chaise|f|la silla|Il y a six chaises.
+le canapé|m|el sofá|Le chat dort sur le canapé.
+l’armoire|f|el armario|L’armoire est pleine.
+la lampe|f|la lámpara|La lampe est sur la table.
+le frigo|m|la nevera|Le lait est dans le frigo.
+le four|m|el horno|Le gâteau est au four.
+la télévision|f|la televisión|La télévision est dans le salon.
+le téléphone|m|el teléfono|Mon téléphone est sur le lit.
+l’ordinateur|m|el ordenador|L’ordinateur est neuf.
+nouveau|nouvelle|nuevo|Ils ont une nouvelle voiture.
+clair|claire|luminoso, claro|La chambre est claire.
+propre||limpio|La cuisine est propre.
+le loyer|m|el alquiler|Le loyer est de six cents euros.
+
+# metiers | Profesiones y trabajo
+le travail|m|el trabajo|J’aime mon travail.
+le métier|m|la profesión|Quel est votre métier ?
+le bureau|m|la oficina; el escritorio|Je vais au bureau à vélo.
+l’entreprise|f|la empresa|Elle travaille dans une petite entreprise.
+le médecin|m|el médico|Le médecin arrive.
+l’infirmier|m|el enfermero|L’infirmier est très gentil.
+l’infirmière|f|la enfermera|L’infirmière travaille la nuit.
+le professeur|m|el profesor|Le professeur parle lentement.
+le vendeur|m|el vendedor|Le vendeur connaît les prix.
+la vendeuse|f|la vendedora|La vendeuse est patiente.
+l’avocat|m|el abogado; el aguacate|L’avocat a rendez-vous.
+l’avocate|f|la abogada|Mon amie est avocate.
+le cuisinier|m|el cocinero|Le cuisinier prépare le plat du jour.
+le boulanger|m|el panadero|Le boulanger se lève tôt.
+le chauffeur|m|el conductor|Le chauffeur de bus dit bonjour.
+l’employé|m|el empleado|L’employé de la mairie m’aide.
+le directeur|m|el director|Le directeur est en réunion.
+la directrice|f|la directora|La directrice parle anglais.
+le client|m|el cliente|Le client attend.
+le collègue|m|el compañero de trabajo|Mon collègue est absent.
+la réunion|f|la reunión|La réunion est à dix heures.
+le rendez-vous|m|la cita|J’ai un rendez-vous à midi.
+le message|m|el mensaje|Laissez un message.
+les vacances|fpl|las vacaciones|Bonnes vacances !
+occupé|occupée|ocupado|Je suis occupé ce matin.
+facile||fácil|Ce travail est facile.
+difficile||difícil|C’est un métier difficile.
+intéressant|intéressante|interesante|C’est une réunion intéressante.
+ennuyeux|ennuyeuse|aburrido|Ce film est ennuyeux.
+chercher du travail||buscar trabajo|Mon frère cherche du travail.

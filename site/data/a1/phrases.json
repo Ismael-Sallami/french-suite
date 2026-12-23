@@ -1,0 +1,27 @@
+[
+ {
+  "t": "Escribir una postal o un mensaje",
+  "tip": "Saludo, dos o tres ideas con «et», «mais» o «parce que», y despedida. Cuenta las palabras: 40 como mínimo.",
+  "p": [["Cher [Paul], / Chère [Léa],","Querido Paul: / Querida Léa:"],["Comment vas-tu ?","¿Cómo estás?"],["Je suis en vacances à [Nice] avec [ma famille].","Estoy de vacaciones en Niza con mi familia."],["Il fait [beau] et je vais [à la plage] tous les jours.","Hace bueno y voy a la playa todos los días."],["Je t’invite [chez moi] [samedi] à [dix-neuf heures].","Te invito a mi casa el sábado a las siete de la tarde."],["On peut [visiter la ville] et [manger au restaurant].","Podemos visitar la ciudad y comer en un restaurante."],["J’attends ta réponse.","Espero tu respuesta."],["Bises, / À bientôt,","Besos, / Hasta pronto,"]]
+ },
+ {
+  "t": "Presentarte en el oral",
+  "tip": "El examinador hace preguntas cortas. Contesta con una frase y añade un dato más.",
+  "p": [["Je m’appelle [Marina] et j’ai [vingt-deux] ans.","Me llamo Marina y tengo veintidós años."],["Je suis [espagnole] et j’habite à [Valence].","Soy española y vivo en Valencia."],["Dans ma famille, nous sommes [quatre].","En mi familia somos cuatro."],["Je suis [étudiante] et je travaille le [samedi].","Soy estudiante y trabajo los sábados."],["Pendant mon temps libre, j’aime [lire] et [nager].","En mi tiempo libre me gusta leer y nadar."],["Ça s’écrit [M-A-R-I-N-A].","Se escribe M-A-R-I-N-A."]]
+ },
+ {
+  "t": "Preguntar con las tarjetas",
+  "tip": "La tarjeta trae una palabra. Haz una pregunta entera al examinador, con «vous».",
+  "p": [["Est-ce que vous aimez [le cinéma] ?","¿Le gusta el cine?"],["Est-ce que vous avez [des enfants] ?","¿Tiene hijos?"],["Quel est votre [plat] préféré ?","¿Cuál es su plato preferido?"],["À quelle heure est-ce que vous [déjeunez] ?","¿A qué hora come?"],["Où est-ce que vous passez [vos vacances] ?","¿Dónde pasa sus vacaciones?"],["Qu’est-ce que vous faites [le week-end] ?","¿Qué hace el fin de semana?"]]
+ },
+ {
+  "t": "Comprar y reservar",
+  "tip": "Saluda siempre y paga al final: es parte de la nota.",
+  "p": [["Bonjour, je voudrais [un kilo de pommes], s’il vous plaît.","Buenos días, quería un kilo de manzanas, por favor."],["Est-ce que vous avez [des cartes postales] ?","¿Tiene postales?"],["C’est combien ?","¿Cuánto es?"],["C’est un peu cher. Vous avez moins cher ?","Es un poco caro. ¿Tiene algo más barato?"],["Je peux payer par carte ?","¿Puedo pagar con tarjeta?"],["Merci beaucoup. Bonne journée !","Muchas gracias. ¡Buen día!"]]
+ },
+ {
+  "t": "Cuando no entiendes",
+  "tip": "Pedir que repitan no quita puntos. Quedarse callado, sí.",
+  "p": [["Vous pouvez répéter, s’il vous plaît ?","¿Puede repetir, por favor?"],["Plus lentement, s’il vous plaît.","Más despacio, por favor."],["Je ne comprends pas.","No entiendo."],["Comment ça s’écrit ?","¿Cómo se escribe?"],["Qu’est-ce que ça veut dire ?","¿Qué quiere decir?"]]
+ }
+]
