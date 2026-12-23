@@ -1,0 +1,350 @@
+{
+ "level": "a1",
+ "n": 3,
+ "title": "Examen blanc 3",
+ "co": [
+  {
+   "plays": 2,
+   "intro": "Vous écoutez ce message sur votre répondeur téléphonique. Lisez les questions. Écoutez le document puis répondez.",
+   "es": "Contestador",
+   "preview": 30,
+   "pause": [
+    30,
+    30
+   ],
+   "blocks": [
+    {
+     "script": [["m1","Salut, c’est Bruno ! J’ai deux billets pour le match de basket de dimanche. Tu viens avec moi ? Le match commence à dix-sept heures. On se retrouve devant l’entrée à seize heures trente. Prends une veste, il fait froid dans la salle. Après, on peut manger une pizza chez moi. Envoie-moi un message ce soir pour dire oui ou non. Salut !"]],
+     "items": [["Bruno vous invite à…",["🎭|teatro","🏀|baloncesto","🎾|tenis"],1,"« Le match de basket de dimanche. »"],["Vous avez rendez-vous à…",["17 h 30","17 h","16 h 30"],2,"A las 17 empieza el partido."],["Qu’est-ce que vous devez prendre ?",["Une veste","Des billets","Une pizza"],0,"« Prends une veste, il fait froid. »"],["Quand devez-vous répondre ?",["Dimanche","Ce soir","Demain matin"],1,"« Envoie-moi un message ce soir. »"]]
+    }
+   ]
+  },
+  {
+   "plays": 2,
+   "intro": "Vous êtes en France. Vous entendez cette annonce au musée. Lisez les questions. Écoutez le document puis répondez.",
+   "es": "Anuncio en el museo",
+   "preview": 30,
+   "pause": [
+    30,
+    30
+   ],
+   "blocks": [
+    {
+     "script": [["f1","Mesdames, messieurs, le musée ferme dans vingt minutes. La boutique reste ouverte jusqu’à dix-huit heures trente. N’oubliez pas vos sacs au vestiaire, au rez-de-chaussée. Demain, l’entrée est gratuite pour tous et il y a un concert de piano à quinze heures dans le jardin. S’il pleut, le concert est dans la grande salle. Merci de votre visite."]],
+     "items": [["Le musée ferme dans…",["15 minutes","20 minutes","30 minutes"],1,"« Dans vingt minutes. »"],["Qu’est-ce que vous devez prendre avant de partir ?",["🎁|un regalo","🗺️|un plano","🎒|la mochila"],2,"« N’oubliez pas vos sacs. »"],["Demain, l’entrée coûte…",["0 €","3 €","15 €"],0,"« L’entrée est gratuite pour tous. »"],["À 15 h, demain, on peut écouter…",["🎻|violín","🎹|piano","🥁|batería"],1,"« Un concert de piano. »"]]
+    }
+   ]
+  },
+  {
+   "plays": 2,
+   "intro": "Vous travaillez dans un magasin en France. Votre collègue laisse ce message. Lisez les questions. Écoutez le document puis répondez.",
+   "es": "Mensaje del trabajo",
+   "preview": 30,
+   "pause": [
+    30,
+    30
+   ],
+   "blocks": [
+    {
+     "script": [["f2","Bonjour, c’est Fatou, du magasin. Je suis dans le bus et il y a beaucoup de voitures. Je vais arriver vers dix heures. Tu peux ouvrir le magasin sans moi ? Les clés sont dans le bureau, à côté de l’ordinateur. Un client vient chercher ses chaussures noires, il s’appelle monsieur Dubois. Elles sont déjà payées. À tout à l’heure !"]],
+     "items": [["Pourquoi Fatou est en retard ?",["Elle est chez un client.","Elle est malade.","Il y a beaucoup de circulation."],2,"« Il y a beaucoup de voitures. »"],["Fatou va arriver vers…",["2 h","10 h","12 h"],1,"« Vers dix heures. »"],["Où sont les clés ?",["Dans le bureau","Chez Fatou","Dans le bus"],0,"« Dans le bureau, à côté de l’ordinateur. »"],["Monsieur Dubois vient…",["payer des chaussures","vendre des chaussures","prendre des chaussures"],2,"Ya están pagadas: solo las recoge."]]
+    }
+   ]
+  },
+  {
+   "plays": 2,
+   "intro": "Vous allez entendre quatre petits dialogues correspondant à quatre situations différentes. Choisissez l’image qui correspond à chaque dialogue. Attention, il y a six images mais seulement quatre dialogues.",
+   "es": "Diálogos e imágenes",
+   "preview": 30,
+   "pause": [
+    15,
+    15
+   ],
+   "loop": true,
+   "options": [
+    {
+     "k": "A",
+     "pic": "💇|peluquería"
+    },
+    {
+     "k": "B",
+     "pic": "🏦|banco"
+    },
+    {
+     "k": "C",
+     "pic": "🌳|parque"
+    },
+    {
+     "k": "D",
+     "pic": "🚉|estación"
+    },
+    {
+     "k": "E",
+     "pic": "📚|biblioteca"
+    },
+    {
+     "k": "F",
+     "pic": "🥕|mercado"
+    }
+   ],
+   "blocks": [
+    {
+     "script": [["f1","Je voudrais les cheveux courts, s’il vous plaît."],["f2","D’accord. Asseyez-vous ici, madame."]],
+     "items": [["Dialogue 1","A","Cheveux courts: la peluquería.",2]]
+    },
+    {
+     "script": [["m1","Un kilo de carottes et trois tomates, s’il vous plaît."],["f1","Voilà, monsieur. Elles sont bien fraîches !"]],
+     "items": [["Dialogue 2","F","Zanahorias y tomates: el mercado.",2]]
+    },
+    {
+     "script": [["f2","Pardon, le train pour Lille, c’est quel quai ?"],["m1","Le quai numéro trois. Il part dans cinq minutes !"]],
+     "items": [["Dialogue 3","D","Train y quai: la estación.",2]]
+    },
+    {
+     "script": [["f1","Chut ! On ne parle pas ici, les gens lisent."],["m1","Oh, pardon. Je cherche un livre sur les animaux."]],
+     "items": [["Dialogue 4","E","Silencio y libros: la biblioteca.",2]]
+    }
+   ]
+  },
+  {
+   "plays": 2,
+   "intro": "Vous allez entendre un message. Quels objets sont donnés dans le message ? Vous entendez le nom de l’objet ? Répondez oui. Sinon, répondez non.",
+   "es": "Objetos",
+   "preview": 15,
+   "pause": [
+    15,
+    30
+   ],
+   "blocks": [
+    {
+     "script": [["f2","Salut, c’est Aline. Pour le pique-nique de samedi, j’apporte du pain et du fromage. Karim apporte des pommes et un ballon pour jouer. Est-ce que tu peux prendre une grande nappe et des verres ? Il ne faut pas de couteau, j’en ai un. À samedi !"]],
+     "items": [["🧀|queso","on",true,"« Du pain et du fromage »"],["🍌|plátano","on",false,"Habla de manzanas, no de plátanos."],["⚽|balón","on",true,"« Un ballon pour jouer »"],["🔪|cuchillo","on",true,"Dice que no hace falta, pero nombra el objeto: « Il ne faut pas de couteau »."],["🍷|vino","on",false,"Habla de vasos, no de vino."]]
+    }
+   ]
+  }
+ ],
+ "ce": [
+  {
+   "intro": "Vous recevez ce message de votre professeure de français. Lisez le document et répondez aux questions.",
+   "es": "Mensaje de la profesora",
+   "blocks": [
+    {
+     "title": "De : Hélène Morin · Objet : Sortie de vendredi",
+     "text": "Bonjour à tous,\n\nVendredi, il n’y a pas de cours dans la classe. Nous allons visiter le marché avec un guide ! Le rendez-vous est à 9 h devant l’école. Nous y allons à pied : c’est à dix minutes.\n\nAprès la visite, nous allons préparer un repas français chez moi. Apportez 6 euros pour les courses. Vous êtes allergique à un aliment ? Dites-le-moi avant mercredi, par mail.\n\nPrenez de bonnes chaussures et un parapluie : il va pleuvoir !\n\nHélène Morin",
+     "items": [["Vendredi, vous allez…",["au marché","en classe","au musée"],0,"« Nous allons visiter le marché. »"],["Où est le rendez-vous ?",["Chez Hélène","Devant l’école","Devant le marché"],1,"« Devant l’école. »"],["Comment allez-vous au marché ?",["🚲|en bici","🚶|a pie","🚌|en autobús"],1,"« Nous y allons à pied. »",1.5],["Combien d’argent devez-vous apporter ?",["6 €","9 €","10 €"],0,"« Apportez 6 euros. »",1.5],["Quel temps va-t-il faire ?",["🌧️|lluvia","❄️|nieve","☀️|sol"],0,"« Il va pleuvoir. »"]]
+    }
+   ]
+  },
+  {
+   "intro": "Vous êtes en France. Vous lisez cette affiche dans la rue. Répondez aux questions.",
+   "es": "Cartel de un evento",
+   "blocks": [
+    {
+     "title": "LA GRANDE BROCANTE DU QUARTIER",
+     "text": "Dimanche 14 juin, de 8 h à 17 h, place du Lavoir.\n\nOn vend de tout : vêtements, livres, jouets, petits meubles.\n\nComment venir ?\nÀ la sortie du métro Lavoir, continuez tout droit jusqu’au feu, puis prenez la première rue à gauche.\n\nVous voulez vendre vos objets ? Inscrivez-vous à la mairie avant le 1er juin (12 € la table).\n\nÀ midi, repas et musique avec les musiciens du quartier.",
+     "items": [["Quel est le chemin à la sortie du métro ?",["⬆️🚦➡️|recto, semáforo, derecha","⬅️🚦⬆️|izquierda, semáforo, recto","⬆️🚦⬅️|recto, semáforo, izquierda"],2,"Recto hasta el semáforo y la primera a la izquierda.",2],["La brocante a lieu…",["tous les jours","un samedi","un dimanche"],2,"« Dimanche 14 juin. »"],["Qu’est-ce qu’on peut acheter ?",["🧸|juguetes","🐕|animales","🚗|coches"],0,"« Vêtements, livres, jouets, petits meubles. »"],["Pour vendre vos objets, vous devez aller…",["à la mairie","sur la place","au métro"],0,"« Inscrivez-vous à la mairie. »"],["Une table coûte…",["12 €","14 €","17 €"],0,"« 12 € la table. »"]]
+    }
+   ]
+  },
+  {
+   "intro": "Vous cherchez un logement en France. Vous lisez ces annonces. Répondez aux questions.",
+   "es": "Anuncios de pisos",
+   "blocks": [
+    {
+     "title": "LOGEMENTS À LOUER",
+     "text": "STUDIO, 25 m², près de l’université. Meublé. 430 € par mois. Libre le 1er septembre.\n\nCHAMBRE chez une dame de 70 ans. Grand jardin. 250 € par mois + deux heures d’aide par semaine.\n\nAPPARTEMENT de trois pièces, au 4e étage sans ascenseur. Balcon. 780 €. Animaux acceptés.\n\nMAISON à la campagne, 4 chambres, garage. 950 €. À 20 minutes de la gare en voiture.\n\nCOLOCATION : Inès et Hugo cherchent une troisième personne. 390 €, Internet compris. Non-fumeurs.",
+     "items": [["Vous avez un chien. Quel logement choisissez-vous ?",["Le studio","L’appartement","La colocation"],1,"« Animaux acceptés. »"],["Où est-ce qu’il faut aider une personne ?",["Dans le studio","Dans la maison","Dans la chambre"],2,"« Deux heures d’aide par semaine. »"],["Quand est-ce que le studio est libre ?",["En juin","En septembre","En octobre"],1,"« Libre le 1er septembre. »"],["Dans la colocation, on ne peut pas…",["fumer","cuisiner","utiliser Internet"],0,"« Non-fumeurs. »",1.5],["Pour habiter dans la maison, il est utile d’avoir…",["🚲|bici","🚗|coche","🛗|ascensor"],1,"Está a 20 minutos en coche de la estación.",1.5]]
+    }
+   ]
+  },
+  {
+   "intro": "Vous lisez cet article dans un journal francophone. Répondez aux questions.",
+   "es": "Artículo",
+   "blocks": [
+    {
+     "title": "Le train qui prend son temps",
+     "text": "Vous n’aimez pas les voyages trop rapides ? Le Petit Bleu est pour vous ! Ce vieux train part de Valmont tous les samedis, d’avril à octobre. Il fait 30 kilomètres en deux heures, entre la montagne et la rivière.\n\nPendant le voyage, vous pouvez prendre des photos et manger un repas froid. Le train s’arrête une heure dans un petit village : on peut y acheter du miel et du fromage.\n\nLe billet coûte 22 euros pour les adultes et 11 euros pour les enfants. Les chiens voyagent gratuitement ! Réservez par téléphone, les places partent vite.",
+     "items": [["Le Petit Bleu est…",["⛵|barco","🚂|tren","🚌|autobús"],1,"« Ce vieux train. »"],["Quand est-ce que le train part ?",["Le samedi","Tous les jours","En hiver"],0,"« Tous les samedis, d’avril à octobre. »"],["Dans le village, on peut acheter…",["des photos","du miel","des vêtements"],1,"« Du miel et du fromage. »",1.5],["Qui ne paye pas ?",["👧|los niños","🐕|los perros","👵|las personas mayores"],1,"« Les chiens voyagent gratuitement. »",2],["Comment est-ce que vous réservez ?",["Par téléphone","Sur Internet","À la gare"],0,"« Réservez par téléphone. »",1.5]]
+    }
+   ]
+  }
+ ],
+ "pe": [
+  {
+   "es": "Formulario",
+   "type": "form",
+   "intro": "Rellena el formulario con los datos de esta persona. Un punto por casilla. Aquí los datos son inventados para poder corregirte: en el examen pones los tuyos.",
+   "text": "Sofia Rossi es italiana, nació el 21 de enero de 2001 y es estudiante. Vive en el número 3 de la place Bellevue, en Lille (59000), Francia. Su correo es sofia@post.example y su teléfono, 03 55 50 40 30. Habla italiano y francés. Está soltera.",
+   "title": "ASSOCIATION BONJOUR LES VOISINS – FICHE",
+   "fields": [
+    [
+     "Nom",
+     ["Rossi"],
+     true
+    ],
+    [
+     "Prénom",
+     ["Sofia"],
+     true
+    ],
+    [
+     "Date de naissance",
+     ["21/01/2001","21 janvier 2001","21/1/2001","le 21 janvier 2001","21-01-2001"],
+     true
+    ],
+    [
+     "Nationalité",
+     ["italienne"],
+     true
+    ],
+    [
+     "Situation de famille",
+     ["célibataire"],
+     true
+    ],
+    [
+     "Profession",
+     ["étudiante"],
+     true
+    ],
+    [
+     "Adresse",
+     ["3 place Bellevue","place Bellevue 3"],
+     true
+    ],
+    [
+     "Code postal",
+     ["59000"],
+     true
+    ],
+    [
+     "Ville",
+     ["Lille"],
+     true
+    ],
+    [
+     "Langues parlées",
+     ["italien et français","italien, français","français et italien","l’italien et le français","français, italien"],
+     true
+    ]
+   ]
+  },
+  {
+   "es": "Contestar a una invitación",
+   "type": "write",
+   "words": 40,
+   "prompt": "Votre ami français vous invite à dîner samedi soir. Vous lui répondez : vous remerciez, vous refusez et vous expliquez pourquoi. Vous proposez un autre jour et une activité.",
+   "points": [
+    "Vous remerciez votre ami.",
+    "Vous refusez et vous dites pourquoi.",
+    "Vous proposez un autre jour et une activité."
+   ],
+   "model": "Salut Hugo,\n\nMerci beaucoup pour ton invitation ! Je suis désolée, je ne peux pas venir samedi soir : c’est l’anniversaire de ma mère et nous allons au restaurant.\n\nEst-ce que tu es libre dimanche ? On peut aller au cinéma et après manger une crêpe au centre-ville.\n\nRéponds-moi vite !\nBises,\nMarina"
+  }
+ ],
+ "po": [
+  {
+   "es": "Entrevista",
+   "intro": "Entretien dirigé, 1 minuto más o menos, sin preparación. El examinador te pregunta sobre ti.",
+   "steps": [
+    {
+     "do": "Contesta con una frase completa.",
+     "hear": "Bonjour. Présentez-vous, s’il vous plaît.",
+     "sec": 25,
+     "model": "Bonjour. Je m’appelle Marina, j’ai vingt-deux ans et je suis espagnole."
+    },
+    {
+     "do": "Contesta con una frase completa.",
+     "hear": "Quel jour est-ce que vous n’aimez pas ? Pourquoi ?",
+     "sec": 18,
+     "model": "Je n’aime pas le lundi parce que je me lève tôt."
+    },
+    {
+     "do": "Contesta con una frase completa.",
+     "hear": "Comment est votre maison ?",
+     "sec": 18,
+     "model": "Mon appartement est petit, mais très clair. Il y a deux chambres et un balcon."
+    },
+    {
+     "do": "Contesta con una frase completa.",
+     "hear": "Qu’est-ce que vous allez faire ce soir ?",
+     "sec": 18,
+     "model": "Ce soir, je vais dîner avec une amie."
+    }
+   ]
+  },
+  {
+   "es": "Tarjetas",
+   "intro": "Échange d’informations, 2 minutos. Tienes seis tarjetas: haz una pregunta al examinador con cada palabra.",
+   "steps": [
+    {
+     "do": "Haz una pregunta con esta palabra. No hace falta usar la palabra exacta.",
+     "show": "Ville ?",
+     "sec": 15,
+     "model": "Dans quelle ville est-ce que vous habitez ?"
+    },
+    {
+     "do": "Haz una pregunta con esta palabra. No hace falta usar la palabra exacta.",
+     "show": "Cuisine ?",
+     "sec": 15,
+     "model": "Est-ce que vous aimez cuisiner ?"
+    },
+    {
+     "do": "Haz una pregunta con esta palabra. No hace falta usar la palabra exacta.",
+     "show": "Heure ?",
+     "sec": 15,
+     "model": "À quelle heure est-ce que vous vous levez ?"
+    },
+    {
+     "do": "Haz una pregunta con esta palabra. No hace falta usar la palabra exacta.",
+     "show": "Télévision ?",
+     "sec": 15,
+     "model": "Est-ce que vous regardez la télévision le soir ?"
+    },
+    {
+     "do": "Haz una pregunta con esta palabra. No hace falta usar la palabra exacta.",
+     "show": "Couleur ?",
+     "sec": 15,
+     "model": "Quelle est votre couleur préférée ?"
+    },
+    {
+     "do": "Haz una pregunta con esta palabra. No hace falta usar la palabra exacta.",
+     "show": "Transport ?",
+     "sec": 15,
+     "model": "Comment est-ce que vous venez au travail ?"
+    }
+   ]
+  },
+  {
+   "es": "Comprar un regalo",
+   "intro": "Dialogue simulé, 2 minutos. Estás en una tienda en Francia y buscas un regalo para una amiga. Preguntas, eliges y pagas.",
+   "steps": [
+    {
+     "do": "Saluda y di qué buscas y para quién.",
+     "hear": "Bonjour, je peux vous aider ?",
+     "show": "🧣 Écharpe : 25 €\n📕 Livre de cuisine : 18 €\n🕯️ Bougie : 12 €\n🎒 Sac : 40 €",
+     "sec": 25,
+     "model": "Bonjour madame. Je cherche un cadeau pour une amie. C’est son anniversaire."
+    },
+    {
+     "do": "Di qué le gusta y pregunta por un objeto.",
+     "hear": "Très bien. Qu’est-ce qu’elle aime ?",
+     "sec": 20,
+     "model": "Elle aime cuisiner. Est-ce que vous avez un livre de cuisine ?"
+    },
+    {
+     "do": "Pregunta el precio o pide otro color.",
+     "hear": "Oui, regardez, ce livre est très beau. Et j’ai aussi cette écharpe.",
+     "sec": 20,
+     "model": "L’écharpe est jolie. Vous l’avez en bleu ? Combien coûte le livre ?"
+    },
+    {
+     "do": "Elige, paga y despídete.",
+     "hear": "L’écharpe coûte vingt-cinq euros et le livre, dix-huit euros. Que prenez-vous ?",
+     "sec": 20,
+     "model": "Je prends le livre. Je paye par carte. Merci madame, au revoir !"
+    }
+   ]
+  }
+ ]
+}

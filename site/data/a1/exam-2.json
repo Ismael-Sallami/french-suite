@@ -1,0 +1,350 @@
+{
+ "level": "a1",
+ "n": 2,
+ "title": "Examen blanc 2",
+ "co": [
+  {
+   "plays": 2,
+   "intro": "Vous écoutez ce message sur votre répondeur téléphonique. Lisez les questions. Écoutez le document puis répondez.",
+   "es": "Contestador",
+   "preview": 30,
+   "pause": [
+    30,
+    30
+   ],
+   "blocks": [
+    {
+     "script": [["m1","Bonjour, ici le docteur Lambert. Votre rendez-vous de mardi est annulé, je suis désolé. Je vous propose vendredi, à neuf heures et quart. N’oubliez pas vos lunettes, c’est important. Le cabinet a une nouvelle adresse : il est maintenant en face de la poste. Pour confirmer, rappelez ma secrétaire avant midi. Merci, au revoir."]],
+     "items": [["Le nouveau rendez-vous est…",["samedi","mardi","vendredi"],2,"El martes está cancelado."],["À quelle heure ?",["9 h 15","9 h 45","9 h 30"],0,"« Neuf heures et quart. »"],["Qu’est-ce que vous devez apporter ?",["👓|gafas","📷|cámara de fotos","💳|tarjeta"],0,"« N’oubliez pas vos lunettes. »"],["Où est le cabinet du docteur ?",["À côté de l’hôpital","Derrière la gare","En face de la poste"],2,"« En face de la poste. »"]]
+    }
+   ]
+  },
+  {
+   "plays": 2,
+   "intro": "Vous êtes en France. Vous entendez cette annonce au supermarché. Lisez les questions. Écoutez le document puis répondez.",
+   "es": "Anuncio en el supermercado",
+   "preview": 30,
+   "pause": [
+    30,
+    30
+   ],
+   "blocks": [
+    {
+     "script": [["f1","Chers clients, bonjour ! Aujourd’hui, c’est la fête des fruits dans votre magasin. Le kilo de fraises est à deux euros cinquante. Vous achetez trois kilos d’oranges ? Le quatrième est gratuit ! Et pour les enfants, il y a un atelier de cuisine à seize heures, à côté de la boulangerie. Attention : ce soir, le magasin ferme à dix-neuf heures. Bonnes courses !"]],
+     "items": [["Quels fruits coûtent 2,50 € le kilo ?",["🍎|manzanas","🍓|fresas","🍊|naranjas"],1,"« Le kilo de fraises est à deux euros cinquante. »"],["Pour avoir un kilo d’oranges gratuit, il faut acheter…",["2 kilos","3 kilos","4 kilos"],1,"« Trois kilos… Le quatrième est gratuit. »"],["À 16 h, les enfants peuvent…",["dessiner","cuisiner","jouer au ballon"],1,"« Un atelier de cuisine. »"],["Ce soir, le magasin ferme à…",["16 h","19 h","20 h"],1,"« Ferme à dix-neuf heures. »"]]
+    }
+   ]
+  },
+  {
+   "plays": 2,
+   "intro": "Vous travaillez dans un hôtel en France. Votre directrice laisse ce message. Lisez les questions. Écoutez le document puis répondez.",
+   "es": "Mensaje del trabajo",
+   "preview": 30,
+   "pause": [
+    30,
+    30
+   ],
+   "blocks": [
+    {
+     "script": [["f2","Bonjour, c’est madame Garnier. Demain, vous commencez à sept heures, pas à huit heures. Un groupe de vingt touristes belges arrive le matin. D’abord, vous préparez les petits-déjeuners. Ensuite, vous donnez les clés aux clients. Monsieur Petit est en vacances, alors vous travaillez avec Sonia. Le midi, vous pouvez manger à l’hôtel. Bonne soirée !"]],
+     "items": [["Demain, vous commencez à…",["7 h","8 h","20 h"],0,"« À sept heures, pas à huit heures. »"],["Les touristes viennent…",["de Suisse","de Belgique","du Canada"],1,"« Touristes belges. »"],["Qu’est-ce que vous faites en premier ?",["Donner les clés","Appeler Sonia","Préparer les petits-déjeuners"],2,"« D’abord, vous préparez les petits-déjeuners. »"],["Pourquoi monsieur Petit ne travaille pas ?",["Il est malade.","Il est en réunion.","Il est en vacances."],2,"« Monsieur Petit est en vacances. »"]]
+    }
+   ]
+  },
+  {
+   "plays": 2,
+   "intro": "Vous allez entendre quatre petits dialogues correspondant à quatre situations différentes. Choisissez l’image qui correspond à chaque dialogue. Attention, il y a six images mais seulement quatre dialogues.",
+   "es": "Diálogos e imágenes",
+   "preview": 30,
+   "pause": [
+    15,
+    15
+   ],
+   "loop": true,
+   "options": [
+    {
+     "k": "A",
+     "pic": "🏥|hospital"
+    },
+    {
+     "k": "B",
+     "pic": "🍽️|restaurante"
+    },
+    {
+     "k": "C",
+     "pic": "🏊|piscina"
+    },
+    {
+     "k": "D",
+     "pic": "🏫|escuela"
+    },
+    {
+     "k": "E",
+     "pic": "👗|tienda de ropa"
+    },
+    {
+     "k": "F",
+     "pic": "✈️|aeropuerto"
+    }
+   ],
+   "blocks": [
+    {
+     "script": [["f1","J’aime bien cette robe. Vous l’avez en bleu ?"],["f2","Oui, bien sûr. Quelle est votre taille ?"]],
+     "items": [["Dialogue 1","E","Robe y taille: una tienda de ropa.",2]]
+    },
+    {
+     "script": [["m1","Votre passeport et votre billet, s’il vous plaît."],["f1","Voilà. À quelle heure part l’avion ?"]],
+     "items": [["Dialogue 2","F","Passeport y avion: el aeropuerto.",2]]
+    },
+    {
+     "script": [["f2","Aujourd’hui, le plat du jour, c’est du poulet avec du riz."],["m1","Très bien, je prends ça. Et une carafe d’eau."]],
+     "items": [["Dialogue 3","B","Le plat du jour: el restaurante.",2]]
+    },
+    {
+     "script": [["f1","Les enfants, ouvrez vos livres page dix."],["m1","Madame, je n’ai pas mon livre !"]],
+     "items": [["Dialogue 4","D","Una profesora y un alumno: la escuela.",2]]
+    }
+   ]
+  },
+  {
+   "plays": 2,
+   "intro": "Vous allez entendre un message. Quels objets sont donnés dans le message ? Vous entendez le nom de l’objet ? Répondez oui. Sinon, répondez non.",
+   "es": "Objetos",
+   "preview": 15,
+   "pause": [
+    15,
+    30
+   ],
+   "blocks": [
+    {
+     "script": [["f1","Allô, c’est maman. Je suis au magasin pour ton nouvel appartement. J’achète une lampe pour ta chambre et deux chaises. Est-ce que tu as déjà une table ? Il y a aussi un beau miroir, mais il est trop cher. Et pour la cuisine, je prends six verres. Bisous !"]],
+     "items": [["💡|lámpara","on",true,"« Une lampe pour ta chambre »"],["🪑|silla","on",true,"« Deux chaises »"],["🛏️|cama","on",false,"No menciona ninguna cama."],["📺|televisión","on",false,"No menciona la televisión."],["🪞|espejo","on",true,"« Un beau miroir »"]]
+    }
+   ]
+  }
+ ],
+ "ce": [
+  {
+   "intro": "Vous recevez ce message de votre voisine. Lisez le document et répondez aux questions.",
+   "es": "Mensaje de la vecina",
+   "blocks": [
+    {
+     "title": "De : Sylvie · Objet : Petit service",
+     "text": "Bonjour,\n\nJe pars au Portugal lundi pour dix jours. Est-ce que vous pouvez donner à manger à mon chat, Mimi ? Il mange deux fois par jour : le matin et le soir. Sa nourriture est dans la cuisine, sur le frigo. Il ne faut pas lui donner de lait !\n\nMa clé est chez monsieur Blanc, au troisième étage. S’il y a un problème, envoyez-moi un message : je ne réponds pas au téléphone à l’étranger.\n\nJe vais vous rapporter un petit cadeau !\nMerci mille fois,\nSylvie",
+     "items": [["Pourquoi est-ce que Sylvie vous écrit ?",["Elle cherche une personne pour son chat.","Elle vend son appartement.","Elle vous invite au Portugal."],0,"Pide que alguien dé de comer al gato."],["Sylvie part pendant…",["2 jours","3 jours","10 jours"],2,"« Pour dix jours. »"],["Où est la nourriture du chat ?",["Dans le frigo","Chez monsieur Blanc","Sur le frigo"],2,"« Sur le frigo »: encima, no dentro.",1.5],["Qu’est-ce que le chat ne doit pas boire ?",["🥛|leche","💧|agua","🍵|té"],0,"« Il ne faut pas lui donner de lait. »",1.5],["S’il y a un problème, vous devez…",["écrire à Sylvie","téléphoner à Sylvie","aller chez Sylvie"],0,"« Envoyez-moi un message. »"]]
+    }
+   ]
+  },
+  {
+   "intro": "Vous êtes en France, dans une piscine. Vous lisez ce panneau. Répondez aux questions.",
+   "es": "Cartel de la piscina",
+   "blocks": [
+    {
+     "title": "PISCINE DES TILLEULS",
+     "text": "Tarifs : adultes 4 € · enfants 2,50 € · gratuit pour les moins de 3 ans\n\nHoraires : lundi, mardi, jeudi et vendredi de 12 h à 20 h.\nMercredi et week-end de 9 h à 19 h.\n\nLe bonnet de bain est obligatoire (en vente à l’accueil : 3 €).\nPrenez une douche avant d’entrer dans l’eau.\nIl est interdit de manger près de l’eau. La cafétéria est au premier étage.\n\nCours de natation : demandez à l’accueil.",
+     "items": [["Qu’est-ce qui est interdit ?",["🏊|nadar","🍔|comer","🚿|ducharse"],1,"« Il est interdit de manger près de l’eau. »",2],["Combien paye un enfant de 2 ans ?",["0 €","2,50 €","4 €"],0,"Gratis para menores de 3 años."],["Le dimanche, la piscine ouvre à…",["9 h","12 h","19 h"],0,"« Mercredi et week-end de 9 h à 19 h. »"],["Pour nager, il faut…",["un bonnet de bain","un ticket de bus","des lunettes"],0,"« Le bonnet de bain est obligatoire. »"],["Pour les cours, vous devez…",["aller à la cafétéria","aller à l’accueil","envoyer un mail"],1,"« Demandez à l’accueil. »"]]
+    }
+   ]
+  },
+  {
+   "intro": "Vous cherchez une activité. Vous lisez ces annonces au centre culturel. Répondez aux questions.",
+   "es": "Actividades",
+   "blocks": [
+    {
+     "title": "CENTRE CULTUREL – AUTOMNE",
+     "text": "THÉÂTRE : tous les jeudis à 20 h. Pour les adultes. Pas d’expérience nécessaire.\n\nPHOTO : une sortie en ville le premier dimanche du mois. Apportez votre appareil !\n\nCHORALE : on chante ensemble le lundi de 18 h à 19 h 30. Gratuit.\n\nCUISINE DU MONDE : le samedi matin. En octobre, la cuisine marocaine. 12 € par cours, on mange ensemble à midi.\n\nJEUX DE SOCIÉTÉ : pour les familles, le mercredi de 14 h à 17 h.",
+     "items": [["Quelle activité est gratuite ?",["Le théâtre","La cuisine du monde","La chorale"],2,"« Chorale… Gratuit. »"],["Quand est-ce qu’on fait de la photo ?",["Tous les jours","Une fois par mois","Une fois par semaine"],1,"« Le premier dimanche du mois. »"],["À quelle heure finit la chorale ?",["À 18 h","À 19 h 30","À 20 h"],1,"« De 18 h à 19 h 30. »"],["Vous avez deux enfants. Vous pouvez aller avec eux…",["au théâtre","à la chorale du lundi soir","aux jeux de société"],2,"« Pour les familles. » El teatro es para adultos.",1.5],["Après le cours de cuisine, on…",["mange ensemble","va au marché","voit un film"],0,"« On mange ensemble à midi. »",1.5]]
+    }
+   ]
+  },
+  {
+   "intro": "Vous lisez cet article dans un journal francophone. Répondez aux questions.",
+   "es": "Artículo",
+   "blocks": [
+    {
+     "title": "Un café pour lire",
+     "text": "À Rennes, Mathilde et Omar ouvrent un café différent. Au Café des Pages, il y a plus de 2 000 livres et vous pouvez lire pendant des heures. Le café coûte 2 euros et les livres sont gratuits. Si vous aimez beaucoup un livre, vous pouvez l’emporter, mais il faut en laisser un autre.\n\nLe vendredi soir, un écrivain vient parler de son travail. Le dimanche, à 11 heures, Omar lit des histoires aux enfants.\n\nDans ce café, on ne peut pas utiliser son ordinateur. « Ici, on lit et on parle », explique Mathilde. Le café est ouvert tous les jours, sauf le lundi.",
+     "items": [["Le Café des Pages est…",["un cinéma","une école","un café avec des livres"],2,"« Il y a plus de 2 000 livres. »"],["Combien coûte un café ?",["2 €","5 €","11 €"],0,"« Le café coûte 2 euros. »"],["Pour prendre un livre chez vous, vous devez…",["payer 2 euros","donner un autre livre","écrire votre nom"],1,"« Il faut en laisser un autre. »",1.5],["Qu’est-ce qu’on ne peut pas utiliser ?",["☕|taza","📖|libro","💻|ordenador"],2,"« On ne peut pas utiliser son ordinateur. »",2],["Qui vient le vendredi soir ?",["Un écrivain","Un musicien","Un cuisinier"],0,"« Un écrivain vient parler de son travail. »",1.5]]
+    }
+   ]
+  }
+ ],
+ "pe": [
+  {
+   "es": "Formulario",
+   "type": "form",
+   "intro": "Rellena el formulario con los datos de esta persona. Un punto por casilla. Aquí los datos son inventados para poder corregirte: en el examen pones los tuyos.",
+   "text": "Daniel Moreno Ibáñez es mexicano, nació el 2 de octubre de 1995 y es cocinero. Vive en el número 25 de la rue Molière, en Lyon (69006), Francia. Su correo es daniel@post.example y su teléfono, 04 55 50 10 20. Quiere aprender natación. Hoy es 5 de septiembre de 2027.",
+   "title": "CLUB DE SPORT – INSCRIPTION",
+   "fields": [
+    [
+     "Nom",
+     ["Moreno Ibáñez","Moreno"],
+     true
+    ],
+    [
+     "Prénom",
+     ["Daniel"],
+     true
+    ],
+    [
+     "Date de naissance",
+     ["02/10/1995","2 octobre 1995","2/10/1995","le 2 octobre 1995","02-10-1995"],
+     true
+    ],
+    [
+     "Nationalité",
+     ["mexicain","mexicaine"],
+     true
+    ],
+    [
+     "Profession",
+     ["cuisinier"],
+     true
+    ],
+    [
+     "Adresse",
+     ["25 rue Molière","rue Molière 25"],
+     true
+    ],
+    [
+     "Code postal",
+     ["69006"],
+     true
+    ],
+    [
+     "Ville",
+     ["Lyon"],
+     true
+    ],
+    [
+     "Courriel",
+     ["daniel@post.example"],
+     true
+    ],
+    [
+     "Activité choisie",
+     ["natation","la natation"],
+     true
+    ]
+   ]
+  },
+  {
+   "es": "Mensaje de vacaciones",
+   "type": "write",
+   "words": 40,
+   "prompt": "Vous êtes en vacances. Vous écrivez un mail à une amie française. Vous dites où vous êtes et avec qui, vous parlez du temps et de vos activités.",
+   "points": [
+    "Vous dites où et avec qui vous êtes.",
+    "Vous parlez du temps.",
+    "Vous racontez vos activités."
+   ],
+   "model": "Chère Julie,\n\nJe suis en vacances à Lisbonne avec ma sœur. La ville est magnifique et les gens sont gentils. Il fait beau, mais il y a un peu de vent.\n\nLe matin, nous visitons des musées. L’après-midi, nous allons à la plage. Demain, nous allons prendre un petit bateau.\n\nEt toi, ça va ?\nBises,\nMarina"
+  }
+ ],
+ "po": [
+  {
+   "es": "Entrevista",
+   "intro": "Entretien dirigé, 1 minuto más o menos, sin preparación. El examinador te pregunta sobre ti.",
+   "steps": [
+    {
+     "do": "Contesta con una frase completa.",
+     "hear": "Bonjour. Vous pouvez épeler votre nom, s’il vous plaît ?",
+     "sec": 18,
+     "model": "Bonjour. Costa, C, O, S, T, A."
+    },
+    {
+     "do": "Contesta con una frase completa.",
+     "hear": "Où est-ce que vous habitez ?",
+     "sec": 18,
+     "model": "J’habite à Valence, dans un petit appartement avec mes parents."
+    },
+    {
+     "do": "Contesta con una frase completa.",
+     "hear": "Quelle est votre profession ?",
+     "sec": 18,
+     "model": "Je suis étudiante. J’étudie les langues."
+    },
+    {
+     "do": "Contesta con una frase completa.",
+     "hear": "Parlez-moi de votre journée. À quelle heure est-ce que vous vous levez ?",
+     "sec": 22,
+     "model": "Je me lève à sept heures et demie et je vais à l’université à neuf heures."
+    }
+   ]
+  },
+  {
+   "es": "Tarjetas",
+   "intro": "Échange d’informations, 2 minutos. Tienes seis tarjetas: haz una pregunta al examinador con cada palabra.",
+   "steps": [
+    {
+     "do": "Haz una pregunta con esta palabra. No hace falta usar la palabra exacta.",
+     "show": "Famille ?",
+     "sec": 15,
+     "model": "Est-ce que vous avez des enfants ?"
+    },
+    {
+     "do": "Haz una pregunta con esta palabra. No hace falta usar la palabra exacta.",
+     "show": "Sport ?",
+     "sec": 15,
+     "model": "Quel sport est-ce que vous faites ?"
+    },
+    {
+     "do": "Haz una pregunta con esta palabra. No hace falta usar la palabra exacta.",
+     "show": "Voiture ?",
+     "sec": 15,
+     "model": "Est-ce que vous avez une voiture ?"
+    },
+    {
+     "do": "Haz una pregunta con esta palabra. No hace falta usar la palabra exacta.",
+     "show": "Restaurant ?",
+     "sec": 15,
+     "model": "Est-ce que vous allez souvent au restaurant ?"
+    },
+    {
+     "do": "Haz una pregunta con esta palabra. No hace falta usar la palabra exacta.",
+     "show": "Date ?",
+     "sec": 15,
+     "model": "Quelle est la date de votre anniversaire ?"
+    },
+    {
+     "do": "Haz una pregunta con esta palabra. No hace falta usar la palabra exacta.",
+     "show": "Livre ?",
+     "sec": 15,
+     "model": "Quel est votre livre préféré ?"
+    }
+   ]
+  },
+  {
+   "es": "Reservar un hotel",
+   "intro": "Dialogue simulé, 2 minutos. Llegas a un hotel en Francia sin reserva. Pides una habitación, preguntas el precio y lo que incluye, y decides.",
+   "steps": [
+    {
+     "do": "Saluda y pide una habitación para dos noches.",
+     "hear": "Bonsoir, bienvenue à l’hôtel du Lac.",
+     "show": "🛏️ Chambre simple : 55 €\n🛏️🛏️ Chambre double : 80 €\n☕ Petit-déjeuner : 9 €\n🅿️ Parking : 10 €",
+     "sec": 25,
+     "model": "Bonsoir monsieur. Je voudrais une chambre pour deux nuits, s’il vous plaît."
+    },
+    {
+     "do": "Di qué tipo de habitación quieres y pregunta el precio.",
+     "hear": "Bien sûr. Une chambre simple ou une chambre double ?",
+     "sec": 20,
+     "model": "Une chambre simple, s’il vous plaît. C’est combien par nuit ?"
+    },
+    {
+     "do": "Pregunta por el desayuno: precio y hora.",
+     "hear": "Cinquante-cinq euros la nuit.",
+     "sec": 20,
+     "model": "D’accord. Est-ce que le petit-déjeuner est compris ? C’est à quelle heure ?"
+    },
+    {
+     "do": "Decide, di cómo pagas y despídete.",
+     "hear": "Le petit-déjeuner coûte neuf euros. Il est servi de sept heures à dix heures. Vous le prenez ?",
+     "sec": 20,
+     "model": "Oui, je prends la chambre avec le petit-déjeuner. Je peux payer par carte ? Merci, bonne soirée !"
+    }
+   ]
+  }
+ ]
+}

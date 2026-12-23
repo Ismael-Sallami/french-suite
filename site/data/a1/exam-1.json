@@ -1,0 +1,350 @@
+{
+ "level": "a1",
+ "n": 1,
+ "title": "Examen blanc 1",
+ "co": [
+  {
+   "plays": 2,
+   "intro": "Vous écoutez ce message sur votre répondeur téléphonique. Lisez les questions. Écoutez le document puis répondez.",
+   "es": "Contestador",
+   "preview": 30,
+   "pause": [
+    30,
+    30
+   ],
+   "blocks": [
+    {
+     "script": [["f1","Bonjour, c’est Claire, de l’école de cuisine Bon Appétit. Je vous appelle pour votre inscription au cours de pâtisserie. Le premier cours est jeudi, à dix-huit heures. L’école est au vingt-quatre, rue des Fleurs. Apportez un tablier, s’il vous plaît. Nous avons déjà les œufs et la farine. Si vous avez une question, envoyez-moi un mail. Merci et à jeudi !"]],
+     "items": [["Qu’est-ce que vous allez apprendre ?",["🎸|una guitarra","🏊|natación","🍰|un pastel"],2,"« Cours de pâtisserie »: repostería."],["Le premier cours est à…",["18 h","20 h","24 h"],0,"« Jeudi, à dix-huit heures. » 24 es el número de la calle."],["Qu’est-ce que vous devez apporter ?",["Un tablier","Des œufs","De la farine"],0,"Los huevos y la harina los pone la escuela."],["Pour poser une question, il faut…",["aller à l’école","envoyer un mail","téléphoner"],1,"« Envoyez-moi un mail. »"]]
+    }
+   ]
+  },
+  {
+   "plays": 2,
+   "intro": "Vous êtes en France. Vous entendez cette annonce à la gare. Lisez les questions. Écoutez le document puis répondez.",
+   "es": "Anuncio en la estación",
+   "preview": 30,
+   "pause": [
+    30,
+    30
+   ],
+   "blocks": [
+    {
+     "script": [["f2","Mesdames et messieurs, votre attention, s’il vous plaît. Le train pour Marseille de quinze heures dix a trente minutes de retard à cause de la neige. Il va partir du quai numéro sept. Vous pouvez attendre au café de la gare : les boissons chaudes sont gratuites pour les voyageurs. Merci de votre patience."]],
+     "items": [["Où va le train ?",["À Montpellier","À Mulhouse","À Marseille"],2,"« Le train pour Marseille. »"],["Le retard est de…",["10 minutes","15 minutes","30 minutes"],2,"« Trente minutes de retard. » 15:10 es la hora de salida."],["Quel temps fait-il ?",["🌧️|llueve","❄️|nieva","☀️|hace sol"],1,"« À cause de la neige. »"],["Qu’est-ce qui est gratuit ?",["📰|un periódico","☕|un café","🥪|un bocadillo"],1,"« Les boissons chaudes sont gratuites. »"]]
+    }
+   ]
+  },
+  {
+   "plays": 2,
+   "intro": "Vous travaillez en France. Votre collègue Nadia laisse ce message sur votre répondeur. Lisez les questions. Écoutez le document puis répondez.",
+   "es": "Mensaje del trabajo",
+   "preview": 30,
+   "pause": [
+    30,
+    30
+   ],
+   "blocks": [
+    {
+     "script": [["f1","Salut, c’est Nadia. Je ne viens pas au bureau ce matin : mon fils est malade et nous allons chez le médecin. Il y a une réunion à onze heures avec madame Roussel. Est-ce que tu peux préparer la salle ? C’est la petite salle, au deuxième étage. Il faut aussi acheter du café. Je t’appelle cet après-midi. Merci !"]],
+     "items": [["Pourquoi Nadia est absente ?",["Elle est en vacances.","Son train est en retard.","Son fils est malade."],2,"« Mon fils est malade. »"],["La réunion est à…",["2 h","11 h","12 h"],1,"« À onze heures. » El 2 es la planta."],["La salle est au…",["1er étage","2e étage","3e étage"],1,"« Au deuxième étage. »"],["Quand est-ce que Nadia va téléphoner ?",["Cet après-midi","Demain","Ce soir"],0,"« Je t’appelle cet après-midi. »"]]
+    }
+   ]
+  },
+  {
+   "plays": 2,
+   "intro": "Vous allez entendre quatre petits dialogues correspondant à quatre situations différentes. Choisissez l’image qui correspond à chaque dialogue. Attention, il y a six images mais seulement quatre dialogues.",
+   "es": "Diálogos e imágenes",
+   "preview": 30,
+   "pause": [
+    15,
+    15
+   ],
+   "loop": true,
+   "options": [
+    {
+     "k": "A",
+     "pic": "💊|farmacia"
+    },
+    {
+     "k": "B",
+     "pic": "🥖|panadería"
+    },
+    {
+     "k": "C",
+     "pic": "🚕|taxi"
+    },
+    {
+     "k": "D",
+     "pic": "🎬|cine"
+    },
+    {
+     "k": "E",
+     "pic": "📮|correos"
+    },
+    {
+     "k": "F",
+     "pic": "🏖️|playa"
+    }
+   ],
+   "blocks": [
+    {
+     "script": [["f1","Bonjour, je voudrais deux baguettes et un croissant."],["m1","Voilà. Trois euros vingt, s’il vous plaît."]],
+     "items": [["Dialogue 1","B","Baguettes y cruasán: la panadería.",2]]
+    },
+    {
+     "script": [["m1","Bonsoir madame. Vous allez où ?"],["f2","À la gare, s’il vous plaît. Vite, je suis en retard !"]],
+     "items": [["Dialogue 2","C","Pregunta el destino: es un taxista.",2]]
+    },
+    {
+     "script": [["f2","J’ai mal à la tête. Vous avez quelque chose ?"],["f1","Oui, prenez ce médicament trois fois par jour."]],
+     "items": [["Dialogue 3","A","Mal à la tête, médicament: la farmacia.",2]]
+    },
+    {
+     "script": [["m1","Deux places pour le film de vingt heures, s’il vous plaît."],["f1","Voilà vos billets. C’est la salle quatre."]],
+     "items": [["Dialogue 4","D","Places, film, salle: el cine.",2]]
+    }
+   ]
+  },
+  {
+   "plays": 2,
+   "intro": "Vous allez entendre un message. Quels objets sont donnés dans le message ? Vous entendez le nom de l’objet ? Répondez oui. Sinon, répondez non.",
+   "es": "Objetos",
+   "preview": 15,
+   "pause": [
+    15,
+    30
+   ],
+   "blocks": [
+    {
+     "script": [["m1","Coucou, c’est Thomas. Je pars en week-end à la montagne et je prépare mon sac. J’ai mon pull, mes gants et une bouteille d’eau. Mais je ne trouve pas mes lunettes ! Est-ce qu’elles sont chez toi ? Ah, et je cherche aussi mon parapluie. Rappelle-moi !"]],
+     "items": [["🧤|guantes","on",true,"« Mes gants »"],["📷|cámara de fotos","on",false,"No habla de fotos."],["👓|gafas","on",true,"« Je ne trouve pas mes lunettes. »"],["☂️|paraguas","on",true,"« Je cherche aussi mon parapluie. »"],["🔑|llaves","on",false,"No menciona ninguna llave."]]
+    }
+   ]
+  }
+ ],
+ "ce": [
+  {
+   "intro": "Vous recevez ce message de votre ami français. Lisez le document et répondez aux questions.",
+   "es": "Mensaje de un amigo",
+   "blocks": [
+    {
+     "title": "De : Julien · Objet : Samedi",
+     "text": "Salut !\n\nSamedi, c’est l’anniversaire de ma sœur Emma. Elle a dix-huit ans ! On fait une fête chez mes parents, à la campagne, à partir de 19 heures. Emma adore la musique : je vais lui offrir une guitare. Est-ce que tu peux faire un gâteau au chocolat ? Il n’y a pas de bus le soir, mais mon père vient te chercher à la gare à 18 h 30.\n\nTu viens ? Appelle-moi avant jeudi, je n’ai pas Internet cette semaine.\n\nJulien",
+     "items": [["Pourquoi est-ce que Julien vous écrit ?",["Pour vous inviter à une fête","Pour vendre une guitare","Pour parler de ses vacances"],0,"« On fait une fête chez mes parents. »"],["Où est la fête ?",["Au restaurant","À la gare","Chez les parents de Julien"],2,"« Chez mes parents, à la campagne. »"],["Qu’est-ce que vous devez apporter ?",["🎸|una guitarra","🎂|una tarta","🍷|vino"],1,"« Est-ce que tu peux faire un gâteau au chocolat ? » La guitarra la regala Julien.",1.5],["À quelle heure est-ce que le père de Julien va à la gare ?",["À 19 h","À 18 h 30","À 18 h"],1,"A las 19 empieza la fiesta.",1.5],["Comment devez-vous répondre à Julien ?",["📞|por teléfono","✉️|por carta","💻|por correo electrónico"],0,"« Appelle-moi avant jeudi, je n’ai pas Internet. »"]]
+    }
+   ]
+  },
+  {
+   "intro": "Vous êtes en France. Vous lisez ce panneau à l’entrée de la bibliothèque. Répondez aux questions.",
+   "es": "Cartel de la biblioteca",
+   "blocks": [
+    {
+     "title": "BIBLIOTHÈQUE VICTOR-HUGO",
+     "text": "Attention ! À partir du 2 mars, la bibliothèque déménage.\n\nNouvelle adresse : 8, avenue de la Paix.\nEn sortant d’ici, prenez la rue à gauche, traversez le pont, puis tournez à droite. La bibliothèque est en face du parc.\n\nHoraires : du mardi au samedi, de 10 h à 18 h.\nPour votre inscription, venez avec une photo et 5 euros.\nLes livres pour enfants sont au premier étage.",
+     "items": [["Quel est le chemin pour aller à la nouvelle bibliothèque ?",["⬅️🌉➡️|izquierda, puente, derecha","➡️🌉⬅️|derecha, puente, izquierda","⬅️🌳➡️|izquierda, parque, derecha"],0,"Calle a la izquierda, cruzar el puente y girar a la derecha.",2],["La nouvelle bibliothèque est…",["à côté de la gare","sur le pont","en face du parc"],2,"« En face du parc. »"],["Quel jour est-ce que la bibliothèque est fermée ?",["Le lundi","Le samedi","Le mardi"],0,"Abre de martes a sábado."],["Pour vous inscrire, vous apportez…",["un passeport","une photo","un livre"],1,"« Une photo et 5 euros. »"],["À quelle heure ferme la bibliothèque ?",["À 10 h","À 18 h","À 20 h"],1,"De 10 a 18 h."]]
+    }
+   ]
+  },
+  {
+   "intro": "Vous habitez en France. Vous lisez ces annonces dans votre immeuble. Répondez aux questions.",
+   "es": "Anuncios",
+   "blocks": [
+    {
+     "title": "PETITES ANNONCES",
+     "text": "COURS D’ESPAGNOL avec Marta. Le mercredi de 17 h à 18 h. 15 € l’heure. Premier cours gratuit.\n\nÀ VENDRE : vélo rouge, très bon état, 60 €. Appelez Karim le soir, après 20 h.\n\nBABY-SITTING : Chloé, étudiante, garde vos enfants le week-end. 10 € l’heure.\n\nPERDU : petit chat noir et blanc. Il s’appelle Biscuit. Appartement 12.\n\nFÊTE DES VOISINS : dimanche 24 mai, à 12 h, dans le jardin. Apportez une salade ou un dessert !",
+     "items": [["Qu’est-ce qui est gratuit ?",["Le vélo","Le baby-sitting","Le premier cours d’espagnol"],2,"« Premier cours gratuit. »"],["Quand pouvez-vous téléphoner à Karim ?",["Le soir","Le matin","Le midi"],0,"« Le soir, après 20 h. »"],["Quand travaille Chloé ?",["Tous les jours","Le samedi et le dimanche","Le mercredi"],1,"« Le week-end. »"],["Comment est le chat ?",["Noir et blanc","Grand et gris","Rouge"],0,"« Petit chat noir et blanc. »",1.5],["Où est la fête des voisins ?",["Dans l’appartement 12","Dans le jardin","Dans la rue"],1,"« Dans le jardin. »",1.5]]
+    }
+   ]
+  },
+  {
+   "intro": "Vous lisez cet article dans un journal francophone. Répondez aux questions.",
+   "es": "Artículo",
+   "blocks": [
+    {
+     "title": "Le marché de Noël ouvre ses portes",
+     "text": "Comme tous les ans, le marché de Noël de Colline-sur-Mer commence le premier samedi de décembre et dure trois semaines. Sur la place de la Mairie, 40 petites maisons en bois vendent des jouets, des bijoux et des spécialités de la région.\n\nCette année, il y a une nouveauté : les enfants peuvent faire du patin à glace le mercredi après-midi. C’est gratuit, mais il faut réserver sur le site de la ville. Pour manger, essayez la soupe de poisson, le plat préféré des visiteurs !\n\nLes voitures ne peuvent pas entrer au centre-ville. Prenez le bus numéro 5.",
+     "items": [["Le marché de Noël a lieu…",["une fois par an","une fois par semaine","une fois par mois"],0,"« Comme tous les ans. »"],["Le marché dure…",["1 jour","3 semaines","5 semaines"],1,"« Dure trois semaines. »"],["Quelle est la nouveauté cette année ?",["🐟|pescado","🧸|juguetes","⛸️|patinaje sobre hielo"],2,"« Les enfants peuvent faire du patin à glace. »",1.5],["Comment est-ce que vous réservez ?",["Par téléphone","À la mairie","Sur Internet"],2,"« Sur le site de la ville. »",2],["Comment pouvez-vous aller au marché ?",["🚗|en coche","🚌|en autobús","🚆|en tren"],1,"« Prenez le bus numéro 5. » Los coches no pueden entrar.",1.5]]
+    }
+   ]
+  }
+ ],
+ "pe": [
+  {
+   "es": "Formulario",
+   "type": "form",
+   "intro": "Rellena el formulario con los datos de esta persona. Un punto por casilla. Aquí los datos son inventados para poder corregirte: en el examen pones los tuyos.",
+   "text": "Lucía Vega Romero es española. Nació el 14 de marzo de 1998 y es enfermera. Vive en la calle Sol, 7, en Valencia (código postal 46001), España. Su correo es lucia@post.example y su teléfono, 0034 555 010 203. Llega al hotel de Niza el 3 de julio de 2027.",
+   "title": "HÔTEL DU PORT – FICHE D’INSCRIPTION",
+   "fields": [
+    [
+     "Nom",
+     ["Vega Romero","Vega"],
+     true
+    ],
+    [
+     "Prénom",
+     ["Lucía"],
+     true
+    ],
+    [
+     "Date de naissance",
+     ["14/03/1998","14 mars 1998","14-03-1998","14/3/1998","le 14 mars 1998"],
+     true
+    ],
+    [
+     "Nationalité",
+     ["espagnole"],
+     true
+    ],
+    [
+     "Profession",
+     ["infirmière"],
+     true
+    ],
+    [
+     "Adresse",
+     ["calle Sol 7","7 calle Sol","7 rue Sol","rue Sol 7"],
+     true
+    ],
+    [
+     "Code postal",
+     ["46001"],
+     true
+    ],
+    [
+     "Pays",
+     ["Espagne","l’Espagne"],
+     true
+    ],
+    [
+     "Courriel",
+     ["lucia@post.example"],
+     true
+    ],
+    [
+     "Date d’arrivée",
+     ["03/07/2027","3 juillet 2027","3/7/2027","le 3 juillet 2027","03-07-2027"],
+     true
+    ]
+   ]
+  },
+  {
+   "es": "Invitación",
+   "type": "write",
+   "words": 40,
+   "prompt": "Vous écrivez une lettre à un ami français. Vous l’invitez chez vous pour une semaine. Vous parlez de votre ville et des activités que vous pouvez faire ensemble.",
+   "points": [
+    "Vous l’invitez chez vous.",
+    "Vous parlez de votre ville.",
+    "Vous proposez des activités."
+   ],
+   "model": "Cher Lucas,\n\nComment vas-tu ? Je t’invite chez moi une semaine en juillet. J’habite dans une petite ville près de la mer. Il fait toujours beau et les gens sont très gentils.\n\nOn peut aller à la plage, faire du vélo et visiter le vieux château. Le soir, je vais cuisiner une paella pour toi !\n\nJ’attends ta réponse.\nBises,\nMarina"
+  }
+ ],
+ "po": [
+  {
+   "es": "Entrevista",
+   "intro": "Entretien dirigé, 1 minuto más o menos, sin preparación. El examinador te pregunta sobre ti.",
+   "steps": [
+    {
+     "do": "Contesta con una frase completa.",
+     "hear": "Bonjour. Comment vous appelez-vous ?",
+     "sec": 18,
+     "model": "Bonjour. Je m’appelle Marina Costa."
+    },
+    {
+     "do": "Contesta con una frase completa.",
+     "hear": "Quelle est votre nationalité ?",
+     "sec": 18,
+     "model": "Je suis espagnole. Je viens de Valence."
+    },
+    {
+     "do": "Contesta con una frase completa.",
+     "hear": "Est-ce que vous avez des frères et sœurs ?",
+     "sec": 18,
+     "model": "Oui, j’ai un frère. Il s’appelle Pablo et il a quinze ans."
+    },
+    {
+     "do": "Contesta con una frase completa.",
+     "hear": "Qu’est-ce que vous aimez faire le week-end ?",
+     "sec": 18,
+     "model": "J’aime faire du sport et aller au cinéma avec mes amis."
+    }
+   ]
+  },
+  {
+   "es": "Tarjetas",
+   "intro": "Échange d’informations, 2 minutos. Tienes seis tarjetas: haz una pregunta al examinador con cada palabra.",
+   "steps": [
+    {
+     "do": "Haz una pregunta con esta palabra. No hace falta usar la palabra exacta.",
+     "show": "Musique ?",
+     "sec": 15,
+     "model": "Est-ce que vous aimez la musique ? Quelle musique écoutez-vous ?"
+    },
+    {
+     "do": "Haz una pregunta con esta palabra. No hace falta usar la palabra exacta.",
+     "show": "Vacances ?",
+     "sec": 15,
+     "model": "Où est-ce que vous allez en vacances ?"
+    },
+    {
+     "do": "Haz una pregunta con esta palabra. No hace falta usar la palabra exacta.",
+     "show": "Travail ?",
+     "sec": 15,
+     "model": "Est-ce que vous travaillez le samedi ?"
+    },
+    {
+     "do": "Haz una pregunta con esta palabra. No hace falta usar la palabra exacta.",
+     "show": "Petit-déjeuner ?",
+     "sec": 15,
+     "model": "Qu’est-ce que vous mangez au petit-déjeuner ?"
+    },
+    {
+     "do": "Haz una pregunta con esta palabra. No hace falta usar la palabra exacta.",
+     "show": "Animal ?",
+     "sec": 15,
+     "model": "Est-ce que vous avez un chien ou un chat ?"
+    },
+    {
+     "do": "Haz una pregunta con esta palabra. No hace falta usar la palabra exacta.",
+     "show": "Langues ?",
+     "sec": 15,
+     "model": "Vous parlez combien de langues ?"
+    }
+   ]
+  },
+  {
+   "es": "Comprar en el mercado",
+   "intro": "Dialogue simulé, 2 minutos. Estás en un mercado francés y quieres preparar una ensalada para cuatro personas. Preguntas los precios, eliges, dices las cantidades y pagas.",
+   "steps": [
+    {
+     "do": "Saluda y di qué quieres comprar.",
+     "hear": "Bonjour ! Qu’est-ce que je vous sers ?",
+     "show": "🍅 Tomates : 3 € le kilo\n🥬 Salade : 1,20 €\n🥚 Œufs : 2 € les six\n🧀 Fromage de chèvre : 4 €",
+     "sec": 25,
+     "model": "Bonjour madame. Je voudrais un kilo de tomates et une salade, s’il vous plaît."
+    },
+    {
+     "do": "Pide otra cosa y pregunta su precio.",
+     "hear": "Voilà. Et avec ça ?",
+     "sec": 20,
+     "model": "Je voudrais aussi du fromage de chèvre. C’est combien ?"
+    },
+    {
+     "do": "Contesta y pregunta cuánto es todo.",
+     "hear": "Quatre euros. Il est très bon, vous savez. Vous en voulez un ?",
+     "sec": 20,
+     "model": "Oui, un fromage, s’il vous plaît. C’est tout. Ça fait combien ?"
+    },
+    {
+     "do": "Paga, da las gracias y despídete.",
+     "hear": "Ça fait huit euros vingt. Vous payez comment ?",
+     "sec": 20,
+     "model": "Je paye en espèces. Voilà dix euros. Merci beaucoup et bonne journée !"
+    }
+   ]
+  }
+ ]
+}
