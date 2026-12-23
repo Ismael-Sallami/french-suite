@@ -1,0 +1,121 @@
+{
+ "level": "a2",
+ "units": [
+  {
+   "id": 1,
+   "t": "En métro ou à vélo ?",
+   "es": "Moverse por la ciudad",
+   "vocab": "transports",
+   "grammar": ["y-en"],
+   "videos": [{"id":"Kw6SlbImmkY","t":"Les transports publics à Paris","q":[["Pour prendre le métro puis le bus avec des tickets, il faut…",["le même ticket","payer en espèces","un autre ticket"],2,"« Il faut utiliser un autre ticket. »"],["Où circule le tram parisien ?",["Autour de Paris","Dans le centre de Paris","Seulement en banlieue lointaine"],0,"« On ne peut pas aller au centre de Paris en tramway. »"],["Pourquoi Hélène ne s’assoit pas dans le tram ?",["Elle est en retard.","Elle descend au prochain arrêt.","Il n’y a pas de place."],1,"« Elle ne s’est pas assise parce qu’elle descend au prochain arrêt. »"],["Comment Judith rentre-t-elle chez elle ?",["En bus","En taxi","En Vélib'"],2,"Hace bueno y coge una bici pública."]]}],
+   "task": "Cuenta cómo vas a tu trabajo o a clase, cuánto tardas y qué transporte prefieres y por qué."
+  },
+  {
+   "id": 2,
+   "t": "Chez le médecin",
+   "es": "Síntomas, citas y consejos",
+   "vocab": "sante",
+   "grammar": ["obligation"],
+   "videos": [{"id":"071rT-6irr8","t":"Un rendez-vous médical","q":[["Depuis quand Hélène est-elle malade ?",["Depuis 2 semaines","Depuis 3 jours","Depuis 5 jours"],1,"« Depuis trois jours, je suis fatiguée. »"],["À quelle heure est son rendez-vous ?",["À 5 h","À 15 h","À 17 h"],1,"« Aujourd’hui à 15 h avec le docteur Malodo. »"],["Que doit-elle apporter ?",["Son ordonnance","Sa carte Vitale","Son passeport"],1,"Es la tarjeta sanitaria francesa."],["En France, pour une urgence médicale, on appelle…",["le 12","le 15","le 17"],1,"El 15 es el SAMU; también vale el 112."]]}],
+   "task": "Llama al médico: di quién eres, qué te pasa, desde cuándo, y pide cita. Haz los dos papeles."
+  },
+  {
+   "id": 3,
+   "t": "Tu es libre vendredi ?",
+   "es": "Planes, invitaciones y futuro",
+   "vocab": "projets",
+   "grammar": ["futur"],
+   "videos": [{"id":"VidF6hKAiZo","t":"Parler de ses projets","q":[["Pourquoi l’enregistrement n’est pas possible vendredi ?",["Elle travaille.","Elle va à un mariage.","Elle est malade."],1,"« Je vais à un mariage en Normandie. »"],["Quel jour de la semaine suivante n’est pas possible ?",["Mardi","Lundi","Mercredi"],2,"« Tous les jours sauf le mercredi. »"],["Quel âge va avoir une des deux femmes ?",["20 ans","30 ans","40 ans"],1,"« Tu vas avoir 30 ans. »"],["Pourquoi ne va-t-elle pas à la fête à Reims ?",["Le train va coûter trop cher.","Elle n’est pas invitée.","Elle n’aime pas les fêtes."],0,"« Le train va coûter trop cher parce que c’est pendant les fêtes. »"]]}],
+   "task": "Invita a un amigo a un plan para el fin de semana y contesta a otra invitación que no puedes aceptar."
+  },
+  {
+   "id": 4,
+   "t": "Qu’est-ce que tu as fait ?",
+   "es": "Contar lo que pasó",
+   "vocab": "souvenirs",
+   "grammar": ["passe-compose"],
+   "videos": [{"id":"7n6U46hICDo","t":"Parler du passé","ch":"Easy Languages","q":[["Dans quelle ville est tourné l’épisode ?",["Budapest","Prague","Paris"],0,"En la plaza Deák, en Budapest."],["Depuis combien de temps a-t-elle le permis de conduire ?",["3 ans","4 ans","10 ans"],1,"« Ça fait quatre ans que j’ai le permis. »"],["Que faisaient ses amis au bord de l’eau en été ?",["Ils vendaient des glaces.","Ils travaillaient.","Ils s’asseyaient et parlaient."],2,"Iban a sentarse y a pasar un buen rato juntos."],["Combien de fois est-elle allée à Paris ?",["1 fois","3 fois","10 fois"],1,"« Je suis allée à Paris trois fois. »"]]}],
+   "task": "Cuenta tu último fin de semana en ocho frases. Usa d’abord, ensuite, après y enfin."
+  },
+  {
+   "id": 5,
+   "t": "Ça te va bien !",
+   "es": "Ropa, tallas y colores",
+   "vocab": "vetements",
+   "grammar": ["demonstratifs"],
+   "videos": [{"id":"zqF32466pDM","t":"Les vêtements","q":[["Qu’est-ce qu’elle prépare avec ses vêtements ?",["Une fête","Une valise","Une vente"],1,"Prepara la maleta para unos días de viaje."],["Combien de paires de chaussures prend-elle dans la valise ?",["2","3","5"],1,"« Trois paires de chaussures », además de las que lleva puestas."],["Quelle phrase est correcte ?",["Je porte en jean.","Je suis en jean.","Je suis en un jean."],1,"Être en + ropa, sin artículo; porter + artículo."],["Pour dire la matière, on dit : un sac…",["en cuir","du cuir","à cuir"],0,"El material va con en: en laine, en coton."]]}],
+   "task": "Describe la ropa que llevas hoy: prenda, color y material. Después, la de otra persona."
+  },
+  {
+   "id": 6,
+   "t": "Bon voyage !",
+   "es": "Viajar en tren y en avión",
+   "vocab": "voyage",
+   "grammar": ["imparfait"],
+   "videos": [{"id":"_9hbPW7tbLU","t":"Prendre le train pour Bruxelles","q":[["De quelle gare part le train ?",["De la gare du Nord","De la gare de Lyon","De la gare de l’Est"],0,"De ahí salen los trenes hacia el norte y Bélgica."],["Quand annonce-t-on la voie, en général ?",["1 heure avant le départ","5 minutes avant le départ","20 minutes avant le départ"],2,"« Vingt minutes avant le départ du train. »"],["Où faut-il aller pour téléphoner ?",["Au wagon-bar","Aux toilettes","Hors de la voiture"],2,"Para no molestar, se sale del vagón."],["Que dit-elle du Wi-Fi du train ?",["Il n’est pas très bon.","Il est excellent.","Il est payant."],0,"« Il n’est pas de très bonne qualité. »"]]}],
+   "task": "Cuenta un viaje: adónde fuiste, con quién, cómo era el sitio y qué pasó."
+  },
+  {
+   "id": 7,
+   "t": "L’entretien d’embauche",
+   "es": "Trabajo y peticiones formales",
+   "vocab": "emploi",
+   "grammar": ["politesse"],
+   "videos": [{"id":"cxl-necIvrA","t":"Un entretien d’embauche","q":[["Pour quel métier est l’entretien ?",["Vendeuse","Professeur de français","Journaliste"],1,"Es en un instituto francés de Berna."],["Qu’a-t-elle fait après ses études ?",["Un stage en banque","Un master en Chine","Un voyage en Europe"],2,"Pasó un año recorriendo Europa."],["Quel est un de ses points forts ?",["Sa créativité","Son informatique","Sa ponctualité"],0,"« Ma créativité, mon sérieux et mon empathie. »"],["À la fin d’un entretien, il est bon de…",["partir vite","poser des questions","parler de sa famille"],1,"Demuestra que el puesto te interesa."]]}],
+   "task": "Prepara tu entrevista: preséntate, di dos cualidades, un defecto y haz dos preguntas sobre el puesto."
+  },
+  {
+   "id": 8,
+   "t": "Mon nouvel appartement",
+   "es": "Buscar piso y describirlo",
+   "vocab": "logement",
+   "grammar": ["relatifs"],
+   "videos": [{"id":"HADlVv4nZZQ","t":"Le nouvel appartement d’Hélène","q":[["Dans quel pays habite maintenant Hélène ?",["Aux Pays-Bas","En Suisse","En Belgique"],0,"Se ha mudado a La Haya."],["À quel étage est son appartement ?",["Au 1er étage","Au 3e étage","Au 6e étage"],1,"« C’est au troisième étage. »"],["Qu’est-ce qui n’est pas encore arrivé ?",["Le canapé","La télé","Le lit"],1,"« Elle n’a pas encore été livrée. »"],["Comment est la salle de bain ?",["Très petite","Très ancienne","Très grande"],0,"Solo hay una ducha y un lavabo pequeño."]]}],
+   "task": "Llama a una agencia: explica qué piso buscas, para cuándo, tu presupuesto y qué es imprescindible."
+  },
+  {
+   "id": 9,
+   "t": "À la plage",
+   "es": "Vacaciones y actividades al aire libre",
+   "vocab": "ete",
+   "grammar": ["pronoms"],
+   "videos": [{"id":"5mNqu-nZxrc","t":"Une journée à la plage","q":[["Pourquoi prend-elle toujours de l’eau ?",["Pour laver le sable","Pour jouer","Pour rester hydratée"],2,"« Pour rester hydratée pendant les longues journées d’été. »"],["Pour acheter une glace sur la plage, il faut parfois…",["une carte bancaire","une réservation","de l’argent liquide"],2,"En algunos chiringuitos no aceptan tarjeta."],["À quelles heures est-il déconseillé de se baigner ?",["Entre 8 h et 10 h","Entre midi et 16 h","Entre 18 h et 20 h"],1,"Son las horas de más calor."],["Que mange-t-on au barbecue dans la vidéo ?",["Des pâtes","Des saucisses et des légumes","Des crêpes"],1,"También queso, y ensalada para acompañar."]]}],
+   "task": "Recomienda un sitio de vacaciones: cómo es, qué se puede hacer y qué hay que llevar."
+  },
+  {
+   "id": 10,
+   "t": "Ma saison préférée",
+   "es": "Gustos y comparaciones",
+   "vocab": "saisons",
+   "grammar": ["comparatif"],
+   "videos": [{"id":"uHufTcchpW0","t":"Quelle est votre saison préférée ?","note":"gente de la calle, velocidad normal","q":[["Pourquoi la première personne n’aime-t-elle pas l’été ?",["Il pleut souvent.","Il y a trop de monde.","Il fait trop chaud."],2,"« L’été, il fait trop chaud. »"],["À Berlin, l’hiver est…",["long et dur","sec et chaud","court et doux"],0,"« L’hiver, il est très long, il est très dur. »"],["Qu’est-ce que plusieurs personnes aiment en automne ?",["Les couleurs","La neige","Les vacances"],0,"« Les couleurs » se repite en varias respuestas."],["Pour une personne, janvier et février sont…",["les meilleurs mois","des mois de fête","un long tunnel"],2,"« Janvier, février, un long tunnel pour moi. »"]]}],
+   "task": "Compara dos estaciones: tiempo, ropa, comida y actividades. Di cuál prefieres y por qué."
+  }
+ ],
+ "extra": [
+  {
+   "id": "GgrP95Y29Cs",
+   "t": "Faire des crêpes en français lent",
+   "ch": "Easy French",
+   "why": "Una receta paso a paso"
+  },
+  {
+   "id": "3jdRN1LZvSg",
+   "t": "Au marché",
+   "ch": "Easy French",
+   "why": "Compras de verdad, despacio"
+  },
+  {
+   "id": "8XuitB3-s6k",
+   "t": "A Day in My Life in French",
+   "ch": "Piece of French",
+   "why": "Un día narrado con calma y con subtítulos"
+  },
+  {
+   "id": "M3FqImyNyg8",
+   "t": "Dialogues niveau A2",
+   "ch": "Français avec Pierre",
+   "why": "Media hora de diálogos para el oído"
+  }
+ ]
+}

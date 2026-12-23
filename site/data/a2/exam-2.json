@@ -1,0 +1,347 @@
+{
+ "level": "a2",
+ "n": 2,
+ "title": "Examen blanc 2",
+ "co": [
+  {
+   "plays": 2,
+   "intro": "Vous écoutez des annonces publiques. Lisez la question. Écoutez le document puis répondez.",
+   "es": "Avisos públicos",
+   "preview": 15,
+   "pause": [
+    10,
+    10
+   ],
+   "blocks": [
+    {
+     "title": "Document 1",
+     "script": [["f2","Le train à destination de Strasbourg partira avec quarante minutes de retard. Les voyageurs peuvent demander une boisson gratuite au point d’information."]],
+     "items": [["Les voyageurs peuvent recevoir…",["🥪|un bocadillo","💶|dinero","🥤|una bebida"],2,"« Une boisson gratuite au point d’information. »"]]
+    },
+    {
+     "title": "Document 2",
+     "script": [["m1","Votre attention, s’il vous plaît. La piscine sera fermée demain pour nettoyage. Elle ouvrira de nouveau vendredi à neuf heures."]],
+     "items": [["Pourquoi la piscine sera-t-elle fermée ?",["C’est un jour de fête.","Il y a une compétition.","On va la nettoyer."],2,"« Fermée demain pour nettoyage. »"]]
+    },
+    {
+     "title": "Document 3",
+     "script": [["f1","Mesdames, messieurs, une voiture blanche bloque l’entrée des pompiers. Le propriétaire doit la déplacer immédiatement. Merci."]],
+     "items": [["Que doit faire le propriétaire ?",["Déplacer sa voiture","Appeler les pompiers","Laver sa voiture"],0,"« Le propriétaire doit la déplacer. »"]]
+    },
+    {
+     "title": "Document 4",
+     "script": [["f2","Chers clients, il est midi et demi. Venez goûter gratuitement nos fromages de Savoie au fond du magasin, à côté du poisson."]],
+     "items": [["Qu’est-ce que vous pouvez goûter ?",["🐟|pescado","🍷|vino","🧀|queso"],2,"« Goûter gratuitement nos fromages. » El pescado está al lado."]]
+    },
+    {
+     "title": "Document 5",
+     "script": [["f1","Chers visiteurs, la visite guidée en français commence dans cinq minutes. Rendez-vous devant la grande horloge, au premier étage."]],
+     "items": [["Où commence la visite ?",["Devant une horloge","À l’entrée","Devant la boutique"],0,"« Devant la grande horloge. »"]]
+    },
+    {
+     "title": "Document 6",
+     "script": [["f1","À cause du vent, les bateaux pour les îles ne partiront pas ce matin. Les billets peuvent être échangés ou remboursés au guichet."]],
+     "items": [["Pourquoi les bateaux ne partent pas ?",["💨|por el viento","🌫️|por la niebla","⚡|por la tormenta"],0,"« À cause du vent. »"]]
+    }
+   ]
+  },
+  {
+   "plays": 2,
+   "intro": "Vous écoutez la radio. Lisez les questions. Écoutez le document puis répondez.",
+   "es": "Radio",
+   "preview": 15,
+   "pause": [
+    10,
+    10
+   ],
+   "blocks": [
+    {
+     "title": "Document 1",
+     "script": [["m1","Vous cherchez un cadeau original ? Dimanche, dans le quartier Saint-Paul, soixante artistes ouvrent leur atelier au public. Vous pourrez les regarder travailler et acheter directement des tableaux. Prenez un plan à l’office de tourisme : il est indispensable, parce que les ateliers ne sont pas dans la même rue."]],
+     "items": [["Qu’est-ce qu’on peut acheter dimanche ?",["🪴|plantas","🖼️|cuadros","👗|vestidos"],1,"« Acheter directement des tableaux. »",0.5],["Pour la visite, il faut prendre…",["un plan","un guide","un billet"],0,"« Prenez un plan… il est indispensable. »"]]
+    },
+    {
+     "title": "Document 2",
+     "script": [["f1","À partir du premier septembre, les transports seront gratuits le week-end dans toute la ville de Rouen. Le maire veut encourager les habitants à laisser leur voiture à la maison. En semaine, le ticket coûtera toujours un euro soixante-dix."]],
+     "items": [["Quand les transports seront-ils gratuits ?",["Tous les jours","Le week-end","En semaine"],1,"« Gratuits le week-end. »"],["Le maire veut que les habitants utilisent moins…",["le vélo","le bus","la voiture"],2,"« Laisser leur voiture à la maison. »"]]
+    },
+    {
+     "title": "Document 3",
+     "script": [["f2","Notre invité s’appelle Yanis. À dix-neuf ans, il a fait mille deux cents kilomètres à pied, de Brest jusqu’à Nice, avec son âne ! Il a dormi dans des fermes et il a beaucoup parlé avec les gens. Il prépare maintenant un livre avec ses photos, qui sortira au printemps."]],
+     "items": [["Qu’est-ce que Yanis a fait ?",["Il a couru un marathon.","Il a traversé la France à pied.","Il a acheté une ferme."],1,"« Mille deux cents kilomètres à pied, de Brest jusqu’à Nice. »",2],["Qu’est-ce que Yanis prépare ?",["Un film","Un autre voyage","Un livre"],2,"« Il prépare maintenant un livre avec ses photos. »",0.5]]
+    }
+   ]
+  },
+  {
+   "plays": 2,
+   "intro": "Vous écoutez ce message sur un répondeur téléphonique. Lisez les questions. Écoutez le document puis répondez.",
+   "es": "Contestador",
+   "preview": 30,
+   "pause": [
+    30,
+    30
+   ],
+   "blocks": [
+    {
+     "script": [["m1","Bonjour, je suis Denis Lefort, du garage. Votre voiture est réparée. Il y avait un problème de batterie, ce n’était pas grave. J’ai aussi changé deux pneus, parce que les vôtres étaient trop vieux. Ça fait deux cent quarante euros. Je ferme à dix-huit heures, mais aujourd’hui, je pars plus tôt : je dois chercher ma fille à l’école. Venez donc avant seize heures ou demain matin. N’oubliez pas d’apporter les papiers de la voiture. Ah, une dernière chose : j’ai trouvé un petit sac noir sous le siège. Je l’ai mis dans mon bureau. À bientôt !"]],
+     "items": [["Pourquoi Denis Lefort téléphone-t-il ?",["La voiture est prête.","La voiture est encore en panne.","La voiture est à vendre."],0,"« Votre voiture est réparée. »",0.5],["Qu’est-ce qu’il a changé aussi ?",["Une porte","Un siège","Des pneus"],2,"« J’ai aussi changé deux pneus. »",2],["Le prix est de…",["140 €","204 €","240 €"],2,"« Deux cent quarante euros. »",0.5],["Aujourd’hui, il faut venir avant…",["10 h","16 h","18 h"],1,"Se va antes para recoger a su hija.",0.5],["Vous devez apporter…",["🔑|las llaves","📄|los papeles","📷|una foto"],1,"« Les papiers de la voiture. »",1.5],["Où est le sac noir ?",["À l’école","Sous le siège","Dans le bureau"],2,"« Je l’ai mis dans mon bureau. » Lo encontró bajo el asiento."]]
+    }
+   ]
+  },
+  {
+   "plays": 2,
+   "intro": "Vous écoutez quatre dialogues. Associez chaque dialogue à la situation correspondante. Attention : il y a six situations mais seulement quatre dialogues.",
+   "es": "Diálogos y situaciones",
+   "preview": 30,
+   "pause": [
+    10,
+    15
+   ],
+   "loop": true,
+   "options": [
+    {
+     "k": "A",
+     "title": "Se plaindre",
+     "short": "Se plaindre"
+    },
+    {
+     "k": "B",
+     "title": "Demander son chemin",
+     "short": "Demander son chemin"
+    },
+    {
+     "k": "C",
+     "title": "Accepter une proposition",
+     "short": "Accepter une proposition"
+    },
+    {
+     "k": "D",
+     "title": "Prendre rendez-vous",
+     "short": "Prendre rendez-vous"
+    },
+    {
+     "k": "E",
+     "title": "Remercier",
+     "short": "Remercier"
+    },
+    {
+     "k": "F",
+     "title": "Donner des nouvelles",
+     "short": "Donner des nouvelles"
+    }
+   ],
+   "blocks": [
+    {
+     "script": [["f2","Bonjour, je voudrais voir le dentiste, s’il vous plaît."],["f1","Jeudi à onze heures, ça vous convient ?"],["f2","Oui, parfait."]],
+     "items": [["Dialogue 1","D","Fija día y hora con el dentista.",2]]
+    },
+    {
+     "script": [["m1","Monsieur, ma soupe est froide et j’attends depuis quarante minutes !"],["m2","Je suis vraiment désolé, monsieur."]],
+     "items": [["Dialogue 2","A","El cliente se queja.",0.5]]
+    },
+    {
+     "script": [["f1","Et si on partait en Bretagne en août ?"],["m1","Oh oui, bonne idée ! Je regarde les hôtels tout de suite."]],
+     "items": [["Dialogue 3","C","« Oh oui, bonne idée »: acepta.",2.5]]
+    },
+    {
+     "script": [["f2","Tiens, comment va ta sœur ?"],["m1","Très bien ! Elle a eu un bébé la semaine dernière. Il s’appelle Noé."]],
+     "items": [["Dialogue 4","F","Da noticias de su hermana.",2]]
+    }
+   ]
+  }
+ ],
+ "ce": [
+  {
+   "intro": "Vous travaillez dans un office de tourisme en France. Associez chaque visiteur à l’activité qui lui convient. Chaque activité correspond à une seule personne.",
+   "es": "Personas y anuncios",
+   "options": [
+    {
+     "k": "1",
+     "title": "Musée de l’Aviation",
+     "short": "Musée de l’Aviation",
+     "text": "Plus de 50 avions anciens. Fermé le mardi. Parking gratuit."
+    },
+    {
+     "k": "2",
+     "title": "Balade à cheval",
+     "short": "Balade à cheval",
+     "text": "Deux heures en forêt avec un guide. À partir de 10 ans. Débutants acceptés."
+    },
+    {
+     "k": "3",
+     "title": "Dîner-spectacle",
+     "short": "Dîner-spectacle",
+     "text": "Repas de cinq plats et chansons françaises. Vendredi et samedi soir. 55 €."
+    },
+    {
+     "k": "4",
+     "title": "Marché de nuit",
+     "short": "Marché de nuit",
+     "text": "Produits de la région et objets faits main. Tous les mardis d’été, jusqu’à minuit."
+    },
+    {
+     "k": "5",
+     "title": "Parc des Oiseaux",
+     "short": "Parc des Oiseaux",
+     "text": "Idéal avec de jeunes enfants : jeux, pique-nique et petits animaux à toucher."
+    },
+    {
+     "k": "6",
+     "title": "Thermes romains",
+     "short": "Thermes romains",
+     "text": "Bains chauds et massages. Interdit aux moins de 18 ans. Silence demandé."
+    }
+   ],
+   "blocks": [
+    {
+     "items": [["Un couple veut fêter son anniversaire de mariage avec un bon repas et de la musique.","3","« Repas de cinq plats et chansons. »",1.5],["Une famille cherche une sortie pour ses enfants de 3 et 5 ans.","5","« Idéal avec de jeunes enfants. »",1.5],["Une femme stressée veut se reposer au calme.","6","« Bains chauds et massages… Silence. »",0.5],["Un homme cherche des cadeaux artisanaux pour ses amis.","4","« Objets faits main. »"],["Une adolescente adore les animaux et la nature, et veut faire du sport.","2","A caballo por el bosque, desde los 10 años."],["Un ancien pilote passe la journée dans la région.","1","« Plus de 50 avions anciens. »",0.5]]
+    }
+   ]
+  },
+  {
+   "intro": "Vous recevez ce message de votre club de randonnée. Répondez aux questions.",
+   "es": "Correo del club",
+   "blocks": [
+    {
+     "title": "De : Club Les Marcheurs · Objet : Sortie du 18 mai",
+     "text": "Bonjour à toutes et à tous,\n\nNotre prochaine randonnée aura lieu le dimanche 18 mai, autour du lac Bleu. Nous marcherons 14 kilomètres, avec une pause d’une heure pour le pique-nique.\n\nRendez-vous à 7 h 45 devant la mairie. Nous irons au lac dans quatre voitures. Si vous pouvez prendre la vôtre, dites-le à Martine avant jeudi. Chaque passager donnera 5 euros au conducteur.\n\nAvant de partir, vérifiez vos chaussures : l’année dernière, deux personnes ont dû rentrer parce qu’elles avaient mal aux pieds ! Il n’y a pas de fontaine sur le chemin ; emportez deux litres d’eau par personne. Les chiens ne sont pas admis, parce que nous traverserons un parc naturel.\n\nS’il pleut, nous reporterons la sortie au dimanche suivant. Vous recevrez un message samedi soir.\n\nSportivement,\nAlain",
+     "items": [["Où est le rendez-vous ?",["Devant la mairie","Au bord du lac","Chez Martine"],0,"« À 7 h 45 devant la mairie. »"],["Qui doit contacter Martine ?",["Les personnes qui ont mal aux pieds","Les personnes qui prennent leur voiture","Tous les participants"],1,"« Si vous pouvez prendre la vôtre, dites-le à Martine. »"],["Pourquoi deux personnes sont-elles rentrées l’année dernière ?",["À cause de la chaleur","À cause de la pluie","À cause de leurs chaussures"],2,"Les dolían los pies."],["Qu’est-ce qu’il faut emporter ?",["💧|agua","🐕|el perro","☂️|paraguas"],0,"« Deux litres d’eau par personne. »"],["Pourquoi les chiens sont-ils interdits ?",["Alain a peur des chiens.","On passe dans un parc naturel.","On voyage en bus."],1,"« Parce que nous traverserons un parc naturel. »"],["S’il pleut le 18 mai, la sortie sera…",["plus courte","annulée pour toujours","une semaine plus tard"],2,"« Au dimanche suivant. »"]]
+    }
+   ]
+  },
+  {
+   "intro": "Vous travaillez dans une école en France. Vous lisez ces documents. Répondez aux questions.",
+   "es": "Documentos del trabajo",
+   "blocks": [
+    {
+     "title": "Document 1 · Mail de la directrice",
+     "text": "Bonjour,\nMercredi, trente élèves suisses visiteront notre école. Pouvez-vous préparer la salle de musique ? Il faut des chaises pour tout le monde et un micro. Le micro est chez le professeur d’anglais. Les élèves arriveront en car à 10 h 15 et repartiront après le déjeuner.\nMerci, C. Vidal",
+     "items": [["Mercredi, l’école reçoit…",["des musiciens","des élèves étrangers","des parents"],1,"« Trente élèves suisses. »",0.5],["Pour avoir le micro, il faut demander…",["aux élèves","à la directrice","au professeur d’anglais"],2,"« Le micro est chez le professeur d’anglais. »",2]]
+    },
+    {
+     "title": "Document 2 · Cantine",
+     "text": "Le menu change chaque lundi. Pour un repas sans viande, prévenez la cuisine la veille avant 15 h. Le personnel mange après les élèves, à partir de 13 h. Le café n’est pas compris.",
+     "items": [["Le personnel peut manger à partir de…",["12 h","13 h","15 h"],1,"« À partir de 13 h. »",0.5],["Pour un repas sans viande, il faut prévenir…",["un jour avant","le matin même","une semaine avant"],0,"« La veille »: el día anterior."]]
+    },
+    {
+     "title": "Document 3 · Photocopieuse",
+     "text": "Allumez la machine et attendez que la lumière verte s’allume.\nPosez votre document, puis choisissez le nombre de copies.\nPas de copies en couleur sans autorisation : elles coûtent cher !\nS’il n’y a plus de papier, prenez-en dans l’armoire du couloir.\nEn cas de panne, n’ouvrez pas la machine. Appelez Rachid au 14.",
+     "items": [["Où est le papier ?",["Dans la machine","Chez Rachid","Dans une armoire"],2,"« Dans l’armoire du couloir. »"],["Si la machine ne marche pas, vous devez…",["téléphoner à Rachid","éteindre la lumière","ouvrir la machine"],0,"« N’ouvrez pas la machine. Appelez Rachid. »"]]
+    }
+   ]
+  },
+  {
+   "intro": "Vous lisez cet article dans un magazine francophone. Répondez aux questions.",
+   "es": "Artículo",
+   "blocks": [
+    {
+     "title": "Réparer au lieu de jeter",
+     "text": "Votre grille-pain ne marche plus ? Ne le jetez pas ! À Namur, en Belgique, le Café Répare ouvre ses portes le premier samedi du mois. Des bénévoles vous aident à réparer vos objets : lampes, vélos, ordinateurs, vêtements…\n\nL’idée est née quand Lucas Hermans, ancien professeur, a vu des dizaines d’appareils dans la rue le jour des poubelles. « La plupart avaient un tout petit problème », dit-il. Il a alors demandé une salle à la commune et a invité ses amis bricoleurs.\n\nLe service ne coûte rien, mais on peut laisser quelques pièces pour acheter des outils. Attention, on ne dépose pas son objet pour revenir plus tard : on reste et on apprend à le réparer soi-même. Pendant qu’on attend son tour, on boit un café et on discute.\n\nL’année dernière, sept objets sur dix ont retrouvé une nouvelle vie. Lucas veut maintenant aller dans les écoles pour montrer aux enfants comment utiliser un tournevis.",
+     "items": [["Au Café Répare, on vient pour…",["vendre de vieux vêtements","réparer des objets","acheter des vélos"],1,"Voluntarios que ayudan a reparar."],["Où Lucas a-t-il eu son idée ?",["Dans un café","Dans la rue","Dans son école"],1,"Vio decenas de aparatos en la calle el día de la basura.",1.5],["Pour utiliser le service, il faut…",["rester avec son objet","prendre rendez-vous par téléphone","payer vingt euros"],0,"« On reste et on apprend à le réparer soi-même. »",1.5],["L’année dernière, on a réparé…",["tous les objets","très peu d’objets","la plupart des objets"],2,"« Sept objets sur dix. »",1.5],["Quel est le nouveau projet de Lucas ?",["Écrire un livre","Ouvrir un magasin","Travailler avec des enfants"],2,"« Aller dans les écoles. »",1.5]]
+    }
+   ]
+  }
+ ],
+ "pe": [
+  {
+   "es": "Contar en un foro",
+   "type": "write",
+   "words": 60,
+   "prompt": "Sur un forum en français, vous racontez votre premier jour dans une nouvelle ville, une nouvelle école ou un nouveau travail. Vous décrivez le lieu, vous dites ce que vous avez fait et ce que vous avez ressenti.",
+   "points": [
+    "Vous décrivez le lieu et les gens.",
+    "Vous racontez ce que vous avez fait.",
+    "Vous dites ce que vous avez ressenti."
+   ],
+   "model": "Bonjour à tous,\n\nJe me souviens très bien de mon premier jour de travail. C’était en septembre, dans une librairie du centre-ville. Le magasin était petit, mais très joli, avec des livres partout.\n\nLe matin, ma patronne m’a présenté l’équipe. Ensuite, j’ai rangé des livres et j’ai parlé avec les clients. À midi, nous avons mangé ensemble.\n\nJ’étais un peu stressée parce que je ne connaissais personne, mais tout le monde était gentil. Le soir, j’étais fatiguée et très contente !\n\nMarina"
+  },
+  {
+   "es": "Pedir disculpas y proponer",
+   "type": "write",
+   "words": 60,
+   "prompt": "Vous recevez ce message. Vous répondez à Inès : vous vous excusez, vous expliquez pourquoi vous n’êtes pas venu(e) et vous proposez quelque chose pour la revoir.",
+   "post": "Coucou, je t’ai attendu(e) hier devant le cinéma pendant une demi-heure et tu n’as pas répondu au téléphone. J’étais inquiète ! Tout va bien ? Inès",
+   "points": [
+    "Vous vous excusez.",
+    "Vous expliquez ce qui s’est passé.",
+    "Vous proposez un nouveau rendez-vous."
+   ],
+   "model": "Coucou Inès,\n\nJe suis vraiment désolée pour hier soir ! Je vais bien, ne t’inquiète pas.\n\nJ’étais dans le bus quand ma voisine m’a appelée : il y avait de l’eau dans mon appartement ! Je suis rentrée tout de suite. J’ai oublié mon téléphone dans la cuisine et je n’ai pas vu tes messages.\n\nEst-ce que tu es libre samedi ? Je t’invite au restaurant italien, près de la gare. Après, nous pourrons enfin voir le film !\n\nEncore pardon,\nMarina"
+  }
+ ],
+ "po": [
+  {
+   "es": "Entrevista",
+   "intro": "Entretien dirigé, minuto y medio, sin preparación. Te presentas y contestas a preguntas sobre ti.",
+   "steps": [
+    {
+     "do": "Preséntate: nombre, edad, ciudad, familia, estudios o trabajo.",
+     "hear": "Bonjour. Présentez-vous, s’il vous plaît.",
+     "sec": 45,
+     "model": "Bonjour. Je m’appelle Marina. J’ai vingt-deux ans et je suis espagnole. J’étudie les langues et je voudrais travailler en France. J’ai un frère qui a quinze ans."
+    },
+    {
+     "do": "Contesta con detalles.",
+     "hear": "Pourquoi apprenez-vous le français ?",
+     "sec": 25,
+     "model": "J’apprends le français parce que j’aimerais étudier à Lyon l’année prochaine. Et puis, j’aime beaucoup cette langue."
+    },
+    {
+     "do": "Contesta con detalles.",
+     "hear": "Qu’est-ce que vous avez fait le week-end dernier ?",
+     "sec": 25,
+     "model": "Samedi, je suis allée au cinéma avec une amie. Dimanche, je suis restée à la maison et j’ai cuisiné."
+    }
+   ]
+  },
+  {
+   "es": "Monólogo",
+   "intro": "Monologue suivi, 2 minutos. Responde a la tarjeta tú solo; después hay una pregunta.",
+   "steps": [
+    {
+     "do": "Habla unos dos minutos sobre el tema.",
+     "show": "LES VACANCES\nPréférez-vous partir ou rester chez vous ? Pourquoi ?\nAvec qui partez-vous ? Racontez vos meilleures vacances.",
+     "sec": 120,
+     "model": "Je préfère partir en vacances, parce que j’adore découvrir de nouveaux endroits. En général, je pars avec ma famille en août, une ou deux semaines. Nous allons souvent à la montagne : il fait moins chaud et on peut marcher. Mes meilleures vacances, c’était il y a deux ans, au Portugal. Je suis partie avec trois amies. Nous avons loué un petit appartement près de la plage. Il faisait très beau. Le matin, on se baignait et l’après-midi, on visitait des villages. Un soir, nous avons écouté des musiciens dans la rue. C’était magnifique."
+    },
+    {
+     "do": "Contesta a la pregunta del examinador.",
+     "hear": "Et où voudriez-vous aller l’année prochaine ?",
+     "sec": 25,
+     "model": "J’aimerais aller au Canada pour voir la neige et parler français avec les gens. Mais le voyage est cher, alors je dois travailler avant."
+    }
+   ]
+  },
+  {
+   "es": "Situación",
+   "intro": "Exercice en interaction, 3 o 4 minutos. Con un amigo francés organizáis la fiesta de cumpleaños de una compañera. Decidís lugar, fecha, comida y regalo.",
+   "steps": [
+    {
+     "do": "Saluda y propón un lugar para la fiesta.",
+     "hear": "Salut ! Alors, on fait quoi pour l’anniversaire de Lola ?",
+     "show": "L’ANNIVERSAIRE DE LOLA\nLieu ? · Date ? · Repas ? · Cadeau ?",
+     "sec": 30,
+     "model": "Salut ! On pourrait faire une fête chez moi, j’ai une grande terrasse. Qu’est-ce que tu en penses ?"
+    },
+    {
+     "do": "Reacciona y propón un día y una hora.",
+     "hear": "Chez toi, c’est parfait. Mais quel jour ? Moi, je travaille le samedi.",
+     "sec": 30,
+     "model": "Alors, dimanche, c’est mieux. On peut commencer à treize heures, comme ça on déjeune tous ensemble."
+    },
+    {
+     "do": "Repartid la comida.",
+     "hear": "D’accord pour dimanche. Et qui prépare à manger ?",
+     "sec": 30,
+     "model": "Je peux faire une grande salade et des pizzas. Toi, est-ce que tu peux apporter les boissons et le gâteau ?"
+    },
+    {
+     "do": "Poneos de acuerdo en el regalo y despídete.",
+     "hear": "Pas de problème. Pour le cadeau, je pensais à un livre.",
+     "sec": 30,
+     "model": "Elle a déjà beaucoup de livres. Je préfère un billet de concert, elle adore la musique. On partage le prix ? Super, alors on fait comme ça. À dimanche !"
+    }
+   ]
+  }
+ ]
+}
