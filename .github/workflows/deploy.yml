@@ -1,0 +1,40 @@
+name: Deploy GitHub Pages
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: node tests/check-site.mjs && node tests/check-content.mjs
+      # Misma versión en todos los archivos: el navegador no mezcla los nuevos con los de la caché.
+      - run: |
+          sed -i -E "s#(from \"\./[a-z]+\.js)\"#\1?v=${GITHUB_SHA::8}\"#g" site/js/*.js
+          sed -i -E "s#((src|href)=\"(js/app\.js|style\.css))\"#\1?v=${GITHUB_SHA::8}\"#g" site/index.html
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
