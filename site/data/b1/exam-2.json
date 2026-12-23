@@ -1,0 +1,202 @@
+{
+ "level": "b1",
+ "n": 2,
+ "title": "Examen blanc 2",
+ "co": [
+  {
+   "plays": 2,
+   "intro": "Vous écoutez une conversation. Lisez les questions. Écoutez le document puis répondez.",
+   "es": "Conversación entre compañeros",
+   "preview": 60,
+   "pause": [
+    10,
+    30
+   ],
+   "blocks": [
+    {
+     "script": [["m1","Salut Léna, tu as l’air fatiguée !"],["f1","M’en parle pas ! Mes voisins du dessus ont fait la fête jusqu’à deux heures du matin. C’est la troisième fois ce mois-ci."],["m1","Tu es allée leur parler ?"],["f1","Non, j’ai mis un mot dans l’ascenseur, sans signer. Mais ça n’a servi à rien."],["m1","À ta place, j’irais les voir en journée, avec un gâteau. J’ai eu le même problème l’an dernier. En fait, mes voisins ne savaient pas qu’on entendait tout. Depuis, ils me préviennent avant chaque fête."],["f1","Un gâteau ? C’est à moi de leur offrir quelque chose ?"],["m1","Je sais, c’est bizarre, mais ça marche ! Si tu arrives en colère, ils vont se fermer."],["f1","Peut-être. De toute façon, je pense de plus en plus à déménager."],["m1","À cause du bruit ?"],["f1","Pas seulement. Avec le télétravail, j’aurais besoin d’une pièce en plus. Et je ne viens au bureau que deux fois par semaine, alors je pourrais habiter plus loin."],["m1","Tu sais que ma cousine quitte son appartement en juin ? Trois pièces, très calme, à quarante minutes en train."],["f1","Ah, ça m’intéresse ! Il est cher ?"],["m1","Je ne sais pas exactement. Je lui demande ce soir et je t’envoie son numéro."]],
+     "items": [["Pourquoi Léna est-elle fatiguée ?",["Ses voisins ont fait du bruit.","Elle a travaillé tard.","Elle a fait la fête."],0,"« Mes voisins du dessus ont fait la fête. »"],["Qu’a fait Léna ?",["Elle a appelé la police.","Elle a parlé aux voisins.","Elle a laissé un message anonyme."],2,"« J’ai mis un mot dans l’ascenseur, sans signer. »",1.5],["Que lui conseille son collègue ?",["De faire la même chose","D’aller voir les voisins gentiment","D’écrire au propriétaire"],1,"« J’irais les voir en journée, avec un gâteau. »"],["Que s’est-il passé avec les voisins du collègue ?",["Ils ont déménagé.","Ils ne savaient pas qu’ils dérangeaient.","Ils se sont fâchés."],1,"« Mes voisins ne savaient pas qu’on entendait tout. »",1.5],["Pourquoi Léna veut-elle aussi déménager ?",["Pour être plus près du bureau","Pour avoir plus de place","Pour payer moins"],1,"« J’aurais besoin d’une pièce en plus. »"],["Que va faire son collègue ?",["Visiter un appartement","Prêter son appartement","Contacter sa cousine"],2,"« Je lui demande ce soir. »"]]
+    }
+   ]
+  },
+  {
+   "plays": 2,
+   "intro": "Vous écoutez la radio. Lisez les questions. Écoutez le document puis répondez.",
+   "es": "Entrevista en la radio",
+   "preview": 60,
+   "pause": [
+    10,
+    30
+   ],
+   "blocks": [
+    {
+     "script": [["m1","Bonjour Claire Fontaine. Vous êtes facteur, ou plutôt factrice, dans les Pyrénées, et vous venez de publier votre premier roman. Vous écriviez depuis longtemps ?"],["f1","Depuis l’enfance, mais en secret. Je pensais que les livres étaient réservés aux gens qui avaient fait de longues études. Moi, j’ai commencé à travailler à dix-huit ans."],["m1","Quand trouvez-vous le temps ?"],["f1","Ma tournée se termine vers quatorze heures. Je déjeune, je marche une heure avec mon chien, et c’est en marchant que je trouve mes idées. Ensuite, j’écris jusqu’au retour de mes enfants."],["m1","Votre livre raconte l’histoire d’une lettre qui arrive avec quarante ans de retard. C’est une histoire vraie ?"],["f1","Oui et non. On a vraiment retrouvé une vieille lettre derrière un meuble du bureau de poste. Mais la personne était morte et on n’a jamais su ce qu’elle contenait. Alors, j’ai inventé."],["m1","Comment ont réagi les habitants de votre vallée ?"],["f1","Avec beaucoup d’humour. Chacun cherche son voisin dans le livre ! Une dame m’a dit que j’avais été trop gentille avec elle, alors qu’elle n’est pas dedans."],["m1","Le roman a beaucoup de succès. Est-ce que vous allez quitter la poste ?"],["f1","Tout le monde me le demande ! Non. Si je restais toute la journée devant mon ordinateur, je n’aurais plus rien à raconter. En revanche, j’ai demandé à travailler à mi-temps."],["m1","Un deuxième livre est en route ?"],["f1","Oui, mais mon éditrice devra être patiente. Je ne veux pas écrire vite, je veux écrire juste."]],
+     "items": [["Quel est le métier de Claire Fontaine ?",["Elle est libraire.","Elle est journaliste.","Elle distribue le courrier."],2,"« Factrice, dans les Pyrénées »"],["Pourquoi écrivait-elle en secret ?",["Elle pensait que ce n’était pas pour elle.","Sa famille n’était pas d’accord.","Elle avait peur de perdre son travail."],0,"Creía que los libros eran para gente con estudios largos."],["Où trouve-t-elle ses idées ?",["En discutant avec ses enfants","En lisant des journaux","En se promenant"],2,"« C’est en marchant que je trouve mes idées. »"],["Qu’est-ce qui est vrai dans l’histoire de la lettre ?",["On a retrouvé une lettre ancienne.","La lettre parlait d’amour.","La personne a répondu."],0,"« On a vraiment retrouvé une vieille lettre. » El contenido es inventado.",1.5],["Comment les habitants ont-ils réagi au livre ?",["Ils s’en sont amusés.","Ils se sont fâchés.","Ils ne l’ont pas lu."],0,"« Avec beaucoup d’humour »",1.5],["Pourquoi veut-elle garder son métier ?",["Elle aime se lever tôt.","Il lui donne des choses à raconter.","Son livre se vend mal."],1,"« Je n’aurais plus rien à raconter. »",1.5],["Que dit-elle de son prochain livre ?",["Elle prendra son temps.","Il parlera de son éditrice.","Il est déjà fini."],0,"« Je ne veux pas écrire vite, je veux écrire juste. »",1.5]]
+    }
+   ]
+  },
+  {
+   "plays": 2,
+   "intro": "Vous écoutez la radio. Lisez les questions. Écoutez le document puis répondez.",
+   "es": "Reportaje en la radio",
+   "preview": 60,
+   "pause": [
+    10,
+    30
+   ],
+   "blocks": [
+    {
+     "script": [["f2","Vous avez une perceuse chez vous ? Savez-vous qu’en moyenne, on s’en sert quelques minutes dans toute une vie ? C’est en partant de ce constat que l’association Le Placard a ouvert, à Lausanne, une bibliothèque d’objets."],["f2","Le fonctionnement est simple. On paye quarante francs par an et on peut emprunter jusqu’à cinq objets pendant une semaine : outils, tentes, appareils à raclette, machines à coudre. Le plus demandé n’est pas la perceuse, comme on pourrait le croire, mais la machine pour nettoyer les tapis."],["f2","Les objets viennent de dons. Avant d’être prêtés, ils sont vérifiés par des bénévoles, souvent des retraités. Bernard, ancien électricien, y passe deux après-midi par semaine."],["m1","Chez moi, je m’ennuyais. Ici, je répare et surtout je montre aux jeunes comment utiliser les machines. Hier, une étudiante a posé sa première étagère. Elle m’a envoyé la photo !"],["f2","Est-ce que les objets reviennent toujours ? Presque. En trois ans, l’association en a perdu seulement quatre. Les retards, eux, sont plus fréquents. Au lieu d’une amende, les membres doivent apporter un gâteau à l’équipe."],["f2","La difficulté, c’est la place. Le local est devenu trop petit et l’association a dû refuser des dons. La ville vient de lui proposer une ancienne école. Le déménagement est prévu pour l’automne."]],
+     "items": [["Pourquoi l’association a-t-elle été créée ?",["Les magasins ont fermé.","On utilise très peu certains objets.","Les outils sont de mauvaise qualité."],1,"La taladradora se usa unos minutos en toda la vida.",1.5],["Combien de temps peut-on garder un objet ?",["Un an","Un mois","Une semaine"],2,"« Pendant une semaine »"],["Quel objet est le plus emprunté ?",["Une tente","Une machine pour les tapis","Une perceuse"],1,"« La machine pour nettoyer les tapis »"],["D’où viennent les objets ?",["L’association les achète.","La ville les prête.","Des personnes les donnent."],2,"« Les objets viennent de dons. »"],["Qu’est-ce que Bernard aime surtout ?",["Transmettre ce qu’il sait","Emprunter des machines","Gagner un peu d’argent"],0,"« Surtout, je montre aux jeunes comment utiliser les machines. »",1.5],["Que se passe-t-il si on rend un objet en retard ?",["On ne peut plus emprunter.","On paye une amende.","On apporte un gâteau."],2,"« Au lieu d’une amende… un gâteau »",1.5],["Pourquoi l’association va-t-elle déménager ?",["Le loyer est trop élevé.","Elle manque de place.","Les voisins se plaignent."],1,"« Le local est devenu trop petit. »",1.5]]
+    }
+   ]
+  }
+ ],
+ "ce": [
+  {
+   "intro": "Vous habitez à Bordeaux et vous voulez suivre un cours de français avec une amie. Vous cherchez un cours le soir, avec dix élèves au maximum, qui prépare au DELF, à moins de 300 euros par personne. Pour chaque annonce, dites si elle correspond à chaque critère.",
+   "es": "Anuncios y criterios",
+   "blocks": [
+    {
+     "title": "Langues & Cie",
+     "text": "Cours de français pour adultes, tous niveaux. Groupes de huit personnes. Le mardi et le jeudi, de 19 h à 20 h 30, pendant dix semaines. Préparation aux examens officiels (DELF et DALF) avec examens blancs corrigés. Prix : 340 €, livre compris.",
+     "items": [["Le soir","on",true,"« De 19 h à 20 h 30 »",0.5],["10 élèves au maximum","on",true,"« Groupes de huit »",0.5],["Préparation au DELF","on",true,"« DELF et DALF »",0.5],["Moins de 300 €","on",false,"340 €",0.5]]
+    },
+    {
+     "title": "Association Passerelles",
+     "text": "Nos bénévoles donnent des cours de conversation et vous préparent au DELF A2 et B1. Le lundi, de 18 h 30 à 20 h 30. Prix : 60 € par an. Attention, nos cours ont du succès : les groupes comptent de quinze à vingt personnes.",
+     "items": [["Le soir","on",true,"« De 18 h 30 à 20 h 30 »",0.5],["10 élèves au maximum","on",false,"« De quinze à vingt personnes »",0.5],["Préparation au DELF","on",true,"« Vous préparent au DELF »",0.5],["Moins de 300 €","on",true,"60 €",0.5]]
+    },
+    {
+     "title": "Studio Voltaire",
+     "text": "Améliorez votre français en faisant du théâtre ! Dix participants au maximum. Tous les mercredis, de 20 h à 22 h, avec un spectacle en juin. Aucun examen, aucune note : seulement le plaisir de parler. 250 € pour l’année.",
+     "items": [["Le soir","on",true,"« De 20 h à 22 h »",0.5],["10 élèves au maximum","on",true,"« Dix participants au maximum »",0.5],["Préparation au DELF","on",false,"« Aucun examen »",0.5],["Moins de 300 €","on",true,"250 €",0.5]]
+    },
+    {
+     "title": "Centre Montaigne",
+     "text": "Stage intensif de deux semaines pour réussir le DELF. Du lundi au vendredi, de 9 h à 12 h 30. Six élèves par classe, professeurs diplômés et examinateurs. 290 € par personne. Tarif réduit pour les étudiants.",
+     "items": [["Le soir","on",false,"« De 9 h à 12 h 30 »",0.5],["10 élèves au maximum","on",true,"« Six élèves par classe »",0.5],["Préparation au DELF","on",true,"« Pour réussir le DELF »",0.5],["Moins de 300 €","on",true,"290 €",0.5]]
+    }
+   ]
+  },
+  {
+   "intro": "Vous lisez cet article dans un journal francophone. Répondez aux questions.",
+   "es": "Artículo: una escuela",
+   "blocks": [
+    {
+     "title": "L’école où l’on apprend dehors",
+     "text": "Trois matins par semaine, qu’il pleuve ou qu’il fasse soleil, les vingt-deux élèves de Sarah Kessler quittent leur classe et marchent quinze minutes jusqu’à la forêt. Là, ils comptent avec des pierres, lisent assis sur des troncs et dessinent les insectes qu’ils observent.\n\nCette institutrice de Fribourg, en Suisse, a commencé il y a cinq ans, après une maladie qui l’avait obligée à rester couchée pendant des mois. « En revenant, je ne supportais plus de voir les enfants assis toute la journée », explique-t-elle.\n\nIl a fallu convaincre les parents. Beaucoup craignaient que leurs enfants prennent du retard en lecture ou tombent malades. Sarah les a invités à passer une matinée avec la classe. Presque tous sont repartis rassurés. À la fin de l’année, les résultats étaient aussi bons que dans les autres classes, ni meilleurs ni moins bons. En revanche, les disputes avaient presque disparu.\n\nLe plus surprenant, selon Sarah, ce sont les élèves discrets. « En classe, Milo ne disait jamais un mot. En forêt, c’est lui qui explique aux autres comment construire une cabane. »\n\nUne douzaine d’écoles de la région l’imitent déjà. Sarah reste prudente : « Je ne dis pas qu’il faut supprimer les salles de classe. Mais on peut ouvrir la porte plus souvent. » Son seul regret : les vêtements des enfants. « Les parents font beaucoup plus de lessives, et ils me le rappellent ! »",
+     "items": [["Les élèves de Sarah vont en forêt…",["seulement quand il fait beau","tous les jours","plusieurs fois par semaine"],2,"« Trois matins par semaine, qu’il pleuve ou qu’il fasse soleil »"],["Sarah a eu cette idée après une maladie.","vf",true,"« Après une maladie qui l’avait obligée à rester couchée »"],["Comment Sarah a-t-elle rassuré les parents ?",["En leur faisant vivre une matinée de classe","En leur envoyant des articles","En invitant un médecin"],0,"« Sarah les a invités à passer une matinée avec la classe. »"],["Les élèves de Sarah ont eu de meilleurs résultats que les autres.","vf",false,"« Aussi bons… ni meilleurs ni moins bons »"],["Dans la classe, il y a maintenant moins de conflits.","vf",true,"« Les disputes avaient presque disparu. »"],["Que veut montrer Sarah avec l’exemple de Milo ?",["Certains élèves n’aiment pas la forêt.","Des élèves timides prennent confiance.","Les garçons construisent mieux."],1,"En clase callaba; en el bosque explica a los demás.",1.5],["Quelle est la position de Sarah ?",["Toutes les écoles doivent l’imiter.","Il faut fermer les salles de classe.","Il faut sortir davantage, sans abandonner la classe."],2,"« On peut ouvrir la porte plus souvent. »",1.5]]
+    }
+   ]
+  },
+  {
+   "intro": "Vous lisez cet article sur Internet. Répondez aux questions.",
+   "es": "Artículo: compras",
+   "blocks": [
+    {
+     "title": "Un an sans vêtements neufs",
+     "text": "Le 1er janvier, Inès Belkacem, 29 ans, a compté ses vêtements : 214, dont 60 qu’elle n’avait jamais portés. « J’ai eu honte », avoue cette comptable de Bruxelles. Le jour même, elle a décidé de ne plus rien acheter de neuf pendant un an, sauf des sous-vêtements.\n\nLes premières semaines ont été les plus difficiles. « Je faisais les magasins par ennui, pas par besoin. Il a fallu que je trouve autre chose à faire le samedi. » Elle s’est inscrite à un cours de couture. Aujourd’hui, elle transforme de vieilles chemises en sacs et répare les pantalons de ses collègues.\n\nInès raconte son expérience sur un blog, lu par 15 000 personnes. Plusieurs marques lui ont proposé de l’argent pour parler de leurs collections « vertes ». Elle a toujours dit non. « Le vêtement le plus écologique, c’est celui qu’on a déjà. »\n\nEn douze mois, elle a économisé 1 800 euros, qu’elle a dépensés dans un voyage en train jusqu’à Istanbul. Mais tout n’est pas parfait : elle reconnaît que les achats d’occasion peuvent devenir un piège. « J’ai acheté onze pulls d’occasion en deux mois. Pas chers, mais je n’en avais pas besoin non plus ! »\n\nSon défi est terminé depuis janvier. Est-elle retournée dans les boutiques ? Une seule fois, pour des chaussures de marche. Elle ne donne de leçon à personne : « Chacun a son budget et sa vie. Je propose seulement de compter ce qu’on a avant d’acheter. »",
+     "items": [["Pourquoi Inès a-t-elle commencé ce défi ?",["Elle avait trop de vêtements inutiles.","Elle avait perdu son travail.","Elle voulait devenir célèbre."],0,"60 prendas sin estrenar: « J’ai eu honte. »"],["Pendant cette année, elle n’a acheté absolument rien de neuf.","vf",false,"« Sauf des sous-vêtements »",1.5],["Avant, Inès achetait des vêtements surtout…",["pour faire des cadeaux","pour s’occuper","pour son travail"],1,"« Je faisais les magasins par ennui. »",1.5],["Inès a accepté de travailler avec des marques écologiques.","vf",false,"« Elle a toujours dit non. »",1.5],["Qu’a-t-elle fait de l’argent économisé ?",["Elle l’a donné.","Elle a acheté une machine à coudre.","Elle a voyagé."],2,"« Un voyage en train jusqu’à Istanbul »"],["Pour Inès, acheter d’occasion peut aussi être un problème.","vf",true,"« Les achats d’occasion peuvent devenir un piège. »",1.5],["Que conseille Inès ?",["D’arrêter tous les achats","De regarder d’abord ce qu’on possède","D’apprendre à coudre"],1,"« Compter ce qu’on a avant d’acheter »"]]
+    }
+   ]
+  }
+ ],
+ "pe": [
+  {
+   "es": "Carta al periódico",
+   "type": "write",
+   "words": 160,
+   "prompt": "Un journal francophone publie cette question à ses lecteurs. Vous écrivez au journal pour donner votre opinion. Vous illustrez vos idées avec des exemples précis.",
+   "post": "Certaines villes veulent rendre les musées gratuits pour tous, toute l’année. D’autres pensent qu’on respecte mieux ce que l’on paye. Et vous, qu’en pensez-vous ? Écrivez-nous !",
+   "points": [
+    "Vous dites pourquoi vous écrivez.",
+    "Vous donnez votre opinion avec au moins deux arguments.",
+    "Vous donnez un exemple personnel.",
+    "Vous proposez une solution ou une conclusion."
+   ],
+   "model": "Madame, Monsieur,\n\nJ’ai lu avec intérêt votre question sur les musées gratuits et je voudrais donner mon opinion.\n\nTout d’abord, je pense que la culture doit être accessible à tout le monde. Pour une famille de cinq personnes, un après-midi au musée peut coûter plus de cinquante euros. Beaucoup de gens préfèrent donc rester chez eux. De plus, quand l’entrée est gratuite, on peut revenir souvent et regarder seulement deux ou trois tableaux, sans se dépêcher.\n\nDans ma ville, par exemple, le musée des beaux-arts est gratuit le dimanche. Quand j’étais petite, j’y allais avec mon grand-père. C’est grâce à ces visites que j’ai commencé à dessiner. Si nous avions dû payer, nous y serions allés beaucoup moins.\n\nIl est vrai que les musées ont besoin d’argent pour protéger les œuvres. C’est pourquoi je propose un compromis : l’entrée pourrait être gratuite pour les habitants et payante pour les touristes. On pourrait aussi laisser chacun donner ce qu’il veut à la sortie.\n\nPour conclure, je ne crois pas que le prix crée le respect : c’est l’éducation qui le crée.\n\nCordialement,\nMarina Costa"
+  }
+ ],
+ "po": [
+  {
+   "es": "Entrevista",
+   "intro": "Entretien dirigé, 2 o 3 minutos, sin preparación. Hablas de ti, de tu pasado y de tus planes.",
+   "steps": [
+    {
+     "do": "Preséntate y habla de tu día a día.",
+     "hear": "Bonjour. Présentez-vous et parlez-moi de votre vie quotidienne.",
+     "sec": 60,
+     "model": "Bonjour. Je m’appelle Marina. J’habite à Valence, dans un appartement que je partage avec deux amies. Du lundi au jeudi, je suis des cours à l’université, et le vendredi, je travaille dans une librairie. Ce que j’aime dans ma vie actuelle, c’est qu’aucun jour ne ressemble au précédent."
+    },
+    {
+     "do": "Habla de un recuerdo.",
+     "hear": "Quel est votre meilleur souvenir d’école ?",
+     "sec": 45,
+     "model": "Je me souviens d’une pièce de théâtre que nous avions préparée pendant un an. Le jour du spectacle, j’ai oublié une phrase, et un ami m’a aidée sans que le public s’en rende compte. On en rit encore."
+    },
+    {
+     "do": "Explica un cambio que te gustaría.",
+     "hear": "Si vous pouviez changer quelque chose dans votre ville, que changeriez-vous ?",
+     "sec": 45,
+     "model": "Je planterais plus d’arbres. En été, il fait très chaud et il n’y a pas assez d’ombre. Je créerais aussi des pistes cyclables plus sûres."
+    }
+   ]
+  },
+  {
+   "es": "Interacción",
+   "intro": "Exercice en interaction, 3 o 4 minutos, sin preparación. Vives en un piso compartido. Tu compañero invita a gente cada noche entre semana y tú tienes exámenes. Quieres llegar a un acuerdo sin discutir.",
+   "steps": [
+    {
+     "do": "Saca el tema con tacto.",
+     "hear": "Salut ! Ça va ? Ce soir, j’ai invité cinq copains à dîner, tu te joins à nous ?",
+     "show": "LA COLOCATION\nInvités tous les soirs · examens dans deux semaines · trouver un accord",
+     "sec": 40,
+     "model": "Salut ! C’est gentil, mais justement, je voulais te parler. J’ai des examens dans deux semaines, et avec des invités tous les soirs, je n’arrive pas à me concentrer."
+    },
+    {
+     "do": "Responde a su argumento.",
+     "hear": "Oh, tu exagères ! On ne fait pas tant de bruit. Et puis, c’est aussi chez moi, ici.",
+     "sec": 40,
+     "model": "Bien sûr, c’est chez toi aussi, et j’aime bien tes amis. Mais hier, vous avez parlé jusqu’à une heure du matin et je me suis levée à six heures. Mets-toi à ma place !"
+    },
+    {
+     "do": "Propón un compromiso concreto.",
+     "hear": "Bon, d’accord, je comprends. Mais je ne vais pas arrêter de voir mes amis.",
+     "sec": 40,
+     "model": "Ce n’est pas ce que je te demande. Et si tu les invitais seulement le vendredi et le samedi jusqu’à la fin de mes examens ? En semaine, vous pourriez vous voir chez eux."
+    },
+    {
+     "do": "Cerrad el acuerdo.",
+     "hear": "Et pour ce soir ? Ils arrivent dans une heure !",
+     "sec": 40,
+     "model": "Pour ce soir, ce n’est pas grave, mais essayez de finir avant vingt-trois heures. Et après mes examens, c’est moi qui prépare un grand dîner pour tout le monde. Merci de ta compréhension !"
+    }
+   ]
+  },
+  {
+   "es": "Punto de vista",
+   "intro": "Expression d’un point de vue. Con los 10 minutos de preparación, saca el tema del texto y exponlo durante 3 minutos. Después, el examinador te hace preguntas.",
+   "steps": [
+    {
+     "do": "Presenta el tema y da tu opinión. Unos tres minutos.",
+     "show": "DES DEVOIRS À LA MAISON ?\nDans une école de Liège, il n’y a plus de devoirs depuis la rentrée. Les élèves lisent ou jouent après la classe. La directrice explique que les enfants n’ont pas tous quelqu’un pour les aider à la maison. Certains parents sont ravis ; d’autres craignent que leurs enfants n’apprennent plus à travailler seuls.",
+     "sec": 180,
+     "model": "Ce document présente une école de Liège qui a supprimé les devoirs à la maison. La question est donc la suivante : les devoirs sont-ils utiles ou injustes ? Tout d’abord, je comprends la directrice. Tous les enfants n’ont pas la même chance. Certains ont des parents qui peuvent les aider, d’autres sont seuls jusqu’au soir. De plus, après six ou sept heures de cours, un enfant a besoin de jouer, de bouger et de voir sa famille. D’un autre côté, les devoirs apprennent à s’organiser. Quand j’étais petite, j’avais un quart d’heure de lecture chaque soir. Grâce à cette habitude, j’aime encore lire aujourd’hui. Par contre, au collège, je passais parfois trois heures sur des exercices que je ne comprenais pas, et cela ne servait à rien. À mon avis, il ne faut donc pas tout supprimer. L’idéal serait de donner peu de devoirs, et de les faire à l’école, avec l’aide d’un adulte. Ainsi, tous les élèves auraient les mêmes possibilités. Voilà ce que je voulais dire. Je vous remercie."
+    },
+    {
+     "do": "Contesta a la pregunta.",
+     "hear": "Selon vous, que devrait faire un enfant après l’école ?",
+     "sec": 45,
+     "model": "Il devrait surtout se reposer et jouer dehors. Il peut aussi faire du sport ou de la musique, à condition que ce soit son choix. Je trouve que certains enfants ont un emploi du temps de ministre !"
+    },
+    {
+     "do": "Contesta a la pregunta.",
+     "hear": "Est-ce que l’école de votre pays est très différente de celle de vos parents ?",
+     "sec": 45,
+     "model": "Oui, beaucoup. Mes parents disent qu’ils avaient peur de leurs professeurs. Maintenant, on pose plus de questions et on travaille en groupe. Par contre, je crois qu’on lit moins qu’avant."
+    }
+   ]
+  }
+ ]
+}
