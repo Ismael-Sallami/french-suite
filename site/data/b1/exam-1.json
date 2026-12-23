@@ -1,0 +1,202 @@
+{
+ "level": "b1",
+ "n": 1,
+ "title": "Examen blanc 1",
+ "co": [
+  {
+   "plays": 2,
+   "intro": "Vous écoutez une conversation. Lisez les questions. Écoutez le document puis répondez.",
+   "es": "Conversación entre amigos",
+   "preview": 60,
+   "pause": [
+    10,
+    30
+   ],
+   "blocks": [
+    {
+     "script": [["f1","Tiens, Antoine ! Ça fait longtemps ! Tu n’es plus à la banque ?"],["m1","Non, j’ai démissionné il y a trois mois. Je suis en formation pour devenir boulanger."],["f1","Boulanger ? Mais tu gagnais bien ta vie !"],["m1","Oui, mais je passais dix heures par jour devant un écran et je n’avais jamais l’impression de créer quelque chose. Maintenant, quand je rentre, je suis fatigué, mais je suis fier de moi."],["f1","Et le plus dur, c’est de se lever à trois heures du matin, j’imagine ?"],["m1","Eh bien non, on s’y habitue. Le plus dur, c’est que je vois moins mes amis : je me couche quand ils sortent."],["f1","Et ta femme, qu’est-ce qu’elle en pense ?"],["m1","Au début, elle avait peur pour l’argent. Mais c’est elle qui m’a montré l’annonce de l’école ! Elle me voyait malheureux."],["f1","Et après la formation ? Tu vas ouvrir ta boutique ?"],["m1","Pas tout de suite. Je voudrais d’abord travailler un an ou deux chez quelqu’un, pour apprendre. Ensuite, on aimerait s’installer dans un village où il n’y a plus de boulangerie."],["f1","Quelle bonne idée ! Je viendrai goûter ton pain."],["m1","Pas besoin d’attendre ! Samedi, l’école ouvre ses portes au public. Viens, je te ferai visiter."]],
+     "items": [["Où Antoine travaillait-il avant ?",["Dans une boulangerie","Dans une école","Dans une banque"],2,"« Tu n’es plus à la banque ? »"],["Pourquoi Antoine a-t-il changé de métier ?",["Il voulait créer quelque chose.","Il voulait gagner plus.","Il avait des problèmes avec son chef."],0,"« Je n’avais jamais l’impression de créer quelque chose. »",1.5],["Pour Antoine, qu’est-ce qui est le plus difficile ?",["Rester debout","Voir moins ses amis","Se lever très tôt"],1,"A madrugar uno se acostumbra."],["Quel rôle sa femme a-t-elle joué ?",["Elle lui a demandé de rester.","Elle a quitté son travail aussi.","Elle lui a trouvé la formation."],2,"« C’est elle qui m’a montré l’annonce de l’école. »",1.5],["Que veut faire Antoine juste après sa formation ?",["Donner des cours","Travailler pour un autre boulanger","Ouvrir une boutique"],1,"« D’abord travailler un an ou deux chez quelqu’un. »"],["Que propose Antoine à son amie ?",["De s’inscrire avec lui","De visiter son école","De goûter son pain chez lui"],1,"« Samedi, l’école ouvre ses portes… je te ferai visiter. »"]]
+    }
+   ]
+  },
+  {
+   "plays": 2,
+   "intro": "Vous écoutez la radio. Lisez les questions. Écoutez le document puis répondez.",
+   "es": "Entrevista en la radio",
+   "preview": 60,
+   "pause": [
+    10,
+    30
+   ],
+   "blocks": [
+    {
+     "script": [["f2","Aujourd’hui, nous parlons des potagers installés sur les toits. Marc Delorme, vous dirigez une ferme de deux mille mètres carrés, en plein Lyon, au-dessus d’un centre commercial. Comment est née cette idée ?"],["m1","En regardant par la fenêtre de mon bureau ! Je voyais des toits vides partout, et en bas des camions qui apportaient des légumes de très loin. Je me suis dit que c’était absurde."],["f2","Qu’est-ce que vous cultivez ?"],["m1","Surtout des salades, des herbes et des fraises. Pas de pommes de terre : elles demandent trop de terre, et le toit ne supporterait pas ce poids."],["f2","Et vous vendez à qui ?"],["m1","La moitié va aux restaurants du quartier. Le reste est vendu le vendredi, directement sur le toit. Les clients adorent cueillir eux-mêmes leurs fraises."],["f2","Est-ce que vos produits sont plus chers qu’au supermarché ?"],["m1","Un peu, oui. Mais ils sont cueillis le matin même et ils se conservent plus longtemps. Donc, au final, on jette moins."],["f2","La ville est polluée. Est-ce que ces légumes sont bons pour la santé ?"],["m1","C’est la question que tout le monde pose. Un laboratoire les contrôle deux fois par an. À trente mètres de haut, il y a beaucoup moins de pollution que dans la rue."],["f2","Quel est votre prochain projet ?"],["m1","Nous allons accueillir des classes. Beaucoup d’enfants de la ville n’ont jamais vu une fraise sur sa plante. Pour moi, c’est plus important que d’agrandir la ferme."]],
+     "items": [["Où se trouve la ferme de Marc Delorme ?",["Dans un parc","Près d’une autoroute","Sur un centre commercial"],2,"« Au-dessus d’un centre commercial. »"],["Qu’est-ce qui a donné cette idée à Marc ?",["La vue depuis son bureau","Un reportage à la télévision","Un voyage à l’étranger"],0,"« En regardant par la fenêtre de mon bureau. »"],["Pourquoi ne cultive-t-il pas de pommes de terre ?",["Ce serait trop lourd.","Ce serait trop cher.","Personne n’en achète."],0,"« Le toit ne supporterait pas ce poids. »"],["Que peuvent faire les clients le vendredi ?",["Suivre un cours de cuisine","Manger au restaurant du toit","Cueillir des fruits"],2,"« Cueillir eux-mêmes leurs fraises. »",1.5],["Selon Marc, quel est l’avantage de ses légumes ?",["Ils coûtent moins cher.","On peut les garder plus longtemps.","Ils sont plus gros."],1,"« Ils se conservent plus longtemps. »",1.5],["Que dit Marc au sujet de la pollution ?",["Elle abîme les plantes.","Il y en a moins en hauteur.","Elle a disparu de la ville."],1,"« À trente mètres de haut, il y a beaucoup moins de pollution. »",1.5],["Quelle est la priorité de Marc ?",["Recevoir des élèves","Vendre à l’étranger","Agrandir la ferme"],0,"« Accueillir des classes… c’est plus important que d’agrandir la ferme. »",1.5]]
+    }
+   ]
+  },
+  {
+   "plays": 2,
+   "intro": "Vous écoutez la radio. Lisez les questions. Écoutez le document puis répondez.",
+   "es": "Reportaje en la radio",
+   "preview": 60,
+   "pause": [
+    10,
+    30
+   ],
+   "blocks": [
+    {
+     "script": [["f1","Et si on éteignait les téléphones pendant une semaine ? C’est le défi qu’a proposé le lycée Jean-Moulin, à Angers, à ses six cents élèves. L’idée ne vient pas de la direction, mais de trois élèves de dix-sept ans, qui avaient fait une enquête : leurs camarades passaient en moyenne cinq heures par jour sur leur écran."],["f1","Personne n’était obligé de participer. Pourtant, plus de la moitié du lycée a accepté. Les téléphones étaient rangés le lundi matin dans des enveloppes avec le nom de chacun. Pour les urgences, les parents pouvaient appeler le secrétariat."],["f1","Zoé, seize ans, raconte."],["f2","Les deux premiers jours, c’était horrible. Je cherchais mon téléphone dans ma poche toutes les cinq minutes ! Et puis, le mercredi, j’ai commencé à parler avec des gens de ma classe que je ne connaissais pas du tout. On a même joué aux cartes à la cantine."],["f1","Les professeurs ont aussi remarqué une différence : les élèves n’avaient pas de meilleures notes, une semaine, c’est trop court, mais ils posaient davantage de questions. Certains professeurs ont d’ailleurs participé au défi, et ils avouent que ce n’était pas facile pour eux non plus."],["f1","Et après ? La plupart des élèves ont repris leur téléphone avec plaisir. Mais un sur trois dit qu’il l’utilise moins qu’avant, surtout le soir. Le lycée recommencera au printemps et trois autres établissements de la région veulent essayer."]],
+     "items": [["Qui a eu l’idée de ce défi ?",["Des élèves","La direction","Des parents"],0,"« L’idée ne vient pas de la direction, mais de trois élèves. »",1.5],["La participation était…",["obligatoire","réservée aux plus âgés","libre"],2,"« Personne n’était obligé de participer. »"],["Que faisait-on des téléphones ?",["On les mettait dans des enveloppes.","On les donnait aux professeurs principaux.","On les laissait à la maison."],0,"« Dans des enveloppes avec le nom de chacun. »"],["En cas d’urgence, les parents devaient…",["venir au lycée","téléphoner au secrétariat","envoyer un message à leur enfant"],1,"« Les parents pouvaient appeler le secrétariat. »"],["Qu’est-ce que Zoé a apprécié ?",["Avoir plus de temps pour étudier","Mieux dormir","Faire de nouvelles connaissances"],2,"Habló con gente de su clase que no conocía.",1.5],["Qu’est-ce que les professeurs ont remarqué ?",["Les élèves participaient plus.","Les notes étaient meilleures.","Les élèves étaient plus fatigués."],0,"« Ils posaient davantage de questions. » Las notas no cambiaron.",1.5],["Après la semaine, un tiers des élèves…",["a critiqué l’expérience.","utilise moins son téléphone.","a arrêté le téléphone."],1,"« Un sur trois dit qu’il l’utilise moins qu’avant. »",1.5]]
+    }
+   ]
+  }
+ ],
+ "ce": [
+  {
+   "intro": "Vous partez une semaine en France avec deux amis en juillet. Vous cherchez un logement près de la mer, où l’on peut cuisiner, à moins de 600 euros la semaine pour trois, et accessible sans voiture. Pour chaque annonce, dites si elle correspond à chaque critère.",
+   "es": "Anuncios y criterios",
+   "blocks": [
+    {
+     "title": "Camping Les Pins",
+     "text": "À 200 mètres de la plage, louez un mobil-home pour quatre personnes avec coin cuisine : 540 € la semaine en juillet. L’arrêt de bus « Les Pins » est devant l’entrée ; la gare est à dix minutes. Animations le soir pour toute la famille. Les animaux ne sont pas acceptés.",
+     "items": [["Près de la mer","on",true,"« À 200 mètres de la plage »",0.5],["Possibilité de cuisiner","on",true,"« Coin cuisine »",0.5],["Moins de 600 € pour trois","on",true,"540 € para cuatro",0.5],["Accessible sans voiture","on",true,"Hay una parada de autobús en la entrada.",0.5]]
+    },
+    {
+     "title": "Hôtel Bellerive",
+     "text": "Au bord de l’eau, un hôtel familial de vingt chambres. Chambre pour trois personnes : 95 € la nuit, petit-déjeuner compris. Restaurant ouvert midi et soir ; il est interdit de préparer des repas dans les chambres. La gare est à cinq minutes à pied.",
+     "items": [["Près de la mer","on",true,"« Au bord de l’eau »",0.5],["Possibilité de cuisiner","on",false,"« Interdit de préparer des repas »",0.5],["Moins de 600 € pour trois","on",false,"95 × 7 = 665 €",0.5],["Accessible sans voiture","on",true,"« La gare est à cinq minutes à pied »",0.5]]
+    },
+    {
+     "title": "Gîte du Vieux Moulin",
+     "text": "Au cœur de la campagne, à 60 kilomètres de la côte, une maison ancienne avec grande cuisine et jardin. 480 € la semaine pour quatre personnes. Il n’y a pas de transports en commun, mais les propriétaires vous donneront des idées de promenades en voiture.",
+     "items": [["Près de la mer","on",false,"« À 60 kilomètres de la côte »",0.5],["Possibilité de cuisiner","on",true,"« Grande cuisine »",0.5],["Moins de 600 € pour trois","on",true,"480 €",0.5],["Accessible sans voiture","on",false,"« Il n’y a pas de transports en commun »",0.5]]
+    },
+    {
+     "title": "Appartement chez Rose",
+     "text": "Deuxième étage avec vue sur le port, à trois minutes de la plage. Cuisine équipée, deux chambres. 210 € par personne et par semaine. Le tramway vous amène de la gare en un quart d’heure. Draps fournis, ménage à faire avant le départ.",
+     "items": [["Près de la mer","on",true,"« À trois minutes de la plage »",0.5],["Possibilité de cuisiner","on",true,"« Cuisine équipée »",0.5],["Moins de 600 € pour trois","on",false,"210 × 3 = 630 €",0.5],["Accessible sans voiture","on",true,"« Le tramway vous amène de la gare »",0.5]]
+    }
+   ]
+  },
+  {
+   "intro": "Vous lisez cet article dans un journal francophone. Répondez aux questions.",
+   "es": "Artículo: un pueblo",
+   "blocks": [
+    {
+     "title": "Le village qui a dit non à la télévision du soir",
+     "text": "À Saint-Aubin-des-Bois, 900 habitants, les rues étaient désertes après 19 heures. « Chacun rentrait du travail et s’enfermait chez soi », se souvient Colette Marchand, 71 ans. Il y a quatre ans, cette ancienne infirmière a mis une grande table devant sa maison et une pancarte : « Soupe pour tout le monde, mardi, 19 h 30 ». Le premier soir, il y avait six personnes. Aujourd’hui, elles sont souvent plus de quatre-vingts.\n\nLe principe n’a pas changé : on ne paye pas, mais on apporte quelque chose. Un légume, une chaise, une guitare. En hiver, la mairie prête la salle des fêtes. Le maire, d’abord inquiet à cause du bruit, vient maintenant presque chaque semaine.\n\nLes « mardis de Colette » ont eu des effets inattendus. Une retraitée garde les enfants d’un jeune couple ; un agriculteur a trouvé un employé ; deux voisins fâchés depuis dix ans se parlent de nouveau. « Les gens ne manquaient pas de temps, dit Colette, ils manquaient d’une occasion. »\n\nD’autres villages l’ont contactée. Elle leur donne toujours le même conseil : ne pas créer d’association. « Dès qu’il y a un président et des réunions, on parle de règlement et plus de soupe ! » Une chaîne de télévision lui a proposé un documentaire. Elle a refusé : les caméras auraient intimidé les plus timides.",
+     "items": [["Au début, Colette a invité les habitants…",["devant sa maison","dans un restaurant","à la mairie"],0,"« Une grande table devant sa maison »"],["Avant les « mardis », les habitants se voyaient souvent le soir.","vf",false,"« Chacun… s’enfermait chez soi. »"],["Pour participer, il faut…",["payer sa soupe","apporter quelque chose","s’inscrire à la mairie"],1,"« On ne paye pas, mais on apporte quelque chose. »"],["Le maire a toujours soutenu le projet.","vf",false,"« D’abord inquiet à cause du bruit »"],["Grâce à ces repas, des voisins se sont réconciliés.","vf",true,"« Deux voisins fâchés depuis dix ans se parlent de nouveau. »"],["Pourquoi Colette déconseille-t-elle de créer une association ?",["On perdrait l’esprit simple des repas.","La mairie ne serait pas d’accord.","Cela coûterait trop cher."],0,"« On parle de règlement et plus de soupe. »",1.5],["Pourquoi a-t-elle refusé le documentaire ?",["Parce qu’elle n’aime pas la télévision","Pour ne pas attirer trop de touristes","Pour protéger les personnes timides"],2,"« Les caméras auraient intimidé les plus timides. »",1.5]]
+    }
+   ]
+  },
+  {
+   "intro": "Vous lisez cet article sur Internet. Répondez aux questions.",
+   "es": "Artículo: una costumbre",
+   "blocks": [
+    {
+     "title": "La sieste au bureau, une bonne idée ?",
+     "text": "Dormir vingt minutes après le déjeuner : longtemps, les entreprises françaises ont vu cette habitude comme un signe de paresse. Les choses changent. À Nantes, la société de logiciels Orvane a installé il y a deux ans une « salle de repos » avec six fauteuils, une lumière douce et une seule règle : pas de téléphone.\n\n« Au début, personne n’osait y aller, raconte Nadia Ferrand, responsable du personnel. Les gens avaient peur d’être jugés. Tout a changé quand la directrice elle-même s’y est installée, un mardi, devant tout le monde. » Aujourd’hui, un salarié sur trois utilise la salle au moins une fois par semaine.\n\nLes résultats ? Les employés disent se sentir moins stressés et faire moins d’erreurs l’après-midi. L’entreprise, elle, a surtout constaté une baisse des absences. Le docteur Hugo Lemaire, spécialiste du sommeil, n’est pas étonné. Il rappelle pourtant deux conditions : ne pas dépasser vingt minutes, sinon on se réveille plus fatigué, et éviter la sieste après 15 heures, car elle empêche de bien dormir la nuit.\n\nTout le monde n’est pas convaincu. Pour le syndicat de l’entreprise, la sieste ne doit pas cacher le vrai problème : « Si les gens sont épuisés, c’est peut-être qu’ils ont trop de travail. » La direction a entendu la critique. Depuis janvier, elle interdit les réunions après 17 heures.",
+     "items": [["Autrefois, en France, la sieste au travail était…",["obligatoire","réservée aux directeurs","mal vue"],2,"« Comme un signe de paresse »"],["Dans la salle de repos, on peut utiliser son téléphone.","vf",false,"« Une seule règle : pas de téléphone. »",1.5],["Qu’est-ce qui a encouragé les employés à utiliser la salle ?",["Une réunion d’information","L’exemple de la directrice","L’avis d’un médecin"],1,"« Tout a changé quand la directrice elle-même s’y est installée. »",1.5],["Depuis l’ouverture de la salle, les salariés sont moins souvent absents.","vf",true,"« Une baisse des absences »",1.5],["D’après le docteur Lemaire, une longue sieste…",["réduit le stress.","améliore la nuit.","fatigue davantage."],2,"« Sinon on se réveille plus fatigué. »"],["Pour le syndicat, la salle de repos suffit à résoudre le problème.","vf",false,"« La sieste ne doit pas cacher le vrai problème. »",1.5],["Qu’a décidé la direction en janvier ?",["De ne plus faire de réunions en fin de journée","D’embaucher du personnel","D’acheter de nouveaux fauteuils"],0,"« Elle interdit les réunions après 17 heures. »"]]
+    }
+   ]
+  }
+ ],
+ "pe": [
+  {
+   "es": "Ensayo en un foro",
+   "type": "write",
+   "words": 160,
+   "prompt": "Vous lisez cette question sur un forum francophone. Vous répondez : vous donnez votre opinion, avec des arguments et des exemples de votre expérience.",
+   "post": "Mon fils de 14 ans veut faire du bénévolat le samedi au lieu de réviser ses cours. Je ne sais pas si c’est une bonne idée. Et vous, pensez-vous que les jeunes devraient donner du temps aux autres ? Sandra",
+   "points": [
+    "Vous réagissez au message de Sandra.",
+    "Vous présentez au moins deux arguments.",
+    "Vous donnez un exemple personnel.",
+    "Vous terminez par un conseil ou une conclusion."
+   ],
+   "model": "Bonjour Sandra,\n\nJe comprends votre inquiétude, mais, à mon avis, votre fils a une excellente idée.\n\nTout d’abord, le bénévolat apprend des choses que l’école n’enseigne pas toujours. On apprend à écouter, à travailler en équipe et à prendre des responsabilités. De plus, à quatorze ans, on a besoin de se sentir utile. Quand on aide les autres, on prend confiance en soi.\n\nJe peux vous parler de mon expérience. Quand j’avais seize ans, je passais mes samedis matin dans une association qui distribuait des repas. Au début, j’étais très timide. Petit à petit, j’ai rencontré des gens de tous les âges et j’ai compris que j’avais beaucoup de chance. Pourtant, mes notes n’ont pas baissé : je m’organisais mieux.\n\nIl est vrai que les études sont importantes. C’est pourquoi je vous conseille de trouver un compromis. Votre fils pourrait, par exemple, aider deux samedis par mois et réviser les autres jours. S’il a de mauvais résultats, vous en parlerez ensemble.\n\nPour conclure, je pense que les jeunes devraient tous essayer. Faites-lui confiance !\n\nBon courage,\nMarina"
+  }
+ ],
+ "po": [
+  {
+   "es": "Entrevista",
+   "intro": "Entretien dirigé, 2 o 3 minutos, sin preparación. Hablas de ti, de tu pasado y de tus planes.",
+   "steps": [
+    {
+     "do": "Preséntate y habla de tus intereses.",
+     "hear": "Bonjour. Pouvez-vous vous présenter et me parler de vos centres d’intérêt ?",
+     "sec": 60,
+     "model": "Bonjour. Je m’appelle Marina, j’ai vingt-deux ans et je suis en dernière année de langues à Valence. Ce qui me passionne, c’est la photographie : je fais partie d’un club depuis trois ans et nous organisons une exposition chaque printemps. J’aime aussi courir au bord de la mer."
+    },
+    {
+     "do": "Habla de una experiencia pasada.",
+     "hear": "Parlez-moi d’une expérience qui a été importante pour vous.",
+     "sec": 45,
+     "model": "L’été dernier, j’ai travaillé dans un camping en Bretagne. Au début, je ne comprenais pas tous les clients et j’avais un peu peur. À la fin, je me débrouillais bien et j’avais beaucoup d’amis."
+    },
+    {
+     "do": "Habla de tus planes.",
+     "hear": "Et quels sont vos projets pour les prochaines années ?",
+     "sec": 45,
+     "model": "Dès que j’aurai mon diplôme, j’aimerais faire un master en France. Ensuite, si je peux, je travaillerai comme traductrice."
+    }
+   ]
+  },
+  {
+   "es": "Interacción",
+   "intro": "Exercice en interaction, 3 o 4 minutos, sin preparación. Compraste por internet un abrigo para una boda; ha llegado tarde y en otro color. Vas a la tienda y pides una solución. El vendedor no colabora al principio.",
+   "steps": [
+    {
+     "do": "Saluda y explica el problema con detalle.",
+     "hear": "Bonjour, je peux vous aider ?",
+     "show": "LE MANTEAU\nCommandé en noir · reçu en bleu · dix jours de retard",
+     "sec": 40,
+     "model": "Bonjour monsieur. J’ai commandé un manteau noir sur votre site pour le mariage de ma sœur. Il est arrivé avec dix jours de retard, et en plus il est bleu ! Je voudrais trouver une solution."
+    },
+    {
+     "do": "Responde a la negativa.",
+     "hear": "Je suis désolé, mais pour les achats sur Internet, il faut écrire au service client. Ici, on ne peut rien faire.",
+     "sec": 40,
+     "model": "Je comprends, mais c’est le même magasin et l’erreur vient de vous. J’ai déjà écrit deux fois et personne ne m’a répondu. Est-ce que je pourrais parler au responsable ?"
+    },
+    {
+     "do": "Valora la propuesta y negocia.",
+     "hear": "Bon, je peux vous l’échanger, mais je n’ai plus ce modèle en noir.",
+     "sec": 40,
+     "model": "C’est ennuyeux, parce que le mariage a lieu dans trois jours. Et si je prenais un autre modèle noir au même prix ? Sinon, vous pourriez me rembourser."
+    },
+    {
+     "do": "Llegad a un acuerdo y despídete.",
+     "hear": "D’accord. J’ai un autre manteau noir, mais il coûte vingt euros de plus.",
+     "sec": 40,
+     "model": "Avec ce retard, je trouve que vous pourriez me le laisser au même prix. Vraiment ? C’est très gentil, merci. Je l’essaye tout de suite. Au revoir, monsieur."
+    }
+   ]
+  },
+  {
+   "es": "Punto de vista",
+   "intro": "Expression d’un point de vue. Con los 10 minutos de preparación, saca el tema del texto y exponlo durante 3 minutos. Después, el examinador te hace preguntas.",
+   "steps": [
+    {
+     "do": "Presenta el tema y da tu opinión. Unos tres minutos.",
+     "show": "VIVRE SANS VOITURE\nDe plus en plus de familles vendent leur voiture. Elles se déplacent à vélo, en bus, et louent un véhicule quelques fois par an. « On fait des économies et on respire mieux », disent-elles. Mais à la campagne, beaucoup d’habitants répondent qu’ils n’ont pas le choix : sans voiture, pas de travail, pas de médecin, pas d’école.",
+     "sec": 180,
+     "model": "Ce document parle des familles qui décident de vivre sans voiture. La question qui se pose est la suivante : est-ce que tout le monde peut s’en passer ? Je vais d’abord parler des avantages, puis des difficultés, et je donnerai mon avis. Tout d’abord, vivre sans voiture permet de faire des économies. Une voiture coûte cher : il faut payer l’essence, l’assurance et les réparations. De plus, c’est bon pour la santé et pour l’environnement, parce qu’on marche davantage et qu’on pollue moins. Cependant, comme l’explique le texte, ce n’est pas possible partout. Ma tante, par exemple, habite dans un village où il y a deux bus par jour. Si elle n’avait pas de voiture, elle ne pourrait pas travailler. En ce qui me concerne, je vis en ville et je me déplace à vélo. Je n’ai pas le permis et ça ne me manque pas. Pour conclure, je pense qu’il faudrait d’abord améliorer les transports à la campagne avant de demander aux gens de changer leurs habitudes. Je vous remercie."
+    },
+    {
+     "do": "Contesta a la pregunta.",
+     "hear": "Est-ce que vous pensez qu’il faut interdire les voitures dans le centre des villes ?",
+     "sec": 45,
+     "model": "Je ne pense pas qu’il faille les interdire complètement, parce que certaines personnes en ont besoin, comme les personnes âgées. Mais on pourrait réduire leur nombre et créer plus de rues piétonnes."
+    },
+    {
+     "do": "Contesta a la pregunta.",
+     "hear": "Et vous, seriez-vous prêt à louer votre voiture à des inconnus ?",
+     "sec": 45,
+     "model": "Si j’avais une voiture, oui, pourquoi pas. Ce serait une façon de la partager. Mais je voudrais une bonne assurance, au cas où il y aurait un accident."
+    }
+   ]
+  }
+ ]
+}

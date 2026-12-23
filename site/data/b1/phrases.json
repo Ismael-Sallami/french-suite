@@ -1,0 +1,22 @@
+[
+ {
+  "t": "Escribir en un foro o a un periódico",
+  "tip": "Una idea por párrafo: situación, dos argumentos con ejemplos, conclusión. 160 palabras como mínimo.",
+  "p": [["J’ai lu avec intérêt [votre article] sur [le télétravail].","He leído con interés su artículo sobre el teletrabajo."],["Je voudrais réagir à [ce sujet].","Me gustaría reaccionar a este tema."],["Tout d’abord, il me semble que …","En primer lugar, me parece que…"],["De plus, … Par exemple, …","Además… Por ejemplo…"],["D’après mon expérience, …","Según mi experiencia…"],["Il est vrai que …, mais …","Es verdad que…, pero…"],["C’est pourquoi je pense que …","Por eso creo que…"],["Pour conclure, …","Para terminar…"]]
+ },
+ {
+  "t": "Interacción: pedir, negociar, reclamar",
+  "tip": "Plantea el problema, escucha la negativa y ofrece un acuerdo. No aceptes a la primera.",
+  "p": [["Je me permets de vous déranger parce que …","Me permito molestarle porque…"],["Il y a un problème avec [ma commande].","Hay un problema con mi pedido."],["Je comprends, mais [ce n’est pas normal].","Lo entiendo, pero esto no es normal."],["Et si on trouvait un compromis ?","¿Y si llegáramos a un acuerdo?"],["Je vous propose de [partager les frais].","Le propongo repartir los gastos."],["Vous pourriez au moins [me rembourser] ?","¿Podría al menos devolverme el dinero?"],["D’accord, ça me convient.","De acuerdo, me parece bien."]]
+ },
+ {
+  "t": "Exponer un punto de vista",
+  "tip": "Saca el tema del texto, no lo resumas. Presentación, dos ideas, tu experiencia y conclusión: tres minutos.",
+  "p": [["Ce document parle de [la vie sans voiture].","Este documento habla de la vida sin coche."],["L’auteur explique que …","El autor explica que…"],["La question qui se pose est : [faut-il …] ?","La pregunta que se plantea es: ¿hay que…?"],["Je vais d’abord parler de [ses avantages], puis de [ses inconvénients].","Primero hablaré de sus ventajas y luego de sus inconvenientes."],["En ce qui me concerne, …","En lo que a mí respecta…"],["Dans mon pays, par contre, …","En mi país, en cambio…"],["Voilà ce que je voulais dire. Je vous remercie.","Eso es lo que quería decir. Gracias."]]
+ },
+ {
+  "t": "Ganar tiempo y aclarar",
+  "tip": "Mejor una frase hecha que un silencio largo.",
+  "p": [["C’est une bonne question.","Es una buena pregunta."],["Laissez-moi réfléchir un instant.","Déjeme pensar un momento."],["Si j’ai bien compris, vous voulez dire que …","Si he entendido bien, quiere decir que…"],["Comment dire … C’est quelque chose qui sert à …","Cómo decirlo… Es algo que sirve para…"],["Je veux dire que …","Quiero decir que…"],["Excusez-moi, je n’ai pas compris [le dernier mot].","Perdone, no he entendido la última palabra."]]
+ }
+]

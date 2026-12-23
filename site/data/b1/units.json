@@ -1,0 +1,121 @@
+{
+ "level": "b1",
+ "units": [
+  {
+   "id": 1,
+   "t": "L’IA au quotidien",
+   "es": "Dar tu opinión y matizarla",
+   "vocab": "technologie",
+   "grammar": ["opinion"],
+   "videos": [{"id":"6xrRoIYZ6A0","t":"Les Français et l’intelligence artificielle","note":"gente de la calle, velocidad normal","q":[["Pourquoi la personne qui travaille dans le marketing n’utilise-t-elle pas l’IA ?",["Elle est totalement contre.","Son entreprise l’interdit.","Elle n’en voit pas encore l’utilité."],2,"« Pour l’instant, j’en vois pas l’utilité. » No está en contra."],["La chargée de communication utilise l’IA surtout pour…",["écrire des publications","apprendre des langues","vendre des livres"],0,"La usa para hacer posts en su trabajo en una librería."],["Pourquoi une personne trouve-t-elle l’IA effrayante ?",["Elle fait trop d’erreurs.","Elle peut écrire à notre place.","Elle coûte trop cher."],1,"Redacta artículos y poemas: « c’est ce qui nous restait un peu »."],["Le professeur de sciences pense que l’IA…",["va remplacer les professeurs.","aide beaucoup ses élèves.","n’est pas adaptée à son travail."],2,"« Vu que j’enseigne les sciences, c’est pas très adapté. »"]]}],
+   "task": "Graba dos minutos: ¿la inteligencia artificial ayuda a aprender idiomas? Dos argumentos a favor, uno en contra y tu conclusión."
+  },
+  {
+   "id": 2,
+   "t": "Toujours connectés",
+   "es": "Unir ideas con conectores",
+   "vocab": "medias",
+   "grammar": ["connecteurs"],
+   "videos": [{"id":"dAEteuFTnMk","t":"Les réseaux sociaux","note":"gente de la calle, velocidad normal","q":[["Pourquoi un homme a-t-il quitté Twitter ?",["Parce que c’était payant","À cause des disputes et de la négativité","Parce qu’il n’avait plus de temps"],1,"« Trop d’embrouilles, trop de négativité. »"],["Combien de temps les Français passent-ils chaque jour sur les réseaux, en moyenne ?",["Presque 5 heures","Presque 2 heures","Une demi-heure"],1,"« En moyenne presque 2 heures par jour. »"],["Pourquoi un homme plus âgé ne les utilise-t-il pas ?",["Il n’a pas de téléphone.","Sa famille est contre.","Il ne veut pas d’intrusion dans sa vie."],2,"« Je ne souhaite pas trop d’intrusion dans ma vie. »"],["À quoi sert Instagram pour la personne qui fait de l’art ?",["À faire connaître son travail","À trouver un appartement","À prendre des cours"],0,"« Ça me permet de promouvoir ce que je fais. »"]]}],
+   "task": "Escribe 160 palabras en un foro: ¿hay que limitar el tiempo que pasan los jóvenes en las redes?"
+  },
+  {
+   "id": 3,
+   "t": "Entre voisins",
+   "es": "Situar en el tiempo",
+   "vocab": "voisins",
+   "grammar": ["temps"],
+   "videos": [{"id":"nZFGQGgwjL8","t":"Les relations de voisinage","note":"gente de la calle, velocidad normal","q":[["De quoi parle-t-on dans le groupe WhatsApp des voisins ?",["De naissances et de problèmes de gaz ou d’électricité","De politique et de sport","De recettes et de voyages"],0,"« De naissances… et de soucis de gaz ou d’électricité. »"],["Depuis quand la femme sans relation avec ses voisins habite-t-elle chez elle ?",["Depuis 6 mois","Depuis 8 ans environ","Depuis 20 ans"],1,"« Ça fait huit ans. » Los vecinos de al lado cambian cada seis meses."],["Qu’est-ce qu’une femme a laissé chez sa voisine ?",["Un chat","Des clés","Des glaces"],2,"Se le estropeó el congelador y nunca fue a recogerlos."],["Pourquoi un homme pense-t-il qu’il ne connaît pas ses voisins ?",["Il travaille la nuit.","Il est seul sur son palier.","Il n’aime pas parler."],1,"Está solo en su rellano y tiene una entrada aparte."]]}],
+   "task": "Cuenta un problema con un vecino: desde cuándo pasa, qué hiciste y cómo se resolvió."
+  },
+  {
+   "id": 4,
+   "t": "Partir autrement",
+   "es": "Combinar pronombres",
+   "vocab": "voyages",
+   "grammar": ["pronoms-doubles"],
+   "videos": [{"id":"IKc5xMs0UMM","t":"Où partent les Français cet été ?","note":"gente de la calle, velocidad normal","q":[["Pourquoi une femme va-t-elle au Maroc ?",["Pour une croisière","Pour un mariage","Pour un travail"],1,"Se casa su mejor amiga en Rabat."],["Comment un homme va-t-il voyager en Turquie ?",["En bateau","À vélo","En camping-car"],0,"Es un crucero, con su mujer."],["Que fait-on quand on fait du woofing ?",["On travaille dans une ferme et on est logé.","On garde des chiens contre de l’argent.","On échange sa maison."],0,"Trabajan por la mañana y tienen alojamiento gratis."],["Pourquoi un homme reste-t-il chez lui cet été ?",["Il doit travailler.","Il est malade.","Il a fait un grand voyage l’année d’avant."],2,"El verano anterior estuvo más de un mes en Brasil."]]}],
+   "task": "Convence a un amigo de viajar de una forma poco habitual. Responde a sus dudas."
+  },
+  {
+   "id": 5,
+   "t": "Se loger",
+   "es": "Hacer hipótesis",
+   "vocab": "argent",
+   "grammar": ["hypothese"],
+   "videos": [{"id":"t-avin9iHrI","t":"Le prix des loyers à Paris","note":"gente de la calle, velocidad normal; subtítulos automáticos con fallos","q":[["Dans l’appartement de 32 m², quel est le défaut de la salle de bains ?",["Il faut passer par-dessus les toilettes pour se doucher.","Elle est sur le palier.","Il n’y a pas d’eau chaude."],0,"« Il faut enjamber les toilettes pour accéder à la douche. »"],["Pourquoi plusieurs jeunes ne payent-ils pas de loyer ?",["Ils sont propriétaires.","Ils habitent chez leurs parents.","L’école les loge."],1,"« J’habite chez mes parents. »"],["Que font beaucoup d’habitants à cause des prix ?",["Ils quittent la France.","Ils changent de travail.","Ils partent en banlieue."],2,"Se van a las afueras, por ejemplo a Villejuif."],["Le couple qui paye 1 580 euros pense que…",["c’est raisonnable pour l’emplacement.","c’est un très bon prix.","l’appartement est trop grand."],0,"« Par rapport au quartier, c’est relativement raisonnable. »"]]}],
+   "task": "Si pudieras vivir en cualquier ciudad, ¿cuál elegirías? Habla dos minutos sobre vivienda, precio y calidad de vida."
+  },
+  {
+   "id": 6,
+   "t": "Mon premier boulot",
+   "es": "Contar en pasado",
+   "vocab": "travail",
+   "grammar": ["recit"],
+   "videos": [{"id":"If_iJ4geb8A","t":"Les petits boulots d’étudiants","note":"gente de la calle, velocidad normal","q":[["Que faisait un homme dans un grand magasin ?",["Il conduisait un camion.","Il rangeait les chariots.","Il emballait les cadeaux."],1,"Recogía los carros y los empujaba hasta la entrada."],["Où une étudiante de Moselle a-t-elle travaillé comme caissière ?",["Au Luxembourg","En Allemagne","En Belgique"],0,"Es de una región fronteriza con Luxemburgo."],["Pourquoi donner des cours de maths était-il intéressant ?",["C’était plus facile.","C’était mieux payé.","C’était près de l’université."],1,"Daba un sueldo mejor que el salario mínimo."],["Que faisait une personne à la poste, à 16 ans ?",["Elle triait le courrier.","Elle distribuait les lettres à vélo.","Elle vendait des timbres."],0,"« Je triais le courrier. »"]]}],
+   "task": "Cuenta tu primer trabajo o prácticas: cómo lo encontraste, cómo era y qué aprendiste."
+  },
+  {
+   "id": 7,
+   "t": "De vrais amis",
+   "es": "Describir con dont y ce qui",
+   "vocab": "relations",
+   "grammar": ["dont"],
+   "videos": [{"id":"Oa6kwJgjV-g","t":"L’amitié","note":"gente de la calle, velocidad normal","q":[["Pour la première personne, qu’est-ce qui confirme une amitié ?",["Vingt ans de relation","Un voyage ensemble","Une dispute suivie d’une réconciliation"],2,"Hace falta al menos una pelea y reconciliarse después."],["Où l’homme plus âgé a-t-il connu ses amis proches ?",["À l’école","Dans sa famille","Au travail"],2,"« Dans ma vie professionnelle, il y a 30 ans. »"],["Comment reconnaît-on de vrais amis, selon une personne ?",["Ils téléphonent tous les jours.","Après une longue absence, rien n’a changé.","Ils ont les mêmes goûts."],1,"« C’est comme si on s’était quittés la veille. »"],["Comment une personne a-t-elle rencontré ses amis proches ?",["Pendant un mariage","Sur Internet","En faisant du sport"],2,"« Par des activités sportives. »"]]}],
+   "task": "Describe a un amigo: cómo os conocisteis, qué admiras de esa persona y un momento que no olvidas."
+  },
+  {
+   "id": 8,
+   "t": "Une langue difficile ?",
+   "es": "Decir cómo se hace algo",
+   "vocab": "langues",
+   "grammar": ["gerondif"],
+   "videos": [{"id":"w_9ynCt9nLc","t":"Est-ce difficile d’apprendre le français ?","note":"gente de la calle, velocidad normal","q":[["D’où vient l’invitée de l’épisode ?",["De Corée du Sud","Du Mexique","De Chine"],0,"« Notre amie Gina, qui vient de Corée du Sud. »"],["Quel son était difficile pour elle ?",["Le R","Le J","Le U"],0,"Ese sonido no existe en coreano."],["Combien de temps l’amie chinoise a-t-elle mis pour bien parler ?",["2 ans","6 mois","10 ans"],0,"« Elle a mis deux ans. »"],["Quel conseil donne l’homme d’origine mexicaine ?",["Apprendre la grammaire par cœur","Lire beaucoup de romans","Écouter, répéter et se faire corriger"],2,"Escuchar, pronunciar uno mismo y tener a alguien que corrija."]]}],
+   "task": "Explica a un principiante cómo aprendes francés. Da cinco consejos con gérondif: en écoutant, en lisant…"
+  },
+  {
+   "id": 9,
+   "t": "Au cinéma ou sur le canapé ?",
+   "es": "Contar lo que otros dicen",
+   "vocab": "culture",
+   "grammar": ["discours-indirect"],
+   "videos": [{"id":"hwWLNB5h1DI","t":"Les Français vont-ils encore au cinéma ?","note":"gente de la calle, velocidad normal","q":[["Avec qui un jeune allait-il au cinéma ?",["Avec sa sœur","Avec son grand-père","Avec son école"],1,"Dejó de ir cuando su abuelo dejó de llevarlo."],["Pourquoi un homme préfère-t-il les ciné-clubs ?",["C’est gratuit.","Il est sûr de la qualité.","C’est près de chez lui."],1,"« Je suis sûr de la qualité. »"],["Où une personne regarde-t-elle en général les comédies ?",["Au cinéma","Chez elle","Au théâtre"],1,"« J’ai l’habitude de regarder les comédies chez moi. »"],["D’après l’homme cinéphile, si les gens vont moins au cinéma, c’est à cause…",["du prix des billets","du manque de salles","des films actuels"],2,"Culpa a la calidad de las películas de ahora."]]}],
+   "task": "Cuenta la última película que viste: de qué trata, qué dijeron tus amigos y si la recomiendas."
+  },
+  {
+   "id": 10,
+   "t": "Trop de vacances ?",
+   "es": "Expresar deseos y necesidad",
+   "vocab": "societe",
+   "grammar": ["subjonctif"],
+   "videos": [{"id":"z7TV1hRceKM","t":"Les Français ont-ils trop de vacances ?","note":"gente de la calle, velocidad normal","q":[["Combien de semaines de congés payés les Français ont-ils ?",["4","5","8"],1,"« Cinq semaines de congés payés par an. »"],["Que pense la mère de trois enfants ?",["Les enfants ont trop de vacances.","Les parents ne travaillent pas assez.","Les journées d’école sont trop longues."],2,"Le gustaría que el colegio acabara a las 14 h."],["Comment réagissent les étrangers de l’école de langues ?",["Ils trouvent que c’est beaucoup.","Ils trouvent ça normal.","Ils ne comprennent pas la question."],0,"« Quand je leur dis cinq semaines, ils disent : c’est beaucoup. »"],["Que pense la personne qui vient du Panama ?",["Il faut vivre pour travailler.","Les Français travaillent trop.","Il faut travailler pour vivre."],2,"Admira esa forma de disfrutar de la vida."]]}],
+   "task": "Da tu opinión durante tres minutos: ¿habría que trabajar cuatro días a la semana?"
+  }
+ ],
+ "extra": [
+  {
+   "id": "kIdMfBkl3_o",
+   "t": "Dialogues niveau B1",
+   "ch": "Français avec Pierre",
+   "why": "Media hora de diálogos con texto"
+  },
+  {
+   "id": "TyDeoPtRI5I",
+   "t": "La vérité sur les Français",
+   "ch": "innerFrench",
+   "why": "Un pódcast claro sobre tópicos"
+  },
+  {
+   "id": "JP0t0VSvJoU",
+   "t": "Faut-il se lever tôt ?",
+   "ch": "innerFrench",
+   "why": "Buen modelo de cómo argumentar"
+  },
+  {
+   "id": "_Ms37HuTZ9s",
+   "t": "Pourquoi les Français se moquent des Belges",
+   "ch": "innerFrench",
+   "why": "Cultura y humor entre vecinos"
+  }
+ ]
+}
